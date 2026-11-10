@@ -1363,6 +1363,75 @@ window.CHAPTER_DATA["biology-02"]={
     "No negative feedback → FSH and LH rise.",
     "Age plus missed periods = menopause."
    ]
+  },
+  {
+   "t": "Cell Cycle",
+   "s": "Lecture recap",
+   "q": "Adding acetyl groups to histone lysines (histone acetylation) generally makes a gene MORE likely to be transcribed. Why?",
+   "c": [
+    "Acetylation adds positive charge, so histones grip DNA more tightly.",
+    "Acetylation cuts the DNA backbone.",
+    "Acetylation turns euchromatin into heterochromatin.",
+    "Acetylation neutralizes lysine's positive charge, which weakens the histone's hold on DNA's negative phosphate backbone. The chromatin loosens into euchromatin that RNA polymerase can reach."
+   ],
+   "a": 3,
+   "w": [
+    "Reversed. Acetylation REMOVES positive charge.",
+    "Acetylation changes histones. It doesn't cut DNA.",
+    "Reversed. It loosens heterochromatin into euchromatin.",
+    "Correct. Positively charged lysines hold the negatively charged DNA tightly. Turning the –NH₃⁺ into a neutral amide (acetylation) loosens that attraction, the DNA unwinds, and transcription can happen. This is a form of epigenetic control."
+   ],
+   "h": [
+    "Histone (+) holds DNA (−) tightly → heterochromatin (silent).",
+    "Acetylation neutralizes the + charge → weaker grip.",
+    "Looser DNA = euchromatin = transcribed."
+   ]
+  },
+  {
+   "t": "Cell Cycle",
+   "s": "Lecture recap",
+   "q": "A microscope image shows distinct, condensed chromosomes inside a cell. Which statement is most accurate?",
+   "c": [
+    "The cell is in M phase. During interphase, DNA stays as loose chromatin so RNA polymerase and replication enzymes can reach it, and individual chromosomes can't be seen.",
+    "The cell must be in G1, when chromosomes are most visible.",
+    "The cell must be in S phase, when chromosomes condense to be copied.",
+    "Chromosomes are visible in every phase of the cell cycle."
+   ],
+   "a": 0,
+   "w": [
+    "Correct. Lecture: if they say the chromosomes are visible, you're in M phase. Condensed chromosomes can't be transcribed, so the cell keeps its DNA unwound as chromatin during interphase and condenses it only to divide.",
+    "In G1 the DNA is uncondensed so genes can be transcribed.",
+    "Replication needs the DNA unwound, not condensed.",
+    "They're visible only once they condense, in prophase through metaphase and anaphase."
+   ],
+   "h": [
+    "Visible chromosomes = condensed DNA = M phase.",
+    "Interphase DNA has to be open for transcription and replication.",
+    "Condensed DNA is packed away, not being read."
+   ]
+  },
+  {
+   "t": "Male Reproduction",
+   "s": "Lecture recap",
+   "q": "In the recap, the lecturer corrected something he had said earlier about sperm and mitochondria. Which statement is correct?",
+   "c": [
+    "Sperm have no mitochondria at all.",
+    "Sperm mitochondria are passed into the egg and inherited equally with the mother's.",
+    "Sperm do have mitochondria (in the midpiece, powering the flagellum), but they aren't passed on to the zygote, so mitochondrial DNA is inherited only from the mother.",
+    "Sperm get all their ATP from the egg."
+   ],
+   "a": 2,
+   "w": [
+    "This was the original mistake. Sperm need mitochondria to power their swimming.",
+    "Paternal mitochondria aren't passed on, which is why mitochondrial inheritance is maternal.",
+    "Correct. The sperm's mitochondria sit in the midpiece and power the flagellum, fueled by sugars (like fructose) in the seminal fluid. Only the sperm's genetic material contributes to the zygote, so every mitochondrion comes from the egg.",
+    "Sperm make their own ATP. They have to swim a long way before they ever reach the egg."
+   ],
+   "h": [
+    "A swimming tail needs ATP, so sperm need mitochondria.",
+    "At fertilization, only the sperm's nucleus (its DNA) contributes.",
+    "So mitochondrial inheritance is maternal (Chapter 1 pedigree)."
+   ]
   }
  ]
 };
