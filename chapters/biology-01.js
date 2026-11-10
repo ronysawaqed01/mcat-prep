@@ -1778,6 +1778,397 @@ window.CHAPTER_DATA["biology-01"]={
     "Enveloped viruses grab host membrane as they bud out of the cell.",
     "Pick the host-derived answer."
    ]
+  },
+  {
+   "t": "Cell Theory",
+   "s": "Lecture recap",
+   "q": "A student argues that a dead skin cell shed from the body must be alive, because cell theory says the cell is the basic unit of life. What is the best response?",
+   "c": [
+    "The student is right: every cell is alive by definition.",
+    "Cell theory says all living things are made of cells. It does not say that every cell is alive.",
+    "Skin cells are not real cells, so cell theory doesn't apply.",
+    "The student is right, because dead cells can still do binary fission."
+   ],
+   "a": 1,
+   "w": [
+    "No. Dead cells are still cells. The outer layers of your skin are made of dead cells.",
+    "Correct. 'All living things are made of cells' runs one way only. A living thing must be made of cells, but a cell can be dead. A cell that no longer metabolizes or reproduces isn't alive, even though it's still a cell.",
+    "Skin cells are true eukaryotic cells.",
+    "Human cells don't do binary fission, and dead cells don't divide at all."
+   ],
+   "h": [
+    "Read the tenet exactly as written: all LIVING things are made of cells.",
+    "Turning it around ('all cells are living') is a logic error the MCAT likes to test.",
+    "Your outer skin layer is dead cells, which is a real example of a cell that isn't alive."
+   ]
+  },
+  {
+   "t": "Cell Theory",
+   "s": "Lecture recap",
+   "q": "Which statement about viruses is accurate?",
+   "c": [
+    "Viral metabolic pathways are supported by host cells.",
+    "Viruses carry out glycolysis but borrow ATP from the host.",
+    "Viruses have no metabolism of their own. They use the host's ribosomes and enzymes to copy their genome and make viral proteins.",
+    "Viruses are single cells that lack a nucleus."
+   ],
+   "a": 2,
+   "w": [
+    "This is the trap from lecture. The statement sounds true, but it makes no sense: viruses have NO metabolic pathways for the host to support. Metabolism is a sign of life, and viruses aren't alive.",
+    "Viruses don't do glycolysis or any other metabolic pathway.",
+    "Correct. A virus is just protein plus genetic material. Inside a host cell, the host's ribosomes and enzymes do all the work of making viral parts.",
+    "Viruses aren't cells at all, with or without a nucleus. Bacteria are the cells that lack a nucleus."
+   ],
+   "h": [
+    "Watch for any answer that gives viruses a living function (metabolism, respiration, glycolysis).",
+    "Viruses = protein + DNA or RNA, with no metabolism and no ribosomes.",
+    "The only accurate answer says the host's machinery does the work."
+   ]
+  },
+  {
+   "t": "Central Dogma",
+   "s": "Lecture recap",
+   "q": "In lecture, transcription was described as copying within the 'same language' and translation as converting to a 'different language.' Which statement matches this?",
+   "c": [
+    "Transcription converts amino acids into nucleotides at the ribosome.",
+    "Translation copies DNA into RNA in the nucleus.",
+    "Transcription and translation both make proteins directly from DNA.",
+    "Transcription copies nucleotides into nucleotides (DNA → RNA). Translation converts nucleotides into amino acids (mRNA → protein) at the ribosome."
+   ],
+   "a": 3,
+   "w": [
+    "Backwards, and the wrong process. Nothing turns amino acids back into nucleotides.",
+    "That's transcription, not translation.",
+    "Proteins are never made directly from DNA. RNA is always the go-between.",
+    "Correct. DNA and RNA both 'speak' nucleotides, so going from one to the other is just transcribing. A protein 'speaks' amino acids, so the ribosome has to translate the code into a different language."
+   ],
+   "h": [
+    "Central dogma: DNA → (transcription) → RNA → (translation) → protein.",
+    "Same 'alphabet' (nucleotide → nucleotide) = transcription.",
+    "Different alphabet (nucleotide → amino acid) = translation, at the ribosome."
+   ]
+  },
+  {
+   "t": "Central Dogma",
+   "s": "Lecture recap",
+   "q": "When plasma sodium concentration rises, a small amount of ADH is released, and kidney collecting-duct cells soon insert huge numbers of aquaporins. How can so little hormone produce so large a response?",
+   "c": [
+    "Amplification: one signal activates transcription, each gene makes many mRNAs, and each mRNA is translated into many proteins.",
+    "ADH molecules turn into aquaporins directly.",
+    "Each ADH molecule makes exactly one aquaporin.",
+    "Aquaporins copy themselves by binary fission."
+   ],
+   "a": 0,
+   "w": [
+    "Correct. Every step multiplies the signal: one hormone → a second-messenger cascade → transcription of a gene → several mRNAs → thousands of proteins. Here the 'problem' (high sodium) triggers protein production, and the aquaporins solve it by letting water back into the blood, which dilutes the sodium.",
+    "ADH is a signal, not a building block for aquaporins.",
+    "That would be a 1:1 ratio, with no amplification at all.",
+    "Proteins don't reproduce. Only cells (and mitochondria) do binary fission."
+   ],
+   "h": [
+    "Ask why the response is so much bigger than the signal. That's amplification.",
+    "Trace it: hormone → second messenger → transcription → many mRNAs → many proteins.",
+    "Lecture's main point: proteins are made because a problem shows up (high sodium), and the proteins solve it (pull water back in)."
+   ]
+  },
+  {
+   "t": "Organelles",
+   "s": "Lecture recap",
+   "q": "Insulin is secreted from pancreatic β-cells, while hexokinase is an enzyme that stays in the cytosol. Where are they most likely made?",
+   "c": [
+    "Both on free ribosomes",
+    "Insulin on ribosomes bound to the rough ER; hexokinase on free cytosolic ribosomes",
+    "Insulin on free ribosomes; hexokinase on the rough ER",
+    "Both in the smooth ER"
+   ],
+   "a": 1,
+   "w": [
+    "Free ribosomes make proteins that stay in the cytosol. A secreted protein like insulin has to enter the endomembrane system.",
+    "Correct. Bound ribosomes (on the RER) make proteins that will be secreted or sent to membranes, and those proteins travel ER → Golgi → vesicle → exocytosis. Free ribosomes make proteins that stay inside the cell, like glycolytic enzymes.",
+    "Reversed. (Lecture flipped this at first too, then corrected it: bound = leaves the cell, free = stays in the cell.)",
+    "The smooth ER has no ribosomes, so it doesn't make proteins."
+   ],
+   "h": [
+    "Ask where the protein will end up: outside the cell, or inside it?",
+    "Outside (secreted) → bound ribosomes on the RER. Inside (cytosol) → free ribosomes.",
+    "Insulin leaves the cell and hexokinase stays, so answer B."
+   ]
+  },
+  {
+   "t": "Organelles",
+   "s": "Lecture part 2",
+   "q": "A secretory cell releases thousands of vesicles by exocytosis, yet its plasma membrane does not keep getting bigger. Which process mainly balances this?",
+   "c": [
+    "Binary fission of the plasma membrane",
+    "Breakdown of membrane by peroxisomes",
+    "Endocytosis, which pinches membrane back into the cell as vesicles",
+    "Transcription of new membrane genes"
+   ],
+   "a": 2,
+   "w": [
+    "Membranes don't divide by binary fission. That's how prokaryotes reproduce.",
+    "Peroxisomes break down very long-chain fatty acids and H₂O₂. They don't trim the plasma membrane.",
+    "Correct. Vesicle membrane and plasma membrane are the same kind of bilayer, so each fusion adds membrane. Endocytosis takes membrane back in as new vesicles, keeping the surface area roughly constant.",
+    "Making more membrane would make the problem worse, not fix it."
+   ],
+   "h": [
+    "Exocytosis: the vesicle fuses, so membrane is ADDED to the surface.",
+    "Ask what does the reverse. Endocytosis pulls membrane IN.",
+    "The two together keep membrane size balanced (membrane recycling)."
+   ]
+  },
+  {
+   "t": "Membranes",
+   "s": "Lecture recap",
+   "q": "Na⁺ and K⁺ cannot diffuse freely across a phospholipid bilayer. Why not?",
+   "c": [
+    "The ions are too large to fit between the phospholipids.",
+    "The ions are polar, and the hydrophilic heads repel them.",
+    "The bilayer contains peptidoglycan that traps ions.",
+    "Charged ions can't pass through the nonpolar hydrocarbon tails in the middle of the bilayer, so they need channels or pumps."
+   ],
+   "a": 3,
+   "w": [
+    "Na⁺ and K⁺ are tiny, much smaller than glucose or water clusters. Size isn't the problem.",
+    "The polar heads actually attract ions. The barrier is the nonpolar core.",
+    "Peptidoglycan is part of the bacterial cell wall, not the phospholipid bilayer.",
+    "Correct. Most of the bilayer's thickness is long C–H tails, which are nonpolar. A charged ion can't dissolve in that core, so ion movement is controlled by channels and pumps. That tight control is what keeps the membrane potential, and signals are sent when that potential changes."
+   ],
+   "h": [
+    "Picture the bilayer: polar heads on the outside, and a thick nonpolar tail layer in the middle.",
+    "Charged things don't dissolve in nonpolar regions ('like dissolves like').",
+    "So ions need protein channels or pumps, and that control is what makes the membrane potential possible."
+   ]
+  },
+  {
+   "t": "Membranes",
+   "s": "Lecture recap",
+   "q": "How is a phospholipid structurally related to a triglyceride?",
+   "c": [
+    "A phospholipid is a glycerol backbone with two fatty acids attached by ester bonds and a phosphate-containing head group in place of the third fatty acid.",
+    "A phospholipid is a triglyceride with one extra fatty acid.",
+    "A phospholipid has no glycerol backbone.",
+    "A phospholipid's fatty acids are attached by peptide bonds."
+   ],
+   "a": 0,
+   "w": [
+    "Correct. Triglyceride = glycerol + 3 fatty acids (three ester bonds: alcohol + carboxylic acid → ester). Replace one fatty acid with a phosphate group and you get a phospholipid: a polar 'ball' head with two nonpolar 'tails.'",
+    "That would make four fatty acids. A phospholipid has fewer fatty acids than a triglyceride, not more.",
+    "Glycerophospholipids are built on glycerol, just like triglycerides.",
+    "Peptide bonds join amino acids. Fatty acids are joined to glycerol by ester bonds."
+   ],
+   "h": [
+    "Start with the triglyceride: glycerol (3 –OH groups) + 3 fatty acids, linked by ester bonds.",
+    "Swap one fatty acid for a phosphate, and you have a phospholipid.",
+    "Memorize: alcohol + carboxylic acid → ester."
+   ]
+  },
+  {
+   "t": "Mitochondria",
+   "s": "Lecture recap",
+   "q": "Which statement best describes the endosymbiotic theory?",
+   "c": [
+    "Mitochondria formed from folds of the plasma membrane inside early eukaryotes.",
+    "Viruses entered early cells and became the nucleus.",
+    "A larger cell engulfed a smaller prokaryote. Instead of being digested, the prokaryote lived inside and supplied energy, eventually becoming the mitochondrion.",
+    "Eukaryotes evolved first and later lost organelles to become prokaryotes."
+   ],
+   "a": 2,
+   "w": [
+    "Infolding of membranes is one idea for where the ER and nucleus came from, not mitochondria.",
+    "Viruses didn't become the nucleus, and they aren't cells.",
+    "Correct. A host cell took in a prokaryote, and they became partners (symbiosis): the host gave nutrients and the engulfed cell made energy. Evidence: mitochondria have their own circular DNA, divide by binary fission, and have two membranes.",
+    "Backwards. Prokaryotes came first, and this theory explains how eukaryotes arose from them."
+   ],
+   "h": [
+    "'Endo' = inside, 'symbiosis' = living together.",
+    "Story: big cell swallows small prokaryote → it survives → it becomes the 'power plant.'",
+    "Back it up with evidence: own DNA, binary fission, double membrane."
+   ]
+  },
+  {
+   "t": "Cytoskeleton",
+   "s": "Lecture part 2",
+   "q": "In a neuron, a vesicle travels along microtubules from the axon terminal back toward the cell body. Which motor protein most likely moves it?",
+   "c": [
+    "Kinesin",
+    "Myosin",
+    "Actin",
+    "Dynein"
+   ],
+   "a": 3,
+   "w": [
+    "Kinesin walks AWAY from the cell body (toward the axon terminal).",
+    "Myosin moves along actin filaments, not microtubules.",
+    "Actin is a cytoskeletal filament, not a motor protein.",
+    "Correct. Dynein moves toward the cell center. In a neuron, the 'center' is the cell body, so dynein carries cargo from the terminal back to the cell body (retrograde transport)."
+   ],
+   "h": [
+    "Use the cell body as the reference point, not the middle of the axon.",
+    "Dynein = 'dives' in toward the cell body. Kinesin = walks out, away from it.",
+    "Terminal → cell body = toward the center = dynein."
+   ]
+  },
+  {
+   "t": "Organelles",
+   "s": "Lecture part 2",
+   "q": "Peroxisomes handle hydrogen peroxide (H₂O₂). When the O–O bond of a peroxide breaks with one electron going to each oxygen, the products are:",
+   "c": [
+    "Two hydroxyl radicals (•OH), formed by homolytic cleavage",
+    "A hydroxide ion and a proton, formed by heterolytic cleavage",
+    "Two water molecules",
+    "An oxygen molecule and a hydride ion"
+   ],
+   "a": 0,
+   "w": [
+    "Correct. One electron to each atom (shown with single-barbed 'fish-hook' arrows) is homolytic cleavage, and it gives two identical radicals. Hydroxyl radicals are very reactive and damaging, which is why the cell keeps peroxide locked inside peroxisomes.",
+    "Heterolytic cleavage gives BOTH electrons to one atom and forms ions, not radicals.",
+    "Water forms when peroxide is broken down by catalase. That isn't what O–O bond cleavage produces.",
+    "No hydride forms from breaking an O–O bond."
+   ],
+   "h": [
+    "One electron to each side = homolytic. Both electrons to one side = heterolytic.",
+    "Homolytic cleavage of HO–OH gives two •OH, the same product twice.",
+    "Fish-hook (single-barbed) arrow = one electron moving."
+   ]
+  },
+  {
+   "t": "Prokaryotes",
+   "s": "Lecture part 2",
+   "q": "Why is oxygen lethal to obligate anaerobes?",
+   "c": [
+    "Oxygen dissolves their peptidoglycan cell wall.",
+    "Oxygen forms reactive oxygen species (radicals) that damage the cell, and obligate anaerobes can't neutralize them.",
+    "Oxygen blocks binary fission directly.",
+    "Oxygen binds their ribosomes in place of mRNA."
+   ],
+   "a": 1,
+   "w": [
+    "Oxygen doesn't dissolve peptidoglycan.",
+    "Correct. Oxygen metabolism produces reactive oxygen species (superoxide, peroxide, hydroxyl radicals). Aerobes have enzymes that detoxify them, but obligate anaerobes don't, so the radicals destroy them. (Lecture's extra: the same ROS damage happens in reperfusion injury.)",
+    "There's no direct oxygen-blocks-fission mechanism.",
+    "Oxygen doesn't take mRNA's place on ribosomes."
+   ],
+   "h": [
+    "Link this to the peroxisome question: oxygen chemistry makes radicals.",
+    "Radicals tear molecules apart unless the cell has detox enzymes.",
+    "Obligate anaerobes lack those defenses, so oxygen kills them."
+   ]
+  },
+  {
+   "t": "Prokaryotes",
+   "s": "Lecture part 2",
+   "q": "Severe Gram-negative infections often lead to septic shock (fever, falling blood pressure, racing heart). Which component is mainly responsible?",
+   "c": [
+    "Lipoteichoic acid in a thick peptidoglycan wall",
+    "The nucleoid region",
+    "Lipopolysaccharide (LPS) in the outer membrane",
+    "Flagellin in the flagellar filament"
+   ],
+   "a": 2,
+   "w": [
+    "Lipoteichoic acid belongs to Gram-POSITIVE walls.",
+    "The nucleoid just holds DNA, and it's inside the cell.",
+    "Correct. LPS (endotoxin) on the Gram-negative outer membrane is extremely immunogenic. It sets off the immune system 'like pouring gasoline on a fire.' The symptoms of sepsis come from the body's immune response, not from the bacteria directly.",
+    "Flagellin can trigger immunity, but it isn't the classic cause of Gram-negative sepsis."
+   ],
+   "h": [
+    "Gram-negative = thin peptidoglycan + OUTER MEMBRANE containing LPS.",
+    "What makes you feel sick is your immune system reacting.",
+    "LPS is the strong immune trigger, so it's the answer."
+   ]
+  },
+  {
+   "t": "Tissues",
+   "s": "Lecture part 2",
+   "q": "A keloid scar forms when too much disorganized collagen builds up in healing skin. This collagen is made by cells of which tissue type?",
+   "c": [
+    "Connective tissue, whose cells (e.g., fibroblasts) secrete collagen and elastin to form the extracellular matrix",
+    "Simple squamous epithelium",
+    "Nervous tissue",
+    "Transitional epithelium"
+   ],
+   "a": 0,
+   "w": [
+    "Correct. Connective tissue cells make and secrete extracellular matrix proteins (collagen, elastin), which form the stroma that supports other tissues. A keloid is too much of that matrix.",
+    "Epithelium covers and lines surfaces. It isn't the main source of collagen.",
+    "Neurons send signals. They don't make the matrix. (Lecture's scar also lost its nerve endings, which is why he couldn't feel it.)",
+    "Transitional epithelium lines the bladder. It doesn't make scar collagen."
+   ],
+   "h": [
+    "Collagen + elastin = extracellular matrix (ECM).",
+    "The ECM is made by connective tissue cells (fibroblasts).",
+    "Scar tissue = too much connective tissue matrix."
+   ]
+  },
+  {
+   "t": "Viruses",
+   "s": "Lecture part 2 + Textbook",
+   "q": "On the MCAT, a bacterium carrying a lysogenic prophage is described as 'immune to superinfection.' This means it:",
+   "c": [
+    "Can't be infected by bacteria after a viral illness",
+    "Resists infection by additional phages of the same or a similar type",
+    "Can never enter the lytic cycle",
+    "Is resistant to all antibiotics"
+   ],
+   "a": 1,
+   "w": [
+    "That mixes up the clinical meaning. In medicine, a 'superinfection' is a second infection on top of the first, like Staph aureus pneumonia after the flu (from lecture). That isn't the meaning here.",
+    "Correct. In the phage chapter, a bacterium carrying a prophage is protected from being infected again by the same or similar phages. Same word, different meaning from the clinical sense, so read the context.",
+    "Prophages CAN switch to the lytic cycle when the cell is stressed.",
+    "Phage immunity has nothing to do with antibiotic resistance."
+   ],
+   "h": [
+    "Notice the context: 'lysogenic prophage' means we're in the bacteriophage chapter.",
+    "Here, superinfection = a second infection by the same type of phage, which the lysogen resists.",
+    "The clinical meaning (a second infection on top of the first) is the trap answer."
+   ]
+  },
+  {
+   "t": "Viruses",
+   "s": "Lecture part 2",
+   "q": "Creutzfeldt-Jakob disease (CJD) causes rapidly progressing dementia. Which statement about it is correct?",
+   "c": [
+    "It's caused by a retrovirus and treated with reverse transcriptase inhibitors.",
+    "It's caused by a viroid that infects human neurons.",
+    "It's caused by bacteria and cured with penicillin.",
+    "It's a prion disease: misfolded proteins make normal proteins misfold and stack up. It's incurable and fatal, and arises either spontaneously (very rarely) or from eating contaminated tissue."
+   ],
+   "a": 3,
+   "w": [
+    "CJD has no virus and no nucleic acid, so antiviral drugs don't work.",
+    "Viroids are mostly plant pathogens made of RNA. CJD is caused by a protein.",
+    "CJD isn't bacterial, and antibiotics do nothing for it.",
+    "Correct. The prion converts normal proteins into its misfolded (β-sheet) shape, and they pile up into aggregates in the brain. There's no cure, and it's 100% fatal. Main sources: spontaneous misfolding (extremely rare) or eating infected tissue, such as contaminated meat."
+   ],
+   "h": [
+    "CJD = the classic prion disease.",
+    "Prion = protein only, which misfolds others and makes aggregates that resist breakdown.",
+    "No nucleic acid and no cell, so antibiotics and antivirals are useless."
+   ]
+  },
+  {
+   "t": "Prokaryotes",
+   "s": "Lecture part 2",
+   "q": "A passage mentions Lactobacillus acidophilus and Staphylococcus aureus. Based on their names, their shapes are most likely:",
+   "c": [
+    "Both spiral",
+    "Lactobacillus spherical; Staphylococcus rod-shaped",
+    "Lactobacillus rod-shaped (bacillus); Staphylococcus spherical (coccus)",
+    "Both rod-shaped"
+   ],
+   "a": 2,
+   "w": [
+    "Neither name has 'spir' in it.",
+    "Reversed.",
+    "Correct. '-bacillus' means rod and '-coccus' means sphere. Lecture's tip: use name roots like these to work out shapes in passages.",
+    "'Staphylo-COCCUS' points to a sphere."
+   ],
+   "h": [
+    "Look for the root in each name: -bacillus = rod, -coccus = sphere, spir- = spiral.",
+    "Lacto-BACILLUS → rod. Staphylo-COCCUS → sphere.",
+    "(Bonus: Treponema pallidum, which causes syphilis, is spiral and is treated with penicillin G.)"
+   ]
   }
  ]
 };

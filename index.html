@@ -173,7 +173,7 @@ const SUBJECTS=[
  {id:"psych-soc",name:"Psychology and Sociology",chapters:["Biology and Behavior","Sensation and Perception","Learning and Memory","Cognition, Consciousness, and Language","Motivation, Emotion, and Stress","Identity and Personality","Psychological Disorders","Social Processes, Attitudes, and Behavior","Social Interaction","Social Thinking","Social Structure and Demographics","Social Stratification"]}
 ];
 /* Chapters that are built: id -> number of questions */
-const BUILT={"biology-01":64};
+const BUILT={"biology-01":81};
 
 /* ---------- helpers ---------- */
 const STATUSES=["new","learning","reviewing","mastered"];
@@ -272,7 +272,7 @@ function home(){
   <header>
     <div class="label">${esc(ch.subj.name)} · Chapter ${ch.i+1}</div>
     <h1>Chapter ${ch.i+1}: ${esc(ch.title)}</h1>
-    <p class="sub">${Q.length} questions built from the lecture, the review sheet and the Anki deck. Pick the piles you want to study, take the exam, and get a full walkthrough of every question you miss.</p>
+    <p class="sub">${Q.length} questions built from the lectures, the review sheet and the Anki deck. Pick the piles you want to study, take the exam, and get a full walkthrough of every question you miss.</p>
   </header>
   <section class="card" style="display:flex;flex-direction:column;gap:14px">
     <div class="row between"><h2>Your piles</h2><span class="src">Tap a pile to include or exclude it</span></div>
