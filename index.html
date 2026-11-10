@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCAT Chapter Exams</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one centered column (max 880px). Home = filters + bank; Exam = palette + question; Results = score, then missed-question walkthroughs. */
+:root{
+  --bg:#f3f5f7; --surface:#ffffff; --ink:#15212c; --muted:#5a6976; --line:#dbe1e6;
+  --accent:#1f5f8b; --accent-soft:#e3eef6;
+  --learn:#c2412d; --learn-soft:#fbe9e5;
+  --review:#b7791f; --review-soft:#fbf1df;
+  --master:#2f7d4f; --master-soft:#e3f2e8;
+  --new:#6b7785; --new-soft:#eceff2;
+  --display:"Fraunces", Georgia, serif;
+  --body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f161c; --surface:#18222b; --ink:#e6ecf1; --muted:#9aa8b4; --line:#2a3743;
+    --accent:#6fb0de; --accent-soft:#1c3243;
+    --learn:#f08a76; --learn-soft:#3a201b;
+    --review:#e7b45a; --review-soft:#372b16;
+    --master:#6cc794; --master-soft:#173225;
+    --new:#a3afba; --new-soft:#25303a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f161c; --surface:#18222b; --ink:#e6ecf1; --muted:#9aa8b4; --line:#2a3743;
+  --accent:#6fb0de; --accent-soft:#1c3243;
+  --learn:#f08a76; --learn-soft:#3a201b;
+  --review:#e7b45a; --review-soft:#372b16;
+  --master:#6cc794; --master-soft:#173225;
+  --new:#a3afba; --new-soft:#25303a;
+  color-scheme: dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+.wrap{max-width:880px;margin:0 auto;padding:24px 16px 64px;display:flex;flex-direction:column;gap:20px}
+h1,h2,h3{text-wrap:balance;margin:0}
+h1{font-family:var(--display);font-size:clamp(26px,4vw,34px);line-height:1.15}
+h2{font-family:var(--display);font-size:22px}
+h3{font-size:16px;font-weight:600}
+.sub{color:var(--muted);margin:4px 0 0;max-width:65ch}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.between{justify-content:space-between}
+.label{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn{border:1px solid var(--line);background:var(--surface);padding:9px 16px;border-radius:8px;font-weight:500}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+:root[data-theme="dark"] .btn.primary{color:#0f161c}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn.primary{color:#0f161c}}
+.btn.primary:disabled{opacity:.45;cursor:not-allowed}
+.btn.ghost{background:transparent}
+
+/* status tiles */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media (max-width:560px){.tiles{grid-template-columns:repeat(2,1fr)}}
+.tile{border:2px solid var(--line);border-radius:10px;padding:12px;text-align:left;background:var(--surface);display:flex;flex-direction:column;gap:2px;position:relative}
+.tile .n{font-family:var(--mono);font-size:28px;font-weight:600;line-height:1}
+.tile .t{font-weight:600;font-size:14px}
+.tile .d{font-size:12px;color:var(--muted)}
+.tile[aria-pressed="false"]{opacity:.5}
+.tile[aria-pressed="false"] .check{visibility:hidden}
+.check{position:absolute;top:10px;right:10px;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-size:12px;color:#fff}
+.tile.new .n{color:var(--new)} .tile.new[aria-pressed="true"]{border-color:var(--new);background:var(--new-soft)} .tile.new .check{background:var(--new)}
+.tile.learning .n{color:var(--learn)} .tile.learning[aria-pressed="true"]{border-color:var(--learn);background:var(--learn-soft)} .tile.learning .check{background:var(--learn)}
+.tile.reviewing .n{color:var(--review)} .tile.reviewing[aria-pressed="true"]{border-color:var(--review);background:var(--review-soft)} .tile.reviewing .check{background:var(--review)}
+.tile.mastered .n{color:var(--master)} .tile.mastered[aria-pressed="true"]{border-color:var(--master);background:var(--master-soft)} .tile.mastered .check{background:var(--master)}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:5px 12px;font-size:14px}
+.chip[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;white-space:nowrap}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.pill.new{background:var(--new-soft);color:var(--new)}
+.pill.learning{background:var(--learn-soft);color:var(--learn)}
+.pill.reviewing{background:var(--review-soft);color:var(--review)}
+.pill.mastered{background:var(--master-soft);color:var(--master)}
+
+select.status{border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:4px 6px;font-size:13px}
+
+/* bank */
+.bank{display:flex;flex-direction:column}
+.bank-row{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+.bank-row:first-child{border-top:0}
+.bank-row .q{font-size:14px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.bank-row .tp{font-size:12px;color:var(--muted)}
+@media (max-width:560px){.bank-row{grid-template-columns:34px 1fr}.bank-row select{grid-column:2}}
+
+/* exam */
+.examhead{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line)}
+.palette{display:flex;flex-wrap:wrap;gap:6px}
+.pal{width:34px;height:34px;border-radius:6px;border:1px solid var(--line);background:var(--surface);font-family:var(--mono);font-size:13px;position:relative}
+.pal.answered{background:var(--accent-soft);border-color:var(--accent)}
+.pal.current{outline:2px solid var(--ink);outline-offset:1px}
+.pal.flagged::after{content:"";position:absolute;top:-3px;right:-3px;width:9px;height:9px;border-radius:50%;background:var(--review)}
+.passage{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:8px;padding:14px 16px;white-space:pre-wrap;font-size:15px}
+.stem{font-size:18px;line-height:1.5;max-width:70ch}
+.choices{display:flex;flex-direction:column;gap:10px}
+.choice{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:12px 14px}
+.choice:hover{border-color:var(--accent)}
+.choice .ltr{width:28px;height:28px;border-radius:50%;border:1.5px solid var(--muted);display:grid;place-items:center;font-weight:600;font-size:14px}
+.choice[aria-checked="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.choice[aria-checked="true"] .ltr{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* results */
+.score{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center}
+@media (max-width:560px){.score{grid-template-columns:1fr}}
+.big{font-family:var(--mono);font-size:56px;font-weight:600;line-height:1}
+.bars{display:flex;flex-direction:column;gap:8px}
+.bar{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;font-size:14px}
+@media (max-width:560px){.bar{grid-template-columns:110px 1fr 48px}}
+.track{height:10px;background:var(--line);border-radius:999px;overflow:hidden}
+.fill{height:100%;background:var(--accent);border-radius:999px}
+.fill.lo{background:var(--learn)} .fill.mid{background:var(--review)} .fill.hi{background:var(--master)}
+.review{border-left:5px solid var(--learn)}
+.review.ok{border-left-color:var(--master)}
+.ans{border-radius:8px;padding:10px 12px;display:flex;flex-direction:column;gap:4px}
+.ans.bad{background:var(--learn-soft)}
+.ans.good{background:var(--master-soft)}
+.ans .h{font-weight:600;font-size:14px}
+.ans.bad .h{color:var(--learn)} .ans.good .h{color:var(--master)}
+.steps{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px}
+.steps li{padding-left:4px}
+details summary{cursor:pointer;color:var(--accent);font-weight:500}
+.other{font-size:14px;color:var(--muted);display:flex;flex-direction:column;gap:4px;margin-top:6px}
+.dialog{position:fixed;inset:0;background:rgba(10,15,20,.55);display:grid;place-items:center;padding:16px;z-index:20}
+.dialog .card{max-width:420px;width:100%;display:flex;flex-direction:column;gap:14px}
+.hidden{display:none !important}
+.src{font-size:12px;color:var(--muted)}
+@media (prefers-reduced-motion: reduce){*{transition:none !important;animation:none !important}}
+
+nav .back{color:var(--accent);text-decoration:none;font-weight:500}
+nav .back:hover{text-decoration:underline}
+.chaplist{display:flex;flex-direction:column}
+.chap{display:grid;grid-template-columns:32px 1fr auto;gap:10px;align-items:center;padding:10px 8px;border-top:1px solid var(--line);color:inherit;text-decoration:none;border-radius:6px}
+.chap:first-child{border-top:0}
+a.chap:hover{background:var(--accent-soft)}
+a.chap .ct{font-weight:600;color:var(--accent)}
+.chap .num{color:var(--muted)}
+.chap.off .ct{color:var(--muted)}
+.soon{font-size:12px;color:var(--muted);border:1px dashed var(--line);border-radius:999px;padding:2px 10px;white-space:nowrap}
+.mini{display:flex;gap:4px}
+@media (max-width:560px){.chap{grid-template-columns:26px 1fr}.chap .mini,.chap .soon{grid-column:2;justify-self:start}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<div class="dialog hidden" id="dlg" role="dialog" aria-modal="true"><div class="card"><div id="dlgText"></div><div class="row" style="justify-content:flex-end"><button class="btn ghost" id="dlgNo">Cancel</button><button class="btn primary" id="dlgYes">Confirm</button></div></div></div>
+<script>
+/* ---------- Course map ---------- */
+const SUBJECTS=[
+ {id:"biology",name:"Biology",chapters:["The Cell","Reproduction","Embryogenesis and Development","The Nervous System","The Endocrine System","The Respiratory System","The Cardiovascular System","The Immune System","The Digestive System","Homeostasis","The Musculoskeletal System","Genetics and Evolution"]},
+ {id:"general-chemistry",name:"General Chemistry",chapters:["Atomic Structure","The Periodic Table","Bonding and Chemical Interactions","Compounds and Stoichiometry","Chemical Kinetics","Equilibrium","Thermochemistry","The Gas Phase","Solutions","Acids and Bases","Oxidation–Reduction Reactions","Electrochemistry"]},
+ {id:"organic-chemistry",name:"Organic Chemistry",chapters:["Nomenclature","Isomers","Bonding","Analyzing Organic Reactions","Alcohols","Aldehydes and Ketones I: Electrophilicity and Oxidation–Reduction","Aldehydes and Ketones II: Enolates","Carboxylic Acids","Carboxylic Acid Derivatives","Nitrogen- and Phosphorus-Containing Compounds","Spectroscopy","Separations and Purifications"]},
+ {id:"biochemistry",name:"Biochemistry",chapters:["Amino Acids, Peptides, and Proteins","Enzymes","Nonenzymatic Protein Function and Protein Analysis","Carbohydrate Structure and Function","Lipid Structure and Function","DNA and Biotechnology","RNA and the Genetic Code","Biological Membranes","Carbohydrate Metabolism I","Carbohydrate Metabolism II","Lipid and Amino Acid Metabolism","Bioenergetics and Regulation of Metabolism"]},
+ {id:"physics",name:"Physics and Math",chapters:["Kinematics and Dynamics","Work and Energy","Thermodynamics","Fluids","Electrostatics and Magnetism","Circuits","Waves and Sound","Light and Optics","Atomic and Nuclear Phenomena","Mathematics","Reasoning About the Design and Execution of Research","Data-Based and Statistical Reasoning"]},
+ {id:"psych-soc",name:"Psychology and Sociology",chapters:["Biology and Behavior","Sensation and Perception","Learning and Memory","Cognition, Consciousness, and Language","Motivation, Emotion, and Stress","Identity and Personality","Psychological Disorders","Social Processes, Attitudes, and Behavior","Social Interaction","Social Thinking","Social Structure and Demographics","Social Stratification"]}
+];
+/* Chapters that are built: id -> number of questions */
+const BUILT={"biology-01":64};
+
+/* ---------- helpers ---------- */
+const STATUSES=["new","learning","reviewing","mastered"];
+const SLABEL={new:"Unseen",learning:"Learning",reviewing:"Reviewing",mastered:"Mastered"};
+const SDESC={new:"Not attempted yet",learning:"Missed most recently",reviewing:"Right once, prove it again",mastered:"Right twice in a row"};
+const L="ABCD";
+const app=document.getElementById("app");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pad=n=>String(n).padStart(2,"0");
+const chapId=(s,i)=>`${s.id}-${pad(i+1)}`;
+function findChap(id){for(const s of SUBJECTS){const i=s.chapters.findIndex((c,k)=>chapId(s,k)===id);if(i>=0)return {subj:s,i,title:s.chapters[i]};}return null;}
+function loadStore(id){
+  const base={status:{},filters:{status:[...STATUSES],topics:null},count:"all",shuffle:true};
+  try{const s=JSON.parse(localStorage.getItem("mcat-"+id));if(s&&s.status)return Object.assign(base,s);}catch(e){}
+  return base;
+}
+function saveStore(id,s){try{localStorage.setItem("mcat-"+id,JSON.stringify(s));}catch(e){}}
+function confirmBox(html,yes,onYes){
+  const d=document.getElementById("dlg");document.getElementById("dlgText").innerHTML=html;
+  const y=document.getElementById("dlgYes");y.textContent=yes;d.classList.remove("hidden");y.focus();
+  const close=()=>d.classList.add("hidden");
+  y.onclick=()=>{close();onYes();};document.getElementById("dlgNo").onclick=close;
+}
+function fmt(ms){const s=Math.floor(ms/1000);return `${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`;}
+
+/* ---------- routing ---------- */
+let C=null;          // current chapter context
+let exam=null,timer=null;
+function route(){
+  clearInterval(timer);exam=null;
+  const h=location.hash.slice(1);
+  const ch=h&&findChap(h);
+  if(ch&&BUILT[h]) openChapter(h,ch); else courseHome();
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);
+
+/* ---------- course home ---------- */
+function courseHome(){
+  document.title="MCAT Chapter Exams";
+  const built=Object.keys(BUILT).length,total=SUBJECTS.reduce((a,s)=>a+s.chapters.length,0);
+  app.innerHTML=`
+  <header>
+    <div class="label">MCAT content review</div>
+    <h1>Chapter Exams</h1>
+    <p class="sub">One practice exam per chapter, in study order. Every question sorts itself into Learning, Reviewing or Mastered as you go, and every miss comes with a full walkthrough. Your progress is saved in this browser and is yours alone.</p>
+    <p class="sub mono" style="margin-top:8px">${built} of ${total} chapters ready</p>
+  </header>
+  ${SUBJECTS.map((s,si)=>{
+    const ready=s.chapters.filter((c,i)=>BUILT[chapId(s,i)]).length;
+    return `<section class="card" style="display:flex;flex-direction:column;gap:10px">
+      <div class="row between"><h2><span class="mono" style="color:var(--muted);font-size:16px">${si+1}</span> ${esc(s.name)}</h2><span class="src">${ready}/${s.chapters.length} ready</span></div>
+      <div class="chaplist">${s.chapters.map((c,i)=>{
+        const id=chapId(s,i),n=BUILT[id];
+        if(!n)return `<div class="chap off"><span class="mono num">${i+1}</span><span class="ct">Chapter ${i+1}: ${esc(c)}</span><span class="soon">Coming soon</span></div>`;
+        const st=loadStore(id).status,cnt={new:n,learning:0,reviewing:0,mastered:0};
+        Object.values(st).forEach(v=>{if(cnt[v]!==undefined&&v!=="new"){cnt[v]++;cnt.new--;}});
+        return `<a class="chap" href="#${id}"><span class="mono num">${i+1}</span><span class="ct">Chapter ${i+1}: ${esc(c)}<span class="src" style="display:block">${n} questions</span></span>
+          <span class="mini">${["learning","reviewing","mastered"].map(k=>`<span class="pill ${k}" title="${SLABEL[k]}">${cnt[k]}</span>`).join("")}</span></a>`;
+      }).join("")}</div></section>`;}).join("")}`;
+}
+
+/* ---------- chapter ---------- */
+function openChapter(id,ch){
+  const data=window.CHAPTER_DATA&&window.CHAPTER_DATA[id];
+  if(!data){
+    app.innerHTML=`<p class="sub">Loading chapter…</p>`;
+    const sc=document.createElement("script");sc.src=`chapters/${id}.js`;
+    sc.onload=()=>route();
+    sc.onerror=()=>{app.innerHTML=`<p class="sub">This chapter couldn't load. Check your connection and refresh the page.</p><a class="btn" href="#">Back to all chapters</a>`;};
+    document.head.appendChild(sc);return;
+  }
+  const Q=data.Q.map((q,i)=>Object.assign({id:"q"+(i+1)},q));
+  const TOPICS=[...new Set(Q.map(q=>q.t))];
+  const store=loadStore(id);if(!store.filters.topics)store.filters.topics=[...TOPICS];
+  C={id,ch,Q,P:data.P,TOPICS,store,save:()=>saveStore(id,store),st:qid=>store.status[qid]||"new"};
+  document.title=`Chapter ${ch.i+1}: ${ch.title} · ${ch.subj.name}`;
+  home();
+}
+function statusSelect(q){
+  return `<select class="status" id="sel-${q.id}" aria-label="Status for question ${q.id.slice(1)}" data-id="${q.id}">${STATUSES.map(s=>`<option value="${s}"${C.st(q.id)===s?" selected":""}>${SLABEL[s]}</option>`).join("")}</select>`;
+}
+function bindSelects(after){
+  app.querySelectorAll("select.status[data-id]").forEach(s=>s.onchange=()=>{C.store.status[s.dataset.id]=s.value;C.save();after&&after();});
+}
+function pool(){return C.Q.filter(q=>C.store.filters.status.includes(C.st(q.id))&&C.store.filters.topics.includes(q.t));}
+
+function home(){
+  clearInterval(timer);
+  const {store,Q,TOPICS,ch}=C;
+  const counts={};STATUSES.forEach(s=>counts[s]=Q.filter(q=>C.st(q.id)===s).length);
+  const p=pool();
+  const n=store.count==="all"?p.length:Math.min(+store.count,p.length);
+  app.innerHTML=`
+  <nav><a href="#" class="back">← All chapters</a></nav>
+  <header>
+    <div class="label">${esc(ch.subj.name)} · Chapter ${ch.i+1}</div>
+    <h1>Chapter ${ch.i+1}: ${esc(ch.title)}</h1>
+    <p class="sub">${Q.length} questions built from the lecture, the review sheet and the Anki deck. Pick the piles you want to study, take the exam, and get a full walkthrough of every question you miss.</p>
+  </header>
+  <section class="card" style="display:flex;flex-direction:column;gap:14px">
+    <div class="row between"><h2>Your piles</h2><span class="src">Tap a pile to include or exclude it</span></div>
+    <div class="tiles">${STATUSES.map(s=>`<button class="tile ${s}" id="tile-${s}" data-s="${s}" aria-pressed="${store.filters.status.includes(s)}"><span class="check">✓</span><span class="n">${counts[s]}</span><span class="t">${SLABEL[s]}</span><span class="d">${SDESC[s]}</span></button>`).join("")}</div>
+    <div class="label">Topics</div>
+    <div class="chips">${TOPICS.map(t=>`<button class="chip" data-t="${esc(t)}" aria-pressed="${store.filters.topics.includes(t)}">${esc(t)} <span class="mono">${Q.filter(q=>q.t===t).length}</span></button>`).join("")}</div>
+    <div class="row between">
+      <div class="row">
+        <label class="label" for="cnt">Questions</label>
+        <select id="cnt" class="status">${["10","20","30","all"].map(v=>`<option value="${v}"${store.count===v?" selected":""}>${v==="all"?"All matching":v}</option>`).join("")}</select>
+        <label class="row" style="gap:6px;font-size:14px"><input type="checkbox" id="shuf"${store.shuffle?" checked":""}> Shuffle</label>
+      </div>
+      <button class="btn primary" id="start"${n?"":" disabled"}>Start exam · ${n} question${n===1?"":"s"}</button>
+    </div>
+    ${n?"":`<p class="sub">No questions match these filters. Turn on another pile or topic.</p>`}
+  </section>
+  <section class="card">
+    <div class="row between" style="margin-bottom:6px"><h2>Question bank</h2><button class="btn ghost" id="reset">Reset this chapter</button></div>
+    <p class="sub" style="margin-bottom:8px">Piles update after each exam: miss it → Learning, right once → Reviewing, right twice in a row → Mastered. You can also move any question by hand.</p>
+    <div class="bank">${Q.filter(q=>store.filters.topics.includes(q.t)&&store.filters.status.includes(C.st(q.id))).map(q=>`
+      <div class="bank-row"><span class="mono" style="color:var(--muted)">${q.id.slice(1)}</span>
+        <div><div class="q">${esc(q.q)}</div><div class="tp">${esc(q.t)} · ${esc(q.s)}</div></div>
+        ${statusSelect(q)}</div>`).join("")||`<p class="sub">Nothing in the selected piles.</p>`}</div>
+  </section>`;
+  app.querySelectorAll(".tile").forEach(b=>b.onclick=()=>{const s=b.dataset.s,f=store.filters.status;store.filters.status=f.includes(s)?f.filter(x=>x!==s):[...f,s];C.save();home();});
+  app.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{const t=b.dataset.t,f=store.filters.topics;store.filters.topics=f.includes(t)?f.filter(x=>x!==t):[...f,t];C.save();home();});
+  document.getElementById("cnt").onchange=e=>{store.count=e.target.value;C.save();home();};
+  document.getElementById("shuf").onchange=e=>{store.shuffle=e.target.checked;C.save();};
+  document.getElementById("start").onclick=()=>startExam(p,n);
+  document.getElementById("reset").onclick=()=>confirmBox("<h3>Reset this chapter?</h3><p class='sub'>Every question in this chapter goes back to Unseen. Other chapters are not affected.</p>","Reset",()=>{store.status={};C.save();home();});
+  bindSelects(home);
+}
+
+function startExam(p,n,keepOrder){
+  let list=[...p];
+  if(C.store.shuffle&&!keepOrder){
+    const groups=[],seen={};
+    list.forEach(q=>{if(q.p){if(!seen[q.p]){seen[q.p]=[];groups.push(seen[q.p]);}seen[q.p].push(q);}else groups.push([q]);});
+    for(let i=groups.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[groups[i],groups[j]]=[groups[j],groups[i]];}
+    list=groups.flat();
+  }
+  exam={qs:list.slice(0,n),ans:{},flag:{},i:0,start:Date.now()};
+  clearInterval(timer);
+  timer=setInterval(()=>{const el=document.getElementById("clock");if(el)el.textContent=fmt(Date.now()-exam.start);},1000);
+  renderQ();
+}
+function renderQ(){
+  const q=exam.qs[exam.i],sel=exam.ans[q.id];
+  app.innerHTML=`
+  <div class="examhead">
+    <div class="row between">
+      <div class="row"><strong>Question ${exam.i+1} of ${exam.qs.length}</strong><span class="pill ${C.st(q.id)}">${SLABEL[C.st(q.id)]}</span></div>
+      <div class="row"><span class="mono" id="clock" aria-label="Elapsed time">${fmt(Date.now()-exam.start)}</span><button class="btn" id="end">End exam</button></div>
+    </div>
+    <div class="palette" style="margin-top:10px">${exam.qs.map((x,k)=>`<button class="pal${exam.ans[x.id]!==undefined?" answered":""}${exam.flag[x.id]?" flagged":""}${k===exam.i?" current":""}" data-k="${k}" aria-label="Go to question ${k+1}">${k+1}</button>`).join("")}</div>
+  </div>
+  <section class="card" style="display:flex;flex-direction:column;gap:16px">
+    <div class="label">${esc(q.t)}</div>
+    ${q.p?`<div class="passage"><div class="label" style="margin-bottom:6px">Passage</div>${esc(C.P[q.p])}</div>`:""}
+    <div class="stem">${esc(q.q)}</div>
+    <div class="choices" role="radiogroup" aria-label="Answer choices">${q.c.map((c,k)=>`<button class="choice" role="radio" aria-checked="${sel===k}" data-k="${k}" id="ch-${k}"><span class="ltr">${L[k]}</span><span>${esc(c)}</span></button>`).join("")}</div>
+    <div class="row between">
+      <button class="btn ghost" id="flag">${exam.flag[q.id]?"Unflag":"Flag for review"}</button>
+      <div class="row"><button class="btn" id="prev"${exam.i===0?" disabled":""}>Previous</button>
+      ${exam.i<exam.qs.length-1?`<button class="btn primary" id="next">Next</button>`:`<button class="btn primary" id="finish">Finish &amp; see results</button>`}</div>
+    </div>
+  </section>`;
+  app.querySelectorAll(".choice").forEach(b=>b.onclick=()=>{exam.ans[q.id]=+b.dataset.k;renderQ();});
+  app.querySelectorAll(".pal").forEach(b=>b.onclick=()=>{exam.i=+b.dataset.k;renderQ();});
+  document.getElementById("flag").onclick=()=>{exam.flag[q.id]=!exam.flag[q.id];renderQ();};
+  document.getElementById("prev").onclick=()=>{exam.i--;renderQ();};
+  const nx=document.getElementById("next");if(nx)nx.onclick=()=>{exam.i++;renderQ();window.scrollTo(0,0);};
+  const done=()=>{const left=exam.qs.filter(x=>exam.ans[x.id]===undefined).length;
+    confirmBox(`<h3>End the exam?</h3><p class="sub">${left?`You have ${left} unanswered question${left===1?"":"s"}. Blank questions count as wrong.`:"All questions answered."}</p>`,"See results",results);};
+  const fn=document.getElementById("finish");if(fn)fn.onclick=done;
+  document.getElementById("end").onclick=done;
+}
+document.addEventListener("keydown",e=>{
+  if(!exam||exam.done||!document.getElementById("dlg").classList.contains("hidden"))return;
+  if(e.target.tagName==="SELECT"||e.target.tagName==="INPUT")return;
+  const k=e.key.toUpperCase();
+  if(k.length===1&&"ABCD".includes(k)){exam.ans[exam.qs[exam.i].id]=L.indexOf(k);renderQ();}
+  else if(e.key==="ArrowRight"&&exam.i<exam.qs.length-1){exam.i++;renderQ();}
+  else if(e.key==="ArrowLeft"&&exam.i>0){exam.i--;renderQ();}
+});
+
+function results(){
+  clearInterval(timer);exam.done=true;
+  const took=Date.now()-exam.start,moves={learning:0,reviewing:0,mastered:0};
+  exam.qs.forEach(q=>{
+    const ok=exam.ans[q.id]===q.a,prev=C.st(q.id);
+    const next=ok?(prev==="reviewing"||prev==="mastered"?"mastered":"reviewing"):"learning";
+    C.store.status[q.id]=next;if(next!==prev)moves[next]++;
+  });
+  C.save();
+  const right=exam.qs.filter(q=>exam.ans[q.id]===q.a),wrong=exam.qs.filter(q=>exam.ans[q.id]!==q.a);
+  const pct=Math.round(100*right.length/exam.qs.length);
+  const byT=C.TOPICS.map(t=>{const qs=exam.qs.filter(q=>q.t===t);return {t,n:qs.length,r:qs.filter(q=>exam.ans[q.id]===q.a).length};}).filter(x=>x.n);
+  const cls=v=>v<60?"lo":v<80?"mid":"hi";
+  app.innerHTML=`
+  <nav><a href="#" class="back">← All chapters</a></nav>
+  <header><div class="label">Chapter ${C.ch.i+1}: ${esc(C.ch.title)} · Results</div><h1>${pct>=80?"Strong work.":pct>=60?"Getting there.":"Good diagnostic run."} Here's what to fix.</h1></header>
+  <section class="card score">
+    <div><div class="big">${right.length}<span style="color:var(--muted);font-size:28px">/${exam.qs.length}</span></div><div class="mono" style="color:var(--muted)">${pct}% · ${fmt(took)} total · ${fmt(took/exam.qs.length)} per question</div></div>
+    <div class="bars">${byT.map(x=>{const v=Math.round(100*x.r/x.n);return `<div class="bar"><span>${esc(x.t)}</span><div class="track"><div class="fill ${cls(v)}" style="width:${Math.max(v,2)}%"></div></div><span class="mono">${x.r}/${x.n}</span></div>`;}).join("")}</div>
+  </section>
+  <section class="card row" style="gap:14px">
+    <strong>Pile changes:</strong>
+    <span class="pill learning">${moves.learning} → Learning</span>
+    <span class="pill reviewing">${moves.reviewing} → Reviewing</span>
+    <span class="pill mastered">${moves.mastered} → Mastered</span>
+    <span class="src">MCAT pace target: about 1:35 per question.</span>
+  </section>
+  <div class="row">
+    ${wrong.length?`<button class="btn primary" id="retry">Retake the ${wrong.length} I missed</button>`:""}
+    <button class="btn" id="home">Back to this chapter</button>
+  </div>
+  ${wrong.length?`<h2>Questions you missed (${wrong.length})</h2>`:`<h2>You got every question right.</h2>`}
+  ${wrong.map(q=>reviewCard(q,false)).join("")}
+  ${right.length?`<details class="card"><summary>Questions you got right (${right.length}): open to review explanations</summary><div style="display:flex;flex-direction:column;gap:16px;margin-top:16px">${right.map(q=>reviewCard(q,true)).join("")}</div></details>`:""}`;
+  bindSelects();
+  const r=document.getElementById("retry");if(r)r.onclick=()=>startExam(wrong,wrong.length,true);
+  document.getElementById("home").onclick=()=>{exam=null;home();window.scrollTo(0,0);};
+  window.scrollTo(0,0);
+}
+function reviewCard(q,ok){
+  const your=exam.ans[q.id],num=exam.qs.indexOf(q)+1;
+  const others=[0,1,2,3].filter(k=>k!==q.a&&k!==your);
+  return `<article class="card review${ok?" ok":""}" style="display:flex;flex-direction:column;gap:12px">
+    <div class="row between"><span class="label">Q${num} · ${esc(q.t)} · from ${esc(q.s)}</span>${statusSelect(q)}</div>
+    ${q.p?`<details><summary>Show passage</summary><div class="passage" style="margin-top:8px">${esc(C.P[q.p])}</div></details>`:""}
+    <div class="stem" style="font-size:16px">${esc(q.q)}</div>
+    ${ok?"":(your===undefined?`<div class="ans bad"><span class="h">You left this blank</span><span>Blank answers count as wrong. On the real MCAT there's no penalty for guessing, so never leave one empty.</span></div>`:
+      `<div class="ans bad"><span class="h">Your answer: ${L[your]}. ${esc(q.c[your])}</span><span><strong>Why it's wrong:</strong> ${esc(q.w[your])}</span></div>`)}
+    <div class="ans good"><span class="h">Correct answer: ${L[q.a]}. ${esc(q.c[q.a])}</span><span><strong>Why it's right:</strong> ${esc(q.w[q.a])}</span></div>
+    <div><h3 style="margin-bottom:6px">How to solve it</h3><ol class="steps">${q.h.map(s=>`<li>${esc(s)}</li>`).join("")}</ol></div>
+    ${others.length?`<details><summary>Why the other choices are wrong</summary><div class="other">${others.map(k=>`<div><strong>${L[k]}.</strong> ${esc(q.w[k])}</div>`).join("")}</div></details>`:""}
+  </article>`;
+}
+route();
+
+</script>
+</body>
+</html>
