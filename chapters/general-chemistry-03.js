@@ -4,7 +4,8 @@ window.CHAPTER_DATA["general-chemistry-03"]={
   "P1": "A student compares the boiling points of several nonpolar hydrocarbons:\nmethane (CH₄): −162 °C\nn-pentane (5 carbons, unbranched chain): 36 °C\n2-methylbutane (5 carbons, one branch): 28 °C\n2,2-dimethylpropane (5 carbons, highly branched, nearly spherical): 10 °C\nn-hexane (6 carbons, unbranched): 69 °C\nn-octane (8 carbons, unbranched): 126 °C\nAll of these molecules have only C–C and C–H bonds.",
   "P2": "Boron trifluoride (BF₃) is a flat (trigonal planar) molecule in which boron has only six valence electrons and an empty p orbital. When ammonia (NH₃) is added, the lone pair on nitrogen forms a bond to boron, producing the adduct F₃B–NH₃. In the body, a related type of bond holds O₂ in hemoglobin: the Fe²⁺ ion at the center of each heme is held by a histidine nitrogen on one side and binds O₂ on the other, with the ligand electrons going into iron's d orbitals. In methemoglobinemia, iron is oxidized to Fe³⁺ and can no longer carry O₂ effectively.",
   "P3": "A student is asked to predict the shapes of five molecules using VSEPR theory: CO₂, BF₃, CH₄, NH₃ and H₂O. She also examines SF₆ and notices that sulfur forms six bonds. She claims: (1) NH₃ is trigonal planar; (2) H₂O and CO₂ are both linear; (3) CH₄, NH₃ and H₂O all have four electron groups around the central atom; (4) SF₆ breaks the octet rule because sulfur is in period 3.",
-  "P4": "In water, an aldehyde or ketone carbonyl carbon is sp² hybridized and trigonal planar. When a nucleophile adds to it, the carbon becomes sp³ and tetrahedral, forming a tetrahedral carbonyl addition intermediate (TCAI). Similar planar-to-tetrahedral changes happen when a carbocation forms in an SN1 reaction and is then attacked by solvent, and when glucose's open-chain aldehyde is attacked by its own C-5 hydroxyl to form a ring with a new anomeric carbon (C-1)."
+  "P4": "In water, an aldehyde or ketone carbonyl carbon is sp² hybridized and trigonal planar. When a nucleophile adds to it, the carbon becomes sp³ and tetrahedral, forming a tetrahedral carbonyl addition intermediate (TCAI). Similar planar-to-tetrahedral changes happen when a carbocation forms in an SN1 reaction and is then attacked by solvent, and when glucose's open-chain aldehyde is attacked by its own C-5 hydroxyl to form a ring with a new anomeric carbon (C-1).",
+  "P5": "A student looks up the boiling points of butane and four molecules in which one hydrogen on carbon 2 has been replaced:\nbutane (C₄H₁₀): 0.5 °C\n2-fluorobutane: 25 °C\n2-chlorobutane: 68 °C\n2-bromobutane: 91 °C\n2-butanol (–OH): 99.5 °C\nShe expected 2-fluorobutane to boil highest of the haloalkanes, because the C–F bond is the most polar."
  },
  "Q": [
   {
@@ -980,6 +981,284 @@ window.CHAPTER_DATA["general-chemistry-03"]={
     "Count the ligands: 4 + 1 + 1.",
     "6 → octahedral.",
     "d orbitals involved."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "Hybridization recap",
+   "q": "Why does a double or triple bond count as only ONE electron domain when you find hybridization?",
+   "c": [
+    "Multiple bonds are ignored completely.",
+    "Double bonds have fewer electrons than single bonds.",
+    "π bonds are made from hybrid orbitals.",
+    "Only the σ bond sits in a hybrid orbital; the π bonds are made from leftover, unhybridized p orbitals, so they don't use up any extra hybrid orbitals"
+   ],
+   "a": 3,
+   "w": [
+    "They count once (as a σ).",
+    "More electrons, not fewer.",
+    "π bonds use pure p orbitals (side-by-side overlap).",
+    "Correct. Each single bond, multiple bond (its σ part) and lone pair takes one hybrid orbital. That's why any atom with a double bond is at most sp², and a triple-bonded atom is sp."
+   ],
+   "h": [
+    "σ uses a hybrid orbital.",
+    "π uses a pure p orbital.",
+    "One domain per σ or lone pair."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "Hybridization recap",
+   "q": "What is the hybridization of a hydrogen atom in CH₄?",
+   "c": [
+    "It isn't hybridized: hydrogen only has one orbital (1s), and hybridization requires mixing two or more atomic orbitals",
+    "sp",
+    "sp³, like carbon",
+    "sp²"
+   ],
+   "a": 0,
+   "w": [
+    "Correct. Each C–H bond is a σ bond from head-on overlap of a carbon sp³ orbital with a hydrogen 1s orbital.",
+    "No.",
+    "Only carbon is sp³.",
+    "No."
+   ],
+   "h": [
+    "How many orbitals does H have?",
+    "Just 1s.",
+    "Nothing to mix."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "Hybridization recap + Anki deck",
+   "q": "CH₄, NH₃ and H₂O all have the same ______ but different ______.",
+   "c": [
+    "molecular geometry; electron geometry",
+    "number of bonds; number of domains",
+    "hybridization; electron geometry",
+    "electron geometry (tetrahedral, 4 domains, sp³); molecular geometry (tetrahedral, trigonal pyramidal, bent)"
+   ],
+   "a": 3,
+   "w": [
+    "Reversed.",
+    "They have different numbers of bonds but the same number of domains.",
+    "Their hybridization and electron geometry are the same.",
+    "Correct. Electron geometry asks 'how many domains, and what shape if all were bonds?' Molecular geometry looks only at where the ATOMS are; lone pairs are invisible but still push."
+   ],
+   "h": [
+    "Count domains: all 4.",
+    "Electron geometry = all domains.",
+    "Molecular geometry = atoms only."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "Hybridization recap correction",
+   "q": "What actually drives electron domains as far apart as possible in VSEPR?",
+   "c": [
+    "Magnetic fields from electron spin",
+    "Gravity",
+    "Electrostatic (Coulomb) repulsion between negatively charged electron pairs, in bonds and in lone pairs",
+    "Attraction to neighboring molecules"
+   ],
+   "a": 2,
+   "w": [
+    "The lecture attributed it to spin magnetic dipoles. Spin magnetism is tiny here; VSEPR is about like charges repelling.",
+    "Negligible.",
+    "Correct. Like charges repel until the domains are as far apart as geometry allows (180°, 120°, 109.5°…).",
+    "That's intermolecular."
+   ],
+   "h": [
+    "Electrons are negative.",
+    "Like charges repel.",
+    "Coulomb's law."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "Hybridization recap",
+   "q": "How are the bonds in formaldehyde (H₂C=O) best described?",
+   "c": [
+    "C and O are both sp²: the C=O is one σ bond (sp²–sp² head-on overlap) plus one π bond (side-by-side overlap of unhybridized p orbitals); each C–H is a σ bond (sp²–1s); oxygen's two lone pairs sit in sp² orbitals; trigonal planar around C",
+    "C is sp³; the C=O is two σ bonds.",
+    "C is sp; O is sp³.",
+    "The C=O has no π bond."
+   ],
+   "a": 0,
+   "w": [
+    "Correct. An atom needs a free p orbital to make a π bond, so it can't be sp³. Oxygen: 1 bond + 2 lone pairs = 3 domains → sp².",
+    "3 domains on C → sp².",
+    "C has 3 domains.",
+    "A double bond is σ + π."
+   ],
+   "h": [
+    "Count C domains: 3.",
+    "O domains: 1 bond + 2 lone pairs.",
+    "σ + π for the double bond."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "Hybridization recap",
+   "q": "In hydrogen cyanide (H–C≡N), which description is correct?",
+   "c": [
+    "C is sp³ and the molecule is bent.",
+    "C is sp² with one π bond.",
+    "C and N are both sp; the molecule is linear (180°); C≡N = 1 σ + 2 π, with the two π bonds at right angles (one above/below, one front/back); nitrogen's lone pair sits in an sp orbital",
+    "N is sp³."
+   ],
+   "a": 2,
+   "w": [
+    "2 domains → sp, linear.",
+    "A triple bond has 2 π bonds.",
+    "Correct. Two leftover p orbitals on each atom make the two π bonds.",
+    "N: 1 triple bond + 1 lone pair = 2 domains → sp."
+   ],
+   "h": [
+    "C: H bond + triple bond = 2 domains.",
+    "2 → sp, linear.",
+    "Triple = σ + 2π."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "Hybridization recap correction",
+   "q": "Which is a good textbook example of a molecule with an expanded octet and a perfectly octahedral shape?",
+   "c": [
+    "SF₆ (6 bonds, 0 lone pairs → sp³d², octahedral, all 90°). PCl₅ is the classic 5-domain example (sp³d, trigonal bipyramidal)",
+    "XeF₆",
+    "CH₄",
+    "NH₃"
+   ],
+   "a": 0,
+   "w": [
+    "Correct. Both S and P are in period 3, so they can expand their octets.",
+    "The lecture used XeF₆, but xenon there has 6 bonds PLUS a lone pair (7 domains), giving a distorted octahedron, which is why it 'didn't follow the rules.'",
+    "No expanded octet.",
+    "No."
+   ],
+   "h": [
+    "Need 6 bonds, 0 lone pairs.",
+    "Period 3 central atom.",
+    "SF₆."
+   ]
+  },
+  {
+   "t": "Intermolecular Forces",
+   "s": "IMF lecture",
+   "q": "Which statement about intermolecular forces is correct?",
+   "c": [
+    "They are covalent bonds between molecules.",
+    "They are NON-bonding attractions between molecules; melting and boiling overcome these forces, not the covalent bonds inside the molecules. A 'hydrogen bond' isn't a true bond either",
+    "They only exist in solids.",
+    "They're stronger than covalent bonds."
+   ],
+   "a": 1,
+   "w": [
+    "The lecture's main point: they're non-bonding.",
+    "Correct. When water boils, H₂O molecules separate; the O–H bonds stay intact.",
+    "Present in liquids and gases too.",
+    "Much weaker."
+   ],
+   "h": [
+    "Inter = between.",
+    "Not bonds.",
+    "Phase changes break IMFs."
+   ]
+  },
+  {
+   "t": "Intermolecular Forces",
+   "s": "Passage + IMF lecture",
+   "p": "P5",
+   "q": "Why does 2-butanol boil about 99 °C higher than butane?",
+   "c": [
+    "2-butanol is ionic.",
+    "2-butanol is much heavier.",
+    "Its –OH group gives it an H-bond donor (H on O) and an acceptor (O lone pairs), so the molecules hydrogen-bond to each other; butane only has London dispersion forces",
+    "Butane has more hydrogen bonds."
+   ],
+   "a": 2,
+   "w": [
+    "Covalent molecule.",
+    "Only modestly heavier.",
+    "Correct. (The molar masses are similar, 74 vs 58 g/mol, so size alone can't explain a ~99 °C jump.)",
+    "Butane has no O, N or F."
+   ],
+   "h": [
+    "What group was added?",
+    "–OH = H-bond.",
+    "Butane: dispersion only."
+   ]
+  },
+  {
+   "t": "Intermolecular Forces",
+   "s": "Passage + IMF lecture",
+   "p": "P5",
+   "q": "Why does boiling point rise from 2-fluorobutane to 2-chlorobutane to 2-bromobutane, even though C–F is the most polar bond?",
+   "c": [
+    "Fluorine forms hydrogen bonds here.",
+    "Larger halogens have bigger, more polarizable electron clouds, so London dispersion forces grow (F < Cl < Br) and outweigh the dipole differences",
+    "C–Br is the most polar bond.",
+    "Bromine forms ionic bonds."
+   ],
+   "a": 1,
+   "w": [
+    "F has no H attached in this molecule (the H is on carbon), so there's no H-bond donor.",
+    "Correct. The lecture didn't figure this out live; polarizability is the answer. All three are polar (dipole–dipole), but dispersion scales with electron count and cloud size.",
+    "C–F is the most polar.",
+    "Covalent."
+   ],
+   "h": [
+    "Size of the halogen.",
+    "Bigger cloud → more polarizable.",
+    "More dispersion → higher boiling point."
+   ]
+  },
+  {
+   "t": "Intermolecular Forces",
+   "s": "IMF lecture",
+   "q": "A drop of acetone or isopropyl alcohol on your skin evaporates within seconds, but water lingers. What does this tell you?",
+   "c": [
+    "Acetone has stronger IMFs than water.",
+    "Vapor pressure is unrelated to evaporation.",
+    "Water has a higher vapor pressure.",
+    "Acetone and isopropyl alcohol have weaker IMFs than water → lower boiling points and HIGHER vapor pressures at room temperature"
+   ],
+   "a": 3,
+   "w": [
+    "Opposite.",
+    "High vapor pressure = evaporates easily.",
+    "Water's is lower.",
+    "Correct. Vapor pressure = how much vapor builds up in a closed container at a given temperature. Low boiling point ↔ high vapor pressure. (The lecture said 'higher boiling points' here; it meant lower.)"
+   ],
+   "h": [
+    "Fast evaporation = high vapor pressure.",
+    "High vapor pressure = weak IMFs.",
+    "Low boiling point."
+   ]
+  },
+  {
+   "t": "Intermolecular Forces",
+   "s": "IMF lecture + Anki deck",
+   "q": "Why do polar substances dissolve polar substances, and nonpolar dissolve nonpolar ('like dissolves like')?",
+   "c": [
+    "Molecules can only dissolve if they have identical formulas.",
+    "Dissolving replaces solute–solute and solvent–solvent attractions with solute–solvent attractions. If the new interactions are similar in kind and strength (dipole with dipole, H-bond with H-bond, dispersion with dispersion), mixing is favorable; ions dissolve in polar solvents through ion–dipole interactions",
+    "Nonpolar molecules repel water.",
+    "Polarity has no effect."
+   ],
+   "a": 1,
+   "w": [
+    "No.",
+    "Correct. Hexane doesn't mix with water because water would lose its H-bonds and gain only weak dipole–induced dipole interactions (and the hydrophobic effect).",
+    "They don't repel; water just prefers itself.",
+    "Major effect."
+   ],
+   "h": [
+    "Break old attractions.",
+    "Form new ones.",
+    "Similar forces → mixes."
    ]
   }
  ]

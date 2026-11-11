@@ -254,7 +254,7 @@ window.SHEET_DATA["general-chemistry-equations"]={
     {
      "n": "Electron domain count",
      "eq": "domains = bonds (any order) + lone pairs → fill s, p, p, p, d, d",
-     "note": "2 sp · 3 sp² · 4 sp³ · 5 sp³d · 6 sp³d². Resonance-participating atom → sp² (amide N is planar).",
+     "note": "2 sp · 3 sp² · 4 sp³ · 5 sp³d · 6 sp³d². Double/triple bond = 1 domain (π bonds use unhybridized p orbitals). H isn't hybridized. Resonance-participating atom → sp² (amide N is planar).",
      "src": "VSEPR lecture"
     },
     {
@@ -289,8 +289,92 @@ window.SHEET_DATA["general-chemistry-equations"]={
     {
      "n": "IMFs vs phase behavior",
      "eq": "stronger IMF → ↑ boiling point, ↓ vapor pressure",
-     "note": "Bigger, more polarizable electron cloud → stronger dispersion.",
+     "note": "Bigger, more polarizable electron cloud → stronger dispersion (2-F < 2-Cl < 2-Br-butane boiling points). Like dissolves like.",
      "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Electron vs molecular geometry",
+     "eq": "electron geometry = all domains · molecular geometry = atoms only",
+     "note": "CH₄, NH₃, H₂O: all tetrahedral electron geometry (sp³); shapes tetrahedral / trigonal pyramidal / bent.",
+     "src": "Hybridization recap"
+    }
+   ]
+  },
+  {
+   "label": "Ch 4 · Compounds and Stoichiometry",
+   "items": [
+    {
+     "n": "Moles from mass",
+     "eq": "n = mass ÷ molar mass",
+     "v": "n in mol · mass in g · molar mass in g/mol",
+     "note": "48 g glucose ÷ 180 g/mol ≈ 0.27 mol. Estimate with easy fractions.",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "Moles from particles",
+     "eq": "n = N ÷ N_A   ·   N = n × N_A",
+     "v": "N_A = 6.022 × 10²³ mol⁻¹",
+     "note": "Moles is always the smaller number. g/mol = amu/molecule (numerically).",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Percent composition",
+     "eq": "% element = (mass of element in formula ÷ molar mass) × 100",
+     "note": "Glucose: C 40%, H 6.7%, O 53.3%. Same empirical formula → same %.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Empirical → molecular formula",
+     "eq": "multiplier = molar mass ÷ empirical formula mass",
+     "note": "From % data: assume 100 g → grams → moles → divide by smallest.",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Molarity",
+     "eq": "M = mol solute ÷ L solution",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "Equivalents",
+     "eq": "equivalents = mass ÷ GEW   ·   GEW = molar mass ÷ n",
+     "v": "n = H⁺ (or e⁻, etc.) per formula unit",
+     "note": "H₂CO₃: 62 ÷ 2 = 31 g/eq.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Normality",
+     "eq": "N = equivalents ÷ L = n × M",
+     "note": "1 M H₂SO₄ = 2 N; 1 N H₂SO₄ = 0.5 M; 1 M H₃PO₄ = 3 N.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Percent yield",
+     "eq": "% yield = (actual ÷ theoretical) × 100",
+     "note": "Theoretical yield comes from the limiting reagent (the one that makes the least product).",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Limiting reagent method",
+     "eq": "grams → moles → ÷ coefficient → smallest = limiting",
+     "note": "Compare moles to the balanced ratio, never grams.",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Conservation",
+     "eq": "mass reactants = mass products · charge in = charge out",
+     "note": "Balance C, then H, then O last; 'make your odds even.'",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Density",
+     "eq": "ρ = m ÷ V",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Oxyanion naming",
+     "eq": "hypo-…-ite < -ite < -ate < per-…-ate (more O →)",
+     "note": "ClO⁻, ClO₂⁻, ClO₃⁻, ClO₄⁻. Acids: -ate → -ic; -ite → -ous. Roman numerals / -ous (lower) / -ic (higher) for metal charges.",
+     "src": "Lecture + Review sheet"
     }
    ]
   }
