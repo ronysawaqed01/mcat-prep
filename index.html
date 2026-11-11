@@ -158,6 +158,10 @@ a.chap .ct{font-weight:600;color:var(--accent)}
 .mini{display:flex;gap:4px}
 @media (max-width:560px){.chap{grid-template-columns:26px 1fr}.chap .mini,.chap .soon{grid-column:2;justify-self:start}}
 .fig summary{cursor:pointer;list-style:revert}.fig-body{margin-top:12px;overflow-x:auto}.fig-body svg{width:100%;height:auto;min-width:560px;display:block}
+.eq-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) 150px;gap:14px;align-items:start;padding:12px 0;border-top:1px solid var(--line,#e5e5e5)}
+.eq-row:first-of-type{border-top:0}.eq-name{font-weight:600}.eq-row .src{text-align:right}.eq-row .tp{font-size:13px;color:var(--muted)}.eq-f{font-size:17px;line-height:1.5;color:var(--accent,#1f5f8b);word-break:break-word}.eq-note{font-size:13px;color:var(--muted);margin-top:4px}
+.eq-group h2{margin-bottom:6px}@media(max-width:640px){.eq-row{grid-template-columns:1fr}}
+@media print{nav,#eqsearch,#eqprint,.chips{display:none!important}.card{break-inside:avoid;box-shadow:none}}
 </style>
 </head>
 <body>
@@ -174,7 +178,7 @@ const SUBJECTS=[
  {id:"psych-soc",name:"Psychology and Sociology",chapters:["Biology and Behavior","Sensation and Perception","Learning and Memory","Cognition, Consciousness, and Language","Motivation, Emotion, and Stress","Identity and Personality","Psychological Disorders","Social Processes, Attitudes, and Behavior","Social Interaction","Social Thinking","Social Structure and Demographics","Social Stratification"]}
 ];
 /* Chapters that are built: id -> number of questions */
-const BUILT={"biology-01":81,"biology-02":62,"biology-03":49,"biology-04":47,"biology-05":43,"biology-06":41,"biology-07":49,"biology-08":44,"biology-09":43,"biology-10":43,"biology-11":35,"biology-12":39};
+const BUILT={"biology-01":81,"biology-02":62,"biology-03":49,"biology-04":47,"biology-05":43,"biology-06":41,"biology-07":49,"biology-08":44,"biology-09":43,"biology-10":43,"biology-11":35,"biology-12":39,"general-chemistry-01":39};
 
 /* ---------- helpers ---------- */
 const STATUSES=["new","learning","reviewing","mastered"];
@@ -185,6 +189,8 @@ const app=document.getElementById("app");
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const pad=n=>String(n).padStart(2,"0");
 const chapId=(s,i)=>`${s.id}-${pad(i+1)}`;
+const SHEETS={"general-chemistry":"general-chemistry-equations"};
+const SHEET_BUILT={"general-chemistry-equations":true};
 function findChap(id){for(const s of SUBJECTS){const i=s.chapters.findIndex((c,k)=>chapId(s,k)===id);if(i>=0)return {subj:s,i,title:s.chapters[i]};}return null;}
 function loadStore(id){
   const base={status:{},filters:{status:[...STATUSES],topics:null},count:"all",shuffle:true};
@@ -207,7 +213,7 @@ function route(){
   clearInterval(timer);exam=null;
   const h=location.hash.slice(1);
   const ch=h&&findChap(h);
-  if(ch&&BUILT[h]) openChapter(h,ch); else courseHome();
+  if(SHEET_BUILT[h]) openSheet(h); else if(ch&&BUILT[h]) openChapter(h,ch); else courseHome();
   window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",route);
@@ -234,7 +240,43 @@ function courseHome(){
         Object.values(st).forEach(v=>{if(cnt[v]!==undefined&&v!=="new"){cnt[v]++;cnt.new--;}});
         return `<a class="chap" href="#${id}"><span class="mono num">${i+1}</span><span class="ct">Chapter ${i+1}: ${esc(c)}<span class="src" style="display:block">${n} questions</span></span>
           <span class="mini">${["learning","reviewing","mastered"].map(k=>`<span class="pill ${k}" title="${SLABEL[k]}">${cnt[k]}</span>`).join("")}</span></a>`;
-      }).join("")}</div></section>`;}).join("")}`;
+      }).join("")}${SHEETS[s.id]&&SHEET_BUILT[SHEETS[s.id]]?`<a class="chap" href="#${SHEETS[s.id]}"><span class="mono num">Σ</span><span class="ct">Equation sheet<span class="src" style="display:block">Every equation and constant from this subject, chapter by chapter</span></span><span class="soon" style="color:var(--accent)">Open</span></a>`:""}</div></section>`;}).join("")}`;
+}
+
+/* ---------- equation sheet ---------- */
+function openSheet(id){
+  const data=window.SHEET_DATA&&window.SHEET_DATA[id];
+  if(!data){
+    app.innerHTML=`<p class="sub">Loading equation sheet…</p>`;
+    const sc=document.createElement("script");sc.src=`chapters/${id}.js`;
+    sc.onload=()=>route();
+    sc.onerror=()=>{app.innerHTML=`<p class="sub">The equation sheet couldn't load. Check your connection and refresh the page.</p><a class="btn" href="#">Back to all chapters</a>`;};
+    document.head.appendChild(sc);return;
+  }
+  document.title=data.title;
+  const row=e=>`<div class="eq-row" data-s="${esc((e.n+" "+e.eq+" "+(e.v||"")+" "+(e.note||"")).toLowerCase())}">
+      <div><div class="eq-name">${esc(e.n)}</div>${e.v?`<div class="tp">${esc(e.v)}</div>`:""}${e.note?`<div class="eq-note">${esc(e.note)}</div>`:""}</div>
+      <div class="eq-f mono">${esc(e.eq)}</div>
+      <div class="src">${esc(e.src||"")}</div></div>`;
+  app.innerHTML=`
+  <nav><a href="#" class="back">← All chapters</a></nav>
+  <header>
+    <div class="label">${esc(data.subject)} · Reference</div>
+    <h1>${esc(data.title)}</h1>
+    <p class="sub">${esc(data.intro)}</p>
+  </header>
+  <section class="card" style="display:flex;flex-direction:column;gap:10px">
+    <div class="row between"><input id="eqsearch" class="status" style="flex:1;min-width:200px;padding:8px 10px" placeholder="Search equations (e.g. photon, moles, Zeff)" aria-label="Search equations">
+      <button class="btn ghost" id="eqprint">Print</button></div>
+    <div class="chips">${data.groups.map((g,k)=>`<a class="chip" href="javascript:void(0)" data-k="${k}">${esc(g.label)}</a>`).join("")}</div>
+  </section>
+  ${data.groups.map((g,k)=>`<section class="card eq-group" id="eqg-${k}"><h2>${esc(g.label)}</h2>${g.items.map(row).join("")}</section>`).join("")}
+  <p class="sub" style="margin:8px 4px">Sources: lectures, the review sheet (including its essential-equations appendix) and the Anki deck. New chapters are added here as they're built.</p>`;
+  const inp=document.getElementById("eqsearch");
+  inp.oninput=()=>{const t=inp.value.trim().toLowerCase();
+    app.querySelectorAll(".eq-group").forEach(g=>{let any=0;g.querySelectorAll(".eq-row").forEach(r=>{const m=!t||r.dataset.s.includes(t);r.style.display=m?"":"none";if(m)any=1;});g.style.display=any?"":"none";});};
+  app.querySelectorAll(".chips .chip").forEach(c=>c.onclick=()=>document.getElementById("eqg-"+c.dataset.k).scrollIntoView({behavior:"smooth"}));
+  document.getElementById("eqprint").onclick=()=>window.print();
 }
 
 /* ---------- chapter ---------- */
