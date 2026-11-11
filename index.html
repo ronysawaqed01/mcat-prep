@@ -189,8 +189,8 @@ const app=document.getElementById("app");
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const pad=n=>String(n).padStart(2,"0");
 const chapId=(s,i)=>`${s.id}-${pad(i+1)}`;
-const SHEETS={"general-chemistry":"general-chemistry-equations"};
-const SHEET_BUILT={"general-chemistry-equations":true};
+const SHEETS={"biology":"biology-equations","general-chemistry":"general-chemistry-equations"};
+const SHEET_BUILT={"biology-equations":true,"general-chemistry-equations":true};
 function findChap(id){for(const s of SUBJECTS){const i=s.chapters.findIndex((c,k)=>chapId(s,k)===id);if(i>=0)return {subj:s,i,title:s.chapters[i]};}return null;}
 function loadStore(id){
   const base={status:{},filters:{status:[...STATUSES],topics:null},count:"all",shuffle:true};
