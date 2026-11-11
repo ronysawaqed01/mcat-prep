@@ -252,6 +252,24 @@ window.SHEET_DATA["general-chemistry-equations"]={
      "src": "Review sheet + Anki deck"
     },
     {
+     "n": "Electron domain count",
+     "eq": "domains = bonds (any order) + lone pairs → fill s, p, p, p, d, d",
+     "note": "2 sp · 3 sp² · 4 sp³ · 5 sp³d · 6 sp³d². Resonance-participating atom → sp² (amide N is planar).",
+     "src": "VSEPR lecture"
+    },
+    {
+     "n": "Shapes with lone pairs (bonds + lone pairs)",
+     "eq": "3+1 trigonal pyramidal · 2+2 bent · 4+1 seesaw · 3+2 T-shaped · 2+3 linear · 5+1 square pyramidal · 4+2 square planar",
+     "note": "Examples: NH₃, H₂O, SF₄, ClF₃, XeF₂, BrF₅, XeF₄. 5-domain lone pairs go equatorial; 6-domain lone pairs sit opposite (180°).",
+     "src": "VSEPR lecture + Review sheet"
+    },
+    {
+     "n": "Repulsion strength",
+     "eq": "LP–LP > LP–BP > BP–BP",
+     "note": "Lone pairs take more space → CH₄ 109.5° > NH₃ ~107° > H₂O ~104.5°.",
+     "src": "VSEPR lecture + Anki deck"
+    },
+    {
      "n": "% s character",
      "eq": "sp 50% · sp² 33% · sp³ 25%",
      "note": "More s character → shorter, stronger bonds, more electronegative atom.",

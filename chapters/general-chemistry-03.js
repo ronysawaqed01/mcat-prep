@@ -3,7 +3,8 @@ window.CHAPTER_DATA["general-chemistry-03"]={
  "P": {
   "P1": "A student compares the boiling points of several nonpolar hydrocarbons:\nmethane (CH₄): −162 °C\nn-pentane (5 carbons, unbranched chain): 36 °C\n2-methylbutane (5 carbons, one branch): 28 °C\n2,2-dimethylpropane (5 carbons, highly branched, nearly spherical): 10 °C\nn-hexane (6 carbons, unbranched): 69 °C\nn-octane (8 carbons, unbranched): 126 °C\nAll of these molecules have only C–C and C–H bonds.",
   "P2": "Boron trifluoride (BF₃) is a flat (trigonal planar) molecule in which boron has only six valence electrons and an empty p orbital. When ammonia (NH₃) is added, the lone pair on nitrogen forms a bond to boron, producing the adduct F₃B–NH₃. In the body, a related type of bond holds O₂ in hemoglobin: the Fe²⁺ ion at the center of each heme is held by a histidine nitrogen on one side and binds O₂ on the other, with the ligand electrons going into iron's d orbitals. In methemoglobinemia, iron is oxidized to Fe³⁺ and can no longer carry O₂ effectively.",
-  "P3": "A student is asked to predict the shapes of five molecules using VSEPR theory: CO₂, BF₃, CH₄, NH₃ and H₂O. She also examines SF₆ and notices that sulfur forms six bonds. She claims: (1) NH₃ is trigonal planar; (2) H₂O and CO₂ are both linear; (3) CH₄, NH₃ and H₂O all have four electron groups around the central atom; (4) SF₆ breaks the octet rule because sulfur is in period 3."
+  "P3": "A student is asked to predict the shapes of five molecules using VSEPR theory: CO₂, BF₃, CH₄, NH₃ and H₂O. She also examines SF₆ and notices that sulfur forms six bonds. She claims: (1) NH₃ is trigonal planar; (2) H₂O and CO₂ are both linear; (3) CH₄, NH₃ and H₂O all have four electron groups around the central atom; (4) SF₆ breaks the octet rule because sulfur is in period 3.",
+  "P4": "In water, an aldehyde or ketone carbonyl carbon is sp² hybridized and trigonal planar. When a nucleophile adds to it, the carbon becomes sp³ and tetrahedral, forming a tetrahedral carbonyl addition intermediate (TCAI). Similar planar-to-tetrahedral changes happen when a carbocation forms in an SN1 reaction and is then attacked by solvent, and when glucose's open-chain aldehyde is attacked by its own C-5 hydroxyl to form a ring with a new anomeric carbon (C-1)."
  },
  "Q": [
   {
@@ -723,6 +724,262 @@ window.CHAPTER_DATA["general-chemistry-03"]={
     "Backbone H-bonds → secondary structure.",
     "Nonpolar groups → interior.",
     "Water gains entropy."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "VSEPR lecture",
+   "q": "In VSEPR theory, what counts as ONE electron domain around a central atom?",
+   "c": [
+    "Each individual electron",
+    "Each single, double or triple bond counts as one domain, and each lone pair counts as one domain",
+    "Only lone pairs",
+    "Each pair of shared electrons, so a triple bond counts as three domains"
+   ],
+   "a": 1,
+   "w": [
+    "Domains are bonds and lone pairs, not single electrons.",
+    "Correct. VSEPR = Valence Shell Electron Pair Repulsion: the domains repel each other until they're as far apart as possible. CO₂'s carbon has two double bonds = 2 domains → linear, sp.",
+    "Bonds count too.",
+    "A multiple bond points one way, so it's one domain."
+   ],
+   "h": [
+    "Count bonds and lone pairs.",
+    "Double bond = 1 domain.",
+    "Domains repel → maximum spacing."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "VSEPR lecture",
+   "q": "A quick way to get hybridization is to count electron domains and fill the letters s, p, p, p, d, d in order. A central atom with 5 domains is therefore:",
+   "c": [
+    "sp³d",
+    "sp³",
+    "sp²d",
+    "sp³d²"
+   ],
+   "a": 0,
+   "w": [
+    "Correct. 2 → sp, 3 → sp², 4 → sp³, 5 → sp³d, 6 → sp³d². (Lecture note: chemists now doubt that d orbitals really hybridize, but the MCAT still uses these labels.)",
+    "That's 4 domains.",
+    "Not a real label; p orbitals fill before d.",
+    "That's 6 domains."
+   ],
+   "h": [
+    "One letter per domain.",
+    "s, p, p, p, d…",
+    "5 letters → sp³d."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "VSEPR lecture + Anki deck",
+   "q": "Why is the H–O–H angle in water (about 104.5°) smaller than the ideal tetrahedral angle of 109.5°?",
+   "c": [
+    "Hydrogen atoms attract each other.",
+    "Lone pairs take up less space than bonds.",
+    "Water is sp² hybridized.",
+    "Lone pairs are held only by one nucleus, so they spread out and take up MORE space than bonding pairs, pushing the bonds closer together"
+   ],
+   "a": 3,
+   "w": [
+    "The H atoms (both δ+) repel each other.",
+    "Opposite (a lecture slip).",
+    "Water has 4 domains → sp³.",
+    "Correct. Repulsion order: lone pair–lone pair > lone pair–bond > bond–bond. So CH₄ 109.5° > NH₃ ~107° > H₂O ~104.5°. (The lecture said lone pairs take up less space; it's the opposite.)"
+   ],
+   "h": [
+    "Lone pairs are 'fatter'.",
+    "More lone pairs → smaller angle.",
+    "109.5 → 107 → 104.5."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "VSEPR lecture",
+   "q": "A central atom has 5 electron domains: 4 bonds and 1 lone pair (like SF₄). What is its molecular shape?",
+   "c": [
+    "Square planar",
+    "Seesaw",
+    "Trigonal bipyramidal",
+    "Tetrahedral"
+   ],
+   "a": 1,
+   "w": [
+    "That's 4 bonds + 2 lone pairs (6 domains).",
+    "Correct. In 5-domain shapes, lone pairs sit in the flat middle (equatorial) positions, where they have more room. 5+0 trigonal bipyramidal (PF₅) → 4+1 seesaw → 3+2 T-shaped → 2+3 linear (XeF₂).",
+    "That's 5 bonds + 0 lone pairs.",
+    "A tetrahedron has only 4 domains."
+   ],
+   "h": [
+    "5 domains → trigonal bipyramidal electron geometry.",
+    "Remove 1 bond, add a lone pair.",
+    "Lone pair goes equatorial."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "VSEPR lecture",
+   "q": "In trigonal bipyramidal PF₅, what are the angles between (a) two equatorial atoms, (b) an axial and an equatorial atom, and (c) the two axial atoms?",
+   "c": [
+    "(a) 109.5°, (b) 120°, (c) 180°",
+    "All 90°",
+    "(a) 120°, (b) 90°, (c) 180°",
+    "(a) 90°, (b) 120°, (c) 120°"
+   ],
+   "a": 2,
+   "w": [
+    "109.5° is tetrahedral.",
+    "That's octahedral.",
+    "Correct. Three atoms around the flat 'equator' at 120°, plus two 'poles' straight up and down.",
+    "Mixed up."
+   ],
+   "h": [
+    "Equator = trigonal planar.",
+    "Pole to equator = right angle.",
+    "Pole to pole = straight line."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "VSEPR lecture",
+   "q": "Xenon tetrafluoride (XeF₄) has 6 electron domains: 4 bonds and 2 lone pairs. What is its shape?",
+   "c": [
+    "Square pyramidal",
+    "Tetrahedral",
+    "Square planar: the two lone pairs sit opposite each other (180° apart), and the four F atoms form a flat square",
+    "Seesaw"
+   ],
+   "a": 2,
+   "w": [
+    "That's 5 bonds + 1 lone pair.",
+    "Tetrahedral needs 4 domains, not 6.",
+    "Correct. 6+0 octahedral (SF₆, all 90°) → 5+1 square pyramidal (BrF₅) → 4+2 square planar (XeF₄). Hybridization stays sp³d².",
+    "That's a 5-domain shape."
+   ],
+   "h": [
+    "6 domains → octahedral electron geometry.",
+    "Two lone pairs go as far apart as possible.",
+    "Left: a flat square."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "VSEPR lecture",
+   "q": "Which statement about a carbocation (like CH₃⁺) is correct?",
+   "c": [
+    "It's linear and sp.",
+    "It's sp³ with a lone pair.",
+    "It has 3 electron domains → sp², trigonal planar (120°), with an EMPTY p orbital perpendicular to the plane that a nucleophile can attack from either face",
+    "It's trigonal pyramidal."
+   ],
+   "a": 2,
+   "w": [
+    "Only 2 domains would be sp.",
+    "That's a carbanion.",
+    "Correct. Like BF₃ (also 3+0, empty p orbital, Lewis acid). A carbanion (3 bonds + 1 lone pair) is sp³ and trigonal pyramidal instead.",
+    "A pyramid needs a lone pair."
+   ],
+   "h": [
+    "3 bonds, no lone pair.",
+    "→ sp², flat.",
+    "Leftover p orbital is empty."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "Passage",
+   "p": "P4",
+   "q": "Why does attack on a planar carbonyl carbon or an SN1 carbocation often create a new chiral center?",
+   "c": [
+    "The nucleophile can only attack from one side.",
+    "Planar carbons are always chiral.",
+    "sp³ carbons are never chiral.",
+    "The carbon goes from sp² (trigonal planar, 3 groups) to sp³ (tetrahedral, 4 groups). The nucleophile can approach either face of the flat carbon, so if the four groups end up different, both configurations form. In SN1 this gives a racemic mixture"
+   ],
+   "a": 3,
+   "w": [
+    "Both faces are open (the p orbital has two lobes).",
+    "Planar = mirror plane = not a chiral center.",
+    "Chiral centers are sp³.",
+    "Correct. A chiral center needs a tetrahedral (sp³) carbon with four DIFFERENT groups. A flat sp² carbon can't be a chiral center."
+   ],
+   "h": [
+    "sp² → sp³.",
+    "Flat = two equal faces.",
+    "Attack from both → both configurations."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "Passage + Lecture correction",
+   "p": "P4",
+   "q": "When glucose forms a ring, its C-1 aldehyde carbon is attacked by the C-5 hydroxyl. What results at C-1?",
+   "c": [
+    "C-1 becomes sp³ and a new stereocenter (the anomeric carbon), giving α and β anomers. These are diastereomers (the rest of the molecule's stereocenters stay fixed), not a racemic pair of enantiomers",
+    "C-1 stays sp² and planar.",
+    "C-1 loses its chirality.",
+    "A racemic mixture of D- and L-glucose"
+   ],
+   "a": 0,
+   "w": [
+    "Correct. The lecture called the α/β mixture 'racemic.' Anomers differ only at C-1, so they're diastereomers, and they don't form in a 50:50 ratio (β is favored in glucose).",
+    "It becomes tetrahedral.",
+    "It gains one.",
+    "D/L is set by C-5, which doesn't change."
+   ],
+   "h": [
+    "Aldehyde carbon: sp² → sp³.",
+    "New stereocenter = anomeric carbon.",
+    "α/β are diastereomers."
+   ]
+  },
+  {
+   "t": "VSEPR & Hybridization",
+   "s": "VSEPR lecture",
+   "q": "In an amide (R–C(=O)–NR₂), the nitrogen has 3 bonds and a lone pair, yet it's trigonal planar. Why?",
+   "c": [
+    "Amide nitrogens have 5 domains.",
+    "Nitrogen is always sp².",
+    "The lone pair is lost.",
+    "The nitrogen's lone pair is shared by resonance with the C=O. To share it, the lone pair must sit in a p orbital, so the nitrogen is sp² and planar. Resonance, rings and π bonds all lock molecules into shape"
+   ],
+   "a": 3,
+   "w": [
+    "Still 4 groups (counting the lone pair).",
+    "NH₃'s nitrogen is sp³.",
+    "It's delocalized, not lost.",
+    "Correct. Rule: an atom taking part in resonance is sp². This is why the peptide bond is flat and doesn't rotate."
+   ],
+   "h": [
+    "Lone pair next to a π bond → resonance.",
+    "Resonance needs a p orbital.",
+    "→ sp², planar."
+   ]
+  },
+  {
+   "t": "Covalent Bonds",
+   "s": "VSEPR lecture + Passage",
+   "p": "P2",
+   "q": "In hemoglobin, Fe²⁺ is bound to four nitrogens of the porphyrin ring, one histidine nitrogen and one O₂. What does this tell you about iron's geometry?",
+   "c": [
+    "Tetrahedral, sp³",
+    "Six ligands donating electron pairs → octahedral geometry, using iron's d orbitals (beyond what sp³ can hold)",
+    "Trigonal planar",
+    "Linear"
+   ],
+   "a": 1,
+   "w": [
+    "4 domains isn't enough; there are 6.",
+    "Correct. Each ligand forms a coordinate covalent bond (donating both electrons). (The lecture said four 'amino acids' hold the iron; it's four porphyrin nitrogens plus the proximal histidine.)",
+    "3 domains.",
+    "2 domains."
+   ],
+   "h": [
+    "Count the ligands: 4 + 1 + 1.",
+    "6 → octahedral.",
+    "d orbitals involved."
    ]
   }
  ]
