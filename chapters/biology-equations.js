@@ -204,12 +204,37 @@ window.SHEET_DATA["biology-equations"]={
      "src": "Anki deck"
     },
     {
-     "n": "Oxygen-curve shifts (memory rule)",
-     "eq": "right shift (↓ affinity): ↑CO₂, ↑H⁺, ↑temperature, ↑2,3-BPG",
-     "note": "Left shift: the opposites, plus fetal hemoglobin and CO.",
+     "n": "O₂–hemoglobin curve shape",
+     "eq": "sigmoidal (S-shaped) = cooperative binding;  myoglobin = hyperbolic (1 heme, no cooperativity)",
+     "note": "Hb shifts from T (tense, low affinity) to R (relaxed, high affinity) as O₂ binds.",
      "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "P₅₀",
+     "eq": "P₅₀ = PO₂ at 50% saturation ≈ 26 mmHg (normal adult Hb)",
+     "note": "Right shift → higher P₅₀ (lower affinity). Left shift → lower P₅₀ (fetal Hb).",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Right shift: CADET, face Right!",
+     "eq": "↑CO₂ · ↑Acid (H⁺) · ↑2,3-DPG/BPG · Exercise · ↑Temperature",
+     "note": "RED: Right shift = Easier unloading = Decreased affinity. These are the signs of a hard-working tissue, so Hb drops off more O₂ there (the Bohr effect is the CO₂/H⁺ part).",
+     "src": "Lecture + Anki deck + class mnemonic"
+    },
+    {
+     "n": "Left shift",
+     "eq": "↓CO₂ · ↑pH (alkalosis) · ↓2,3-BPG · ↓Temperature · fetal Hb (HbF) · carbon monoxide",
+     "note": "Higher affinity: good for loading in the lungs (and for the fetus pulling O₂ from mom), worse for unloading in tissues.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Saturation landmarks",
+     "eq": "lungs PO₂ ≈ 100 → ~98%;  resting tissue ≈ 40 → ~75%;  exercising muscle ≈ 20 → ~30–35%",
+     "note": "The steep middle of the curve lets small PO₂ drops release lots of O₂.",
+     "src": "Lecture (Ch 6) + standard values"
     }
-   ]
+   ],
+   "fig": "<svg viewBox=\"0 0 745 400\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Oxygen-hemoglobin dissociation curve showing normal, right-shifted and left-shifted curves, plus myoglobin\" font-family=\"IBM Plex Sans, system-ui, sans-serif\">\n<defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#444\"/></marker></defs>\n<rect x=\"70\" y=\"20\" width=\"400\" height=\"330\" fill=\"#fbfaf7\" stroke=\"#ccc\"/>\n<g stroke=\"#e3e0d8\" stroke-width=\"1\"><line x1=\"70\" y1=\"102.5\" x2=\"470\" y2=\"102.5\"/><line x1=\"70\" y1=\"185\" x2=\"470\" y2=\"185\"/><line x1=\"70\" y1=\"267.5\" x2=\"470\" y2=\"267.5\"/><line x1=\"170\" y1=\"20\" x2=\"170\" y2=\"350\"/><line x1=\"270\" y1=\"20\" x2=\"270\" y2=\"350\"/><line x1=\"370\" y1=\"20\" x2=\"370\" y2=\"350\"/></g>\n<g font-size=\"12\" fill=\"#444\" text-anchor=\"end\"><text x=\"62\" y=\"354\">0</text><text x=\"62\" y=\"271\">25</text><text x=\"62\" y=\"189\">50</text><text x=\"62\" y=\"106\">75</text><text x=\"62\" y=\"24\">100</text></g>\n<g font-size=\"12\" fill=\"#444\" text-anchor=\"middle\"><text x=\"70\" y=\"368\">0</text><text x=\"170\" y=\"368\">25</text><text x=\"270\" y=\"368\">50</text><text x=\"370\" y=\"368\">75</text><text x=\"470\" y=\"368\">100</text></g>\n<text x=\"270\" y=\"392\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\">PO₂ (mmHg)</text>\n<text x=\"22\" y=\"185\" font-size=\"13\" text-anchor=\"middle\" fill=\"#222\" transform=\"rotate(-90 22 185)\">% Hb saturated with O₂</text>\n<path id=\"myo\" d=\"M70 350 C 78 150, 110 60, 180 42 S 400 26, 470 24\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.5\" stroke-dasharray=\"2 4\"/>\n<path d=\"M70 350 C 120 340, 140 260, 165 200 S 210 80, 260 55 S 400 25, 470 23\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.5\"/>\n<path d=\"M70 350 C 100 335, 115 250, 135 190 S 170 70, 220 48 S 400 24, 470 22\" fill=\"none\" stroke=\"#1f5f8b\" stroke-width=\"2.5\"/>\n<path d=\"M70 350 C 140 345, 175 275, 205 215 S 260 95, 315 65 S 420 32, 470 28\" fill=\"none\" stroke=\"#b42318\" stroke-width=\"2.5\"/>\n<line x1=\"70\" y1=\"185\" x2=\"176\" y2=\"185\" stroke=\"#0f766e\" stroke-dasharray=\"3 3\"/><line x1=\"176\" y1=\"185\" x2=\"176\" y2=\"350\" stroke=\"#0f766e\" stroke-dasharray=\"3 3\"/>\n<text x=\"180\" y=\"342\" font-size=\"11\" fill=\"#0f766e\">P₅₀ ≈ 26 mmHg</text>\n<path d=\"M210 140 L260 140\" stroke=\"#444\" stroke-width=\"1.5\" marker-end=\"url(#ah)\"/><text x=\"235\" y=\"132\" font-size=\"11\" text-anchor=\"middle\" fill=\"#444\">right</text>\n<path d=\"M180 120 L130 120\" stroke=\"#444\" stroke-width=\"1.5\" marker-end=\"url(#ah)\"/><text x=\"155\" y=\"112\" font-size=\"11\" text-anchor=\"middle\" fill=\"#444\">left</text>\n<g font-size=\"12\"><text x=\"490\" y=\"40\" font-weight=\"700\" fill=\"#222\">Curves</text>\n<line x1=\"490\" y1=\"60\" x2=\"520\" y2=\"60\" stroke=\"#0f766e\" stroke-width=\"3\"/><text x=\"528\" y=\"64\" fill=\"#222\">Normal adult Hb (sigmoid)</text>\n<line x1=\"490\" y1=\"84\" x2=\"520\" y2=\"84\" stroke=\"#b42318\" stroke-width=\"3\"/><text x=\"528\" y=\"88\" fill=\"#b42318\" font-weight=\"600\">Right shift: ↓ affinity, unloads O₂</text>\n<line x1=\"490\" y1=\"108\" x2=\"520\" y2=\"108\" stroke=\"#1f5f8b\" stroke-width=\"3\"/><text x=\"528\" y=\"112\" fill=\"#1f5f8b\" font-weight=\"600\">Left shift: ↑ affinity, holds O₂</text>\n<line x1=\"490\" y1=\"132\" x2=\"520\" y2=\"132\" stroke=\"#7c3aed\" stroke-width=\"3\" stroke-dasharray=\"2 4\"/><text x=\"528\" y=\"136\" fill=\"#7c3aed\">Myoglobin (hyperbolic)</text>\n<text x=\"490\" y=\"172\" font-weight=\"700\" fill=\"#b42318\">CADET, face Right!</text>\n<text x=\"490\" y=\"190\" fill=\"#222\">C · CO₂ ↑</text><text x=\"490\" y=\"207\" fill=\"#222\">A · Acid (H⁺ ↑, pH ↓)</text><text x=\"490\" y=\"224\" fill=\"#222\">D · 2,3-DPG/BPG ↑</text><text x=\"490\" y=\"241\" fill=\"#222\">E · Exercise</text><text x=\"490\" y=\"258\" fill=\"#222\">T · Temperature ↑</text>\n<text x=\"490\" y=\"282\" fill=\"#b42318\" font-weight=\"600\">RED = Right shift · Easier</text><text x=\"490\" y=\"298\" fill=\"#b42318\" font-weight=\"600\">unloading · Decreased affinity</text>\n<text x=\"490\" y=\"326\" font-weight=\"700\" fill=\"#1f5f8b\">Left: the opposites</text>\n<text x=\"490\" y=\"343\" fill=\"#222\">↓CO₂, ↑pH, ↓BPG, ↓temp,</text><text x=\"490\" y=\"359\" fill=\"#222\">fetal Hb (HbF), CO</text></g>\n</svg>\n"
   },
   {
    "label": "Ch 7 · Cardiovascular System",

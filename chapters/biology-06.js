@@ -950,6 +950,29 @@ window.CHAPTER_DATA["biology-06"]={
     "Left shift: the opposites.",
     "Left = holds on tighter."
    ]
+  },
+  {
+   "t": "Hemoglobin",
+   "s": "Class mnemonic + Lecture + Anki deck",
+   "q": "Using the mnemonic \"CADET, face Right!\", which set of conditions shifts the oxygen-hemoglobin curve to the RIGHT?",
+   "c": [
+    "Low CO₂, high pH, low temperature",
+    "Myoglobin binding instead of hemoglobin",
+    "Fetal hemoglobin and carbon monoxide",
+    "High CO₂, acid (low pH), high 2,3-BPG, exercise and high temperature"
+   ],
+   "a": 3,
+   "w": [
+    "Those shift it LEFT (higher affinity).",
+    "Myoglobin has its own hyperbolic curve; it is not a shift of hemoglobin's curve.",
+    "Both shift the curve LEFT (they hold O₂ more tightly).",
+    "Correct. C = CO₂, A = Acid, D = 2,3-DPG/BPG, E = Exercise, T = Temperature. RED: Right shift = Easier unloading = Decreased affinity, which is exactly what working tissue needs."
+   ],
+   "h": [
+    "CADET, face Right!",
+    "CO₂, Acid, DPG/BPG, Exercise, Temperature ↑.",
+    "Right = Released more easily."
+   ]
   }
  ]
 };
