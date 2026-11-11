@@ -52,6 +52,21 @@ window.SHEET_DATA["general-chemistry-equations"]={
      "eq": "violet ≈ 400 nm … red ≈ 700 nm",
      "note": "Shorter wavelength = higher energy.",
      "src": "Review sheet equation appendix"
+    },
+    {
+     "n": "Gas constant R",
+     "eq": "R = 8.314 J/mol·K = 0.0821 L·atm/mol·K",
+     "src": "Review sheet"
+    },
+    {
+     "n": "Faraday constant",
+     "eq": "F ≈ 96,485 C/mol e⁻ (≈ 10⁵)",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Water ion product",
+     "eq": "Kw = [H₃O⁺][OH⁻] = 1.0 × 10⁻¹⁴ at 25 °C",
+     "src": "Anki deck"
     }
    ]
   },
@@ -375,6 +390,249 @@ window.SHEET_DATA["general-chemistry-equations"]={
      "eq": "hypo-…-ite < -ite < -ate < per-…-ate (more O →)",
      "note": "ClO⁻, ClO₂⁻, ClO₃⁻, ClO₄⁻. Acids: -ate → -ic; -ite → -ous. Roman numerals / -ous (lower) / -ic (higher) for metal charges.",
      "src": "Lecture + Review sheet"
+    }
+   ]
+  },
+  {
+   "label": "Ch 5 · Chemical Kinetics",
+   "items": [
+    {
+     "n": "Rate law",
+     "eq": "rate = k[A]ˣ[B]ʸ",
+     "v": "x, y = orders (from experiment, not coefficients) · overall order = x + y",
+     "note": "Change one concentration at a time: rate × 2ˣ when [A] × 2. Check with a trial where both change.",
+     "src": "Lecture + Recap + Review sheet"
+    },
+    {
+     "n": "Rate definition",
+     "eq": "rate = −(1/a)Δ[A]/Δt = (1/c)Δ[C]/Δt",
+     "v": "for aA + bB → cC + dD",
+     "src": "Review sheet"
+    },
+    {
+     "n": "Zero order",
+     "eq": "rate = k · [A] = [A]₀ − kt · t½ = [A]₀/2k · k in M/s",
+     "note": "[A] vs t linear. Saturated enzyme (high [S]).",
+     "src": "Review sheet + Anki deck"
+    },
+    {
+     "n": "First order",
+     "eq": "rate = k[A] · ln[A] = ln[A]₀ − kt · t½ = 0.693/k · k in s⁻¹",
+     "note": "ln[A] vs t linear. t½ constant (radioactive decay). After n half-lives: (½)ⁿ left.",
+     "src": "Review sheet + Anki deck"
+    },
+    {
+     "n": "Second order",
+     "eq": "rate = k[A]² · 1/[A] = 1/[A]₀ + kt · t½ = 1/(k[A]₀) · k in M⁻¹s⁻¹",
+     "note": "1/[A] vs t linear.",
+     "src": "Review sheet + Anki deck"
+    },
+    {
+     "n": "Units of k",
+     "eq": "M^(1 − overall order) · s⁻¹",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Arrhenius",
+     "eq": "k = A·e^(−Eₐ/RT)",
+     "v": "A = frequency factor · Eₐ = activation energy · T in K",
+     "note": "T ↑ → k ↑; Eₐ ↓ (catalyst) → k ↑; A ↑ → k ↑.",
+     "src": "Review sheet + Anki deck"
+    },
+    {
+     "n": "Catalysts",
+     "eq": "lower Eₐ (forward & reverse) · ΔG, ΔH, K unchanged",
+     "note": "Stabilize the transition state. Regenerated (appear as a reactant first). Intermediates appear as a product first.",
+     "src": "Lecture + Recap + Anki deck"
+    },
+    {
+     "n": "Kinetic vs thermodynamic product",
+     "eq": "kinetic: low Eₐ, fast, low T, less stable · thermodynamic: high Eₐ, more stable (more −ΔG), high T, long time",
+     "src": "Recap + Anki deck"
+    },
+    {
+     "n": "Hammond postulate",
+     "eq": "exergonic → early transition state (reactant-like) · endergonic → late (product-like)",
+     "src": "Lecture + Recap"
+    }
+   ]
+  },
+  {
+   "label": "Ch 6 · Equilibrium",
+   "items": [
+    {
+     "n": "Equilibrium constant",
+     "eq": "K = [C]ᶜ[D]ᵈ / [A]ᵃ[B]ᵇ",
+     "note": "Coefficients → exponents. Exclude pure solids and liquids (activity = 1). Only T changes K.",
+     "src": "Lecture + Recap + Review sheet"
+    },
+    {
+     "n": "Reaction quotient",
+     "eq": "Q < K → forward · Q = K → equilibrium · Q > K → reverse",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "Manipulating K",
+     "eq": "reverse → 1/K · coefficients × n → Kⁿ · add reactions → multiply K's",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Free energy & K",
+     "eq": "ΔG° = −RT ln K   ·   K = e^(−ΔG°/RT)",
+     "note": "K > 1 ↔ ΔG° < 0. K = 1 ↔ ΔG° = 0.",
+     "src": "Lecture + Recap + Anki deck"
+    },
+    {
+     "n": "Free energy & Q",
+     "eq": "ΔG = ΔG° + RT ln Q = RT ln(Q/K)",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Free energy & cell potential",
+     "eq": "ΔG° = −nFE°cell · E°cell = (RT/nF) ln K · E = (TΔS − ΔH)/nF",
+     "src": "Lecture + Recap + Anki deck"
+    },
+    {
+     "n": "Acid dissociation",
+     "eq": "Ka = [H₃O⁺][A⁻]/[HA] · pKa = −log Ka · Kw = Ka·Kb",
+     "note": "Acetic acid: Ka 1.8 × 10⁻⁵, pKa ≈ 4.75. Strong acids: HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄.",
+     "src": "Lecture + Recap + Anki deck"
+    },
+    {
+     "n": "Weak acid (ICE shortcut)",
+     "eq": "[H⁺] ≈ √(Ka·C) · % dissociation = [H⁺]/C × 100",
+     "src": "Lecture"
+    },
+    {
+     "n": "Solubility product",
+     "eq": "Ksp = [M]ᵐ[X]ˣ  (no denominator)",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Le Châtelier",
+     "eq": "add reactant / remove product → right · ↑P → fewer gas moles · exothermic + heat → left (K ↓)",
+     "note": "Common ion → less dissociation. Catalyst or inert gas (constant V) → no shift.",
+     "src": "Lecture + Recap + Anki deck"
+    },
+    {
+     "n": "Bicarbonate buffer",
+     "eq": "CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻",
+     "note": "pH ↓ → breathe faster (blow off CO₂). pH ↑ → breathe slower.",
+     "src": "Anki deck + Review sheet"
+    }
+   ]
+  },
+  {
+   "label": "Math tools (Ch 6 lecture)",
+   "items": [
+    {
+     "n": "Log rules",
+     "eq": "log(ab) = log a + log b · log(a/b) = log a − log b · log aⁿ = n log a",
+     "note": "log_b(N) = x ↔ bˣ = N. p(X) = −log X. ln x ≈ 2.303 log x.",
+     "src": "Math lecture + Recap"
+    },
+    {
+     "n": "Log approximations",
+     "eq": "log 2 ≈ 0.3 · log 3 ≈ 0.48 · log 3.2 ≈ 0.5 · log 6 ≈ 0.8 · log 8 ≈ 0.9",
+     "note": "−log(a × 10⁻ⁿ) = n − log a.",
+     "src": "Math lecture"
+    },
+    {
+     "n": "Metric prefixes",
+     "eq": "M 10⁶ · k 10³ · d 10⁻¹ · c 10⁻² · m 10⁻³ · μ 10⁻⁶ · n 10⁻⁹ · p 10⁻¹²",
+     "src": "Math lecture"
+    },
+    {
+     "n": "Derived SI units",
+     "eq": "N = kg·m/s² · J = kg·m²/s² · W = J/s = kg·m²/s³",
+     "src": "Math lecture"
+    },
+    {
+     "n": "Percent swap",
+     "eq": "x% of y = y% of x",
+     "note": "47% of 50 = 50% of 47 = 23.5.",
+     "src": "Math lecture"
+    }
+   ]
+  },
+  {
+   "label": "Ch 7 · Thermochemistry",
+   "items": [
+    {
+     "n": "First law",
+     "eq": "ΔU = Q − W",
+     "v": "Q = heat added to system · W = work done by system",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Pressure–volume work",
+     "eq": "W_by gas = PΔV   (W_on gas = −PΔV)",
+     "note": "Area under the P–V curve. 1 L·atm ≈ 101 J.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Process types",
+     "eq": "isothermal: ΔU = 0, Q = W · adiabatic: Q = 0, ΔU = −W · isochoric: W = 0, ΔU = Q · isobaric: W = PΔV",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "Calorimetry",
+     "eq": "q = mcΔT",
+     "v": "c(water) = 4.18 J/g·°C (1 cal/g·°C)",
+     "note": "Coffee-cup (constant P) → ΔH. Bomb (constant V) → ΔU.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Phase-change heat",
+     "eq": "q = m·L  (L = ΔH_fus or ΔH_vap)",
+     "note": "Temperature constant on plateaus. Water: 334 J/g fusion, 2260 J/g vaporization.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "ΔH from heats of formation",
+     "eq": "ΔH°rxn = ΣΔH°f(products) − ΣΔH°f(reactants)",
+     "note": "ΔH°f of an element in its standard state = 0.",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "ΔH from bond energies",
+     "eq": "ΔH = Σ bonds broken − Σ bonds formed",
+     "note": "Reverse of the formation formula (reactants − products).",
+     "src": "Recap + Anki deck + Review sheet"
+    },
+    {
+     "n": "Hess's law",
+     "eq": "ΔH_total = ΔH₁ + ΔH₂ + …",
+     "note": "Reverse a step → flip sign; × n → ΔH × n.",
+     "src": "Recap + Review sheet"
+    },
+    {
+     "n": "Entropy",
+     "eq": "ΔS = q_rev/T · ΔS°rxn = ΣS°(products) − ΣS°(reactants)",
+     "note": "ΔS_universe > 0 for spontaneous processes. S ↑ with gas moles, melting, dissolving, T.",
+     "src": "Review sheet + Anki deck"
+    },
+    {
+     "n": "Gibbs free energy",
+     "eq": "ΔG = ΔH − TΔS",
+     "note": "(−,+) always spontaneous · (+,−) never · (−,−) low T · (+,+) high T. Crossover T = ΔH/ΔS.",
+     "src": "Lecture + Recap + Anki deck"
+    },
+    {
+     "n": "Spontaneity",
+     "eq": "ΔG < 0 spontaneous · ΔG = 0 equilibrium · ΔG > 0 non-spontaneous",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Conditions & temperature",
+     "eq": "standard: 298 K, 1 atm, 1 M · STP: 273 K, 1 atm · K = °C + 273 · °F = (9/5)°C + 32",
+     "note": "25 °C = 77 °F; 37 °C = 98.6 °F.",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "State functions",
+     "eq": "P, D, T, V, H, U, G, S (path functions: Q, W)",
+     "src": "Lecture + Anki deck"
     }
    ]
   }

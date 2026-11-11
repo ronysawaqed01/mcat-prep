@@ -794,6 +794,98 @@ window.CHAPTER_DATA["general-chemistry-04"]={
     "Outside: ionic.",
     "Net charge = sum of formal charges."
    ]
+  },
+  {
+   "t": "Stoichiometry",
+   "s": "Stoich & equilibrium recap",
+   "q": "Balance the combustion of hexane: _C₆H₁₄ + _O₂ → _CO₂ + _H₂O",
+   "c": [
+    "2, 19, 12, 14",
+    "1, 9.5, 6, 7 is the only acceptable form",
+    "1, 19, 6, 14",
+    "2, 13, 12, 14"
+   ],
+   "a": 0,
+   "w": [
+    "Correct. With 1 C₆H₁₄ you'd need 9.5 O₂; double everything to clear the fraction: 2 C₆H₁₄ → 12 CO₂ + 14 H₂O, so O = 24 + 14 = 38 → 19 O₂. A saturated hydrocarbon is CₙH₂ₙ₊₂.",
+    "Fractions are mathematically balanced but conventionally avoided (the recap teases people who leave 9.5).",
+    "H doesn't balance.",
+    "O: 24 + 14 = 38, not 26."
+   ],
+   "h": [
+    "Balance C, then H.",
+    "O last.",
+    "Clear fractions by doubling."
+   ]
+  },
+  {
+   "t": "Stoichiometry",
+   "s": "Stoich & equilibrium recap",
+   "q": "For N₂ + 3H₂ → 2NH₃ with 60 g of N₂ and excess H₂, what is the theoretical yield of NH₃? If a student actually gets 34 g, what is the percent yield?",
+   "c": [
+    "68 g; 50%",
+    "60 g; 57%",
+    "About 73 g; about 47%",
+    "34 g; 100%"
+   ],
+   "a": 2,
+   "w": [
+    "The recap rounded 60/28 down to 2 mol (it's 2.14) and got 68 g.",
+    "Mass isn't conserved that way; H atoms add mass.",
+    "Correct. 60 ÷ 28 = 2.14 mol N₂ → × 2 = 4.29 mol NH₃ × 17 g/mol ≈ 73 g. Percent yield = actual ÷ theoretical × 100 = 34/73 ≈ 47%.",
+    "34 g is the actual yield, not the theoretical one."
+   ],
+   "h": [
+    "Grams → moles first.",
+    "1 N₂ : 2 NH₃.",
+    "Actual ÷ theoretical."
+   ]
+  },
+  {
+   "t": "Reaction Types",
+   "s": "Stoich & equilibrium recap",
+   "q": "What is saponification?",
+   "c": [
+    "Burning a hydrocarbon in O₂",
+    "Adding hydrogen to a fat",
+    "Neutralizing an acid with a base to make water",
+    "Base hydrolysis of a triglyceride (fat): hydroxide (e.g., NaOH, lye) breaks the three ester bonds, giving glycerol + 3 fatty acid salts (soap)"
+   ],
+   "a": 3,
+   "w": [
+    "That's combustion.",
+    "That's hydrogenation.",
+    "That's neutralization.",
+    "Correct. Soap has a charged carboxylate head and a long nonpolar tail, so it can surround grease and carry it into water (detergent). It's also why strong-base burns are so damaging: they saponify tissue fats."
+   ],
+   "h": [
+    "Fat + base.",
+    "Ester bonds broken.",
+    "Glycerol + soap."
+   ]
+  },
+  {
+   "t": "Molecules & Moles",
+   "s": "Stoich & equilibrium recap",
+   "q": "Which elements exist as diatomic molecules in their elemental form?",
+   "c": [
+    "Only H, N and O",
+    "H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂",
+    "All gases",
+    "He, Ne, Ar"
+   ],
+   "a": 1,
+   "w": [
+    "Halogens too.",
+    "Correct. Mnemonic: 'HOFBrINCl' (or 'Have No Fear Of Ice Cold Beer'). So the molar mass of N₂ is 28 g/mol, not 14.",
+    "Noble gases are monatomic.",
+    "Those are monatomic."
+   ],
+   "h": [
+    "Seven of them.",
+    "Halogens included.",
+    "N₂ = 28 g/mol."
+   ]
   }
  ]
 };
