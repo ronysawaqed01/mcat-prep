@@ -157,6 +157,7 @@ a.chap .ct{font-weight:600;color:var(--accent)}
 .soon{font-size:12px;color:var(--muted);border:1px dashed var(--line);border-radius:999px;padding:2px 10px;white-space:nowrap}
 .mini{display:flex;gap:4px}
 @media (max-width:560px){.chap{grid-template-columns:26px 1fr}.chap .mini,.chap .soon{grid-column:2;justify-self:start}}
+.fig summary{cursor:pointer;list-style:revert}.fig-body{margin-top:12px;overflow-x:auto}.fig-body svg{width:100%;height:auto;min-width:560px;display:block}
 </style>
 </head>
 <body>
@@ -173,7 +174,7 @@ const SUBJECTS=[
  {id:"psych-soc",name:"Psychology and Sociology",chapters:["Biology and Behavior","Sensation and Perception","Learning and Memory","Cognition, Consciousness, and Language","Motivation, Emotion, and Stress","Identity and Personality","Psychological Disorders","Social Processes, Attitudes, and Behavior","Social Interaction","Social Thinking","Social Structure and Demographics","Social Stratification"]}
 ];
 /* Chapters that are built: id -> number of questions */
-const BUILT={"biology-01":81,"biology-02":62,"biology-03":49,"biology-04":47,"biology-05":43,"biology-06":41,"biology-07":49,"biology-08":44,"biology-09":43};
+const BUILT={"biology-01":81,"biology-02":62,"biology-03":49,"biology-04":47,"biology-05":43,"biology-06":41,"biology-07":49,"biology-08":44,"biology-09":43,"biology-10":43};
 
 /* ---------- helpers ---------- */
 const STATUSES=["new","learning","reviewing","mastered"];
@@ -249,7 +250,7 @@ function openChapter(id,ch){
   const Q=data.Q.map((q,i)=>Object.assign({id:"q"+(i+1)},q));
   const TOPICS=[...new Set(Q.map(q=>q.t))];
   const store=loadStore(id);if(!store.filters.topics)store.filters.topics=[...TOPICS];
-  C={id,ch,Q,P:data.P,TOPICS,store,save:()=>saveStore(id,store),st:qid=>store.status[qid]||"new"};
+  C={id,ch,Q,P:data.P,F:data.F||[],TOPICS,store,save:()=>saveStore(id,store),st:qid=>store.status[qid]||"new"};
   document.title=`Chapter ${ch.i+1}: ${ch.title} · ${ch.subj.name}`;
   home();
 }
@@ -289,6 +290,9 @@ function home(){
     </div>
     ${n?"":`<p class="sub">No questions match these filters. Turn on another pile or topic.</p>`}
   </section>
+  ${C.F.map(f=>`<section class="card"><details class="fig"${f.open?" open":""}><summary><h2 style="display:inline">${esc(f.title)}</h2></summary>
+    <div class="fig-body">${f.svg}</div>${f.caption?`<p class="sub" style="margin-top:8px">${esc(f.caption)}</p>`:""}
+    ${f.link?`<p style="margin-top:8px"><a href="${esc(f.link)}" target="_blank" rel="noopener">${esc(f.linkText||"Open the original image")} ↗</a></p>`:""}</details></section>`).join("")}
   <section class="card">
     <div class="row between" style="margin-bottom:6px"><h2>Question bank</h2><button class="btn ghost" id="reset">Reset this chapter</button></div>
     <p class="sub" style="margin-bottom:8px">Piles update after each exam: miss it → Learning, right once → Reviewing, right twice in a row → Mastered. You can also move any question by hand.</p>
