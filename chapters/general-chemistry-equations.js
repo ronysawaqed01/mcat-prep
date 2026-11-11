@@ -151,6 +151,69 @@ window.SHEET_DATA["general-chemistry-equations"]={
      "src": "Anki deck"
     }
    ]
+  },
+  {
+   "label": "Ch 2 · The Periodic Table",
+   "items": [
+    {
+     "n": "Effective nuclear charge across a period",
+     "eq": "Z_eff ≈ Z − core e⁻   (period 3 core = 10)",
+     "note": "Na +1, Mg +2, Al +3 … Cl +7. Same group → about the same Z_eff, but more shells.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Valence electrons from group number",
+     "eq": "groups 1–2: valence e⁻ = group #;  groups 13–18: valence e⁻ = group # − 10",
+     "note": "Group 15 → 5 valence e⁻ → typical ion −3.",
+     "src": "Lecture"
+    },
+    {
+     "n": "Ion charge to reach an octet",
+     "eq": "metals: lose valence e⁻ → +;  nonmetals: gain (8 − valence e⁻) → −",
+     "note": "Transition metals lose 4s electrons before 3d (commonly +2).",
+     "src": "Lecture"
+    },
+    {
+     "n": "Successive ionization energies",
+     "eq": "IE₁ < IE₂ < IE₃ < …  (huge jump when a core electron is removed)",
+     "note": "Mg: 738 → 1,450 → 7,730 kJ/mol. The big jump reveals the number of valence electrons.",
+     "src": "Lecture"
+    },
+    {
+     "n": "Ionization energy (sign)",
+     "eq": "X(g) → X⁺(g) + e⁻    ΔH = IE > 0 (always endothermic)",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Electron affinity (sign)",
+     "eq": "X(g) + e⁻ → X⁻(g)    ΔH < 0, but EA is reported as a positive value",
+     "note": "Noble gases ≈ 0 (it takes energy to force an electron on).",
+     "src": "Review sheet"
+    },
+    {
+     "n": "Ion size",
+     "eq": "cation < neutral atom < anion;  isoelectronic: more protons → smaller",
+     "note": "Mg²⁺ < Na⁺ < F⁻ < O²⁻ (all 10 electrons).",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Electronegativities to know",
+     "eq": "H 2.1 · B 2.0 · C 2.5 · N 3.0 · O 3.5 · F 4.0 · Cl ≈ 3.0 · Cs ≈ 0.7",
+     "note": "Exact Pauling values: H 2.20, C 2.55, N 3.04, O 3.44, F 3.98.",
+     "src": "Lecture + Review sheet + Anki deck"
+    },
+    {
+     "n": "Bond type from ΔEN",
+     "eq": "ΔEN < 0.5 nonpolar · 0.5 ≤ ΔEN < 1.7 polar · ΔEN ≥ 1.7 ionic",
+     "note": "C–H (≈ 0.4) is the nonpolar baseline.",
+     "src": "Lecture"
+    },
+    {
+     "n": "Periodic trend summary",
+     "eq": "↑ toward upper right: Z_eff, IE, EA, EN;   ↑ toward lower left: atomic radius",
+     "src": "Lecture + Anki deck + Review sheet"
+    }
+   ]
   }
  ]
 };
