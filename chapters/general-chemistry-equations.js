@@ -214,6 +214,67 @@ window.SHEET_DATA["general-chemistry-equations"]={
      "src": "Lecture + Anki deck + Review sheet"
     }
    ]
+  },
+  {
+   "label": "Ch 3 · Bonding and Chemical Interactions",
+   "items": [
+    {
+     "n": "Formal charge",
+     "eq": "FC = V − N − B   (valence − dots − sticks)",
+     "v": "V = valence e⁻ · N = nonbonding e⁻ · B = bonds",
+     "note": "NH₄⁺: 5 − 0 − 4 = +1. Best structure: formal charges near 0, negative charge on the more electronegative atom.",
+     "src": "Lecture + Recap + Anki deck"
+    },
+    {
+     "n": "Dipole moment",
+     "eq": "μ = q · d",
+     "v": "q = charge magnitude · d = separation distance (unit: debye)",
+     "note": "Molecular polarity = vector sum of bond dipoles. CO₂ and CF₄ have polar bonds but μ = 0 (symmetry).",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Bond type from ΔEN",
+     "eq": "ΔEN < 0.5 nonpolar · 0.5–1.7 polar · ≥ 1.7 ionic",
+     "note": "C–H (≈ 0.4) counts as nonpolar. Coordinate covalent = both electrons from one atom (Lewis base → Lewis acid).",
+     "src": "Lecture + Recap + Review sheet"
+    },
+    {
+     "n": "Bond order trends",
+     "eq": "single → double → triple: length ↓, energy ↑",
+     "note": "Single = 1σ; double = 1σ + 1π; triple = 1σ + 2π. One σ > one π, but a double bond > single bond overall. Forming bonds releases energy.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Electron groups → shape",
+     "eq": "2 sp 180° · 3 sp² 120° · 4 sp³ 109.5° · 5 sp³d 90/120° · 6 sp³d² 90°",
+     "v": "groups = bonded atoms + lone pairs",
+     "note": "4 groups: CH₄ tetrahedral (109.5°), NH₃ trigonal pyramidal (~107°), H₂O bent (~104.5°).",
+     "src": "Review sheet + Anki deck"
+    },
+    {
+     "n": "% s character",
+     "eq": "sp 50% · sp² 33% · sp³ 25%",
+     "note": "More s character → shorter, stronger bonds, more electronegative atom.",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Octet exceptions",
+     "eq": "incomplete: H, He (2), Be (4), B (6) · expanded: period 3+ (P, S, Cl…) · odd: NO (11 e⁻)",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "IMF strength",
+     "eq": "ion–dipole > H-bond > dipole–dipole > induced dipoles > London dispersion",
+     "note": "H-bond donor = H on F/O/N; acceptor = lone pair on F/O/N. Branching ↓ dispersion forces.",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "IMFs vs phase behavior",
+     "eq": "stronger IMF → ↑ boiling point, ↓ vapor pressure",
+     "note": "Bigger, more polarizable electron cloud → stronger dispersion.",
+     "src": "Lecture + Anki deck"
+    }
+   ]
   }
  ]
 };
