@@ -1,0 +1,185 @@
+window.SHEET_DATA=window.SHEET_DATA||{};
+window.SHEET_DATA["biochemistry-equations"]={
+ "title": "Biochemistry Equation Sheet",
+ "subject": "Biochemistry",
+ "intro": "Every equation, value and rule from the Biochemistry chapters, added chapter by chapter, followed by the review sheet's pathway diagrams at the bottom for quick reference.",
+ "groups": [
+  {
+   "label": "Ch 1 · Amino Acids, Peptides & Proteins",
+   "items": [
+    {
+     "n": "Isoelectric point (pI)",
+     "eq": "pI = average of the two pKa values flanking the neutral (zwitterion) form",
+     "v": "neutral R: (pKa₁ + pKa₂)/2 · acidic R: (pKa₁ + pKa_R)/2 · basic R: (pKa₂ + pKa_R)/2",
+     "note": "pH < pI → net +; pH > pI → net −.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Henderson–Hasselbalch",
+     "eq": "pH = pKa + log([A⁻]/[HA])",
+     "note": "pH = pKa at half-equivalence ([HA] = [A⁻]); buffer range ≈ pKa ± 1.",
+     "src": "Review sheet"
+    },
+    {
+     "n": "Typical amino acid pKa values",
+     "eq": "α-COOH ≈ 2 · α-NH₃⁺ ≈ 9–10 · Asp/Glu ≈ 4 · His ≈ 6 · Cys ≈ 8 · Tyr ≈ 10 · Lys ≈ 10.5 · Arg ≈ 12.5",
+     "src": "Added"
+    },
+    {
+     "n": "Peptide bonds",
+     "eq": "n residues → n − 1 peptide bonds (and n − 1 H₂O released)",
+     "note": "Condensation forms; hydrolysis breaks. Planar, rigid C–N (resonance). Written N → C.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Stereochemistry",
+     "eq": "all L · all chiral except Gly · all (S) except Cys (R)",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Protein structure levels",
+     "eq": "1° peptide bonds · 2° backbone H-bonds (α-helix, β-sheet) · 3° R-group interactions + disulfides · 4° subunit interactions",
+     "note": "Hydrophobic effect: burying nonpolar R groups raises water's entropy → ΔG < 0. Proline kinks helices.",
+     "src": "Lecture + Anki deck"
+    }
+   ]
+  },
+  {
+   "label": "Pathway · DNA Replication",
+   "pathway": true,
+   "fig": "<a href=\"img/bc-p82.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p82.jpg\" alt=\"DNA replication diagram\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
+   "items": [
+    {
+     "n": "Direction of synthesis",
+     "eq": "DNA polymerase adds nucleotides 5′ → 3′ (reads template 3′ → 5′)",
+     "note": "Leading strand continuous; lagging strand in Okazaki fragments joined by ligase. Helicase unwinds, primase lays RNA primers, topoisomerase relieves supercoiling.",
+     "src": "Review sheet appendix"
+    }
+   ]
+  },
+  {
+   "label": "Pathway · Central Dogma",
+   "pathway": true,
+   "fig": "<a href=\"img/bc-p83.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p83.jpg\" alt=\"Transcription and translation diagram\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
+   "items": [
+    {
+     "n": "Information flow",
+     "eq": "DNA →(transcription, nucleus) mRNA →(translation, ribosome) protein",
+     "note": "Start codon AUG; stop codons UAA, UAG, UGA. mRNA is read 5′ → 3′.",
+     "src": "Review sheet appendix"
+    }
+   ]
+  },
+  {
+   "label": "Pathway · Metabolism Overview",
+   "pathway": true,
+   "fig": "<a href=\"img/bc-p86.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p86.jpg\" alt=\"Metabolism overview diagram\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
+   "items": [
+    {
+     "n": "Hub molecules",
+     "eq": "glucose 6-phosphate · pyruvate · acetyl-CoA",
+     "note": "Acetyl-CoA can't be turned back into glucose (PDC is irreversible), which is why even-chain fatty acids aren't gluconeogenic.",
+     "src": "Review sheet appendix"
+    }
+   ]
+  },
+  {
+   "label": "Pathway · Glycolysis",
+   "pathway": true,
+   "fig": "<a href=\"img/bc-p87.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p87.jpg\" alt=\"Glycolysis diagram\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
+   "items": [
+    {
+     "n": "Net glycolysis",
+     "eq": "glucose + 2 NAD⁺ + 2 ADP + 2 Pᵢ → 2 pyruvate + 2 NADH + 2 ATP (net) + 2 H₂O",
+     "src": "Review sheet appendix"
+    },
+    {
+     "n": "Irreversible, regulated steps",
+     "eq": "hexokinase (1) · PFK-1 (3, committed/rate-limiting) · pyruvate kinase (10)",
+     "note": "Added: PFK-1's strongest activator is fructose 2,6-bisphosphate (and AMP); ATP and citrate inhibit. Substrate-level ATP at steps 7 and 10.",
+     "src": "Review sheet appendix + Added"
+    }
+   ]
+  },
+  {
+   "label": "Pathway · Gluconeogenesis",
+   "pathway": true,
+   "fig": "<a href=\"img/bc-p88.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p88.jpg\" alt=\"Gluconeogenesis diagram\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
+   "items": [
+    {
+     "n": "Bypass enzymes",
+     "eq": "pyruvate carboxylase + PEPCK (bypass PK) · fructose 1,6-bisphosphatase (bypass PFK-1) · glucose 6-phosphatase (bypass hexokinase)",
+     "note": "Correction: glucose 6-phosphatase is in liver AND kidney (ER), not only liver; muscle lacks it. F-1,6-BPase is inhibited by AMP and fructose 2,6-BP (citrate activates).",
+     "src": "Review sheet appendix (corrected)"
+    }
+   ]
+  },
+  {
+   "label": "Pathway · Citric Acid Cycle",
+   "pathway": true,
+   "fig": "<a href=\"img/bc-p89.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p89.jpg\" alt=\"Citric acid cycle diagram\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
+   "items": [
+    {
+     "n": "Per acetyl-CoA",
+     "eq": "acetyl-CoA + 3 NAD⁺ + FAD + GDP/ADP + Pᵢ → 2 CO₂ + 3 NADH + FADH₂ + GTP/ATP",
+     "note": "Succinyl-CoA synthetase makes GTP in many tissues (ATP in others); the sheet's ox-phos page counts it as GTP. Rate-limiting: isocitrate dehydrogenase.",
+     "src": "Review sheet appendix"
+    },
+    {
+     "n": "Mnemonic order",
+     "eq": "citrate → isocitrate → α-ketoglutarate → succinyl-CoA → succinate → fumarate → malate → oxaloacetate",
+     "src": "Review sheet appendix"
+    }
+   ]
+  },
+  {
+   "label": "Pathway · Oxidative Phosphorylation",
+   "pathway": true,
+   "fig": "<a href=\"img/bc-p90.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p90.jpg\" alt=\"Electron transport chain diagram\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
+   "items": [
+    {
+     "n": "ATP yield per carrier",
+     "eq": "NADH ≈ 2.5 ATP · FADH₂ ≈ 1.5 ATP",
+     "src": "Review sheet appendix"
+    },
+    {
+     "n": "ATP per glucose",
+     "eq": "≈ 30–32 ATP",
+     "note": "Added: the sheet's 32 assumes the malate–aspartate shuttle; with the glycerol-3-phosphate shuttle, cytosolic NADH yields 1.5 ATP each → ~30. O₂ is the final electron acceptor (complex IV → H₂O).",
+     "src": "Review sheet appendix + Added"
+    }
+   ]
+  },
+  {
+   "label": "Pathway · More Metabolic Pathways",
+   "pathway": true,
+   "fig": "<a href=\"img/bc-p91.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p91.jpg\" alt=\"Fatty acid synthesis, beta-oxidation, urea cycle and pentose phosphate pathway diagrams\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
+   "items": [
+    {
+     "n": "β-oxidation of an even C_n fatty acid",
+     "eq": "rounds = n/2 − 1 · acetyl-CoA = n/2 · NADH = FADH₂ = n/2 − 1",
+     "v": "C16 palmitate: 7 rounds, 8 acetyl-CoA, 7 NADH, 7 FADH₂",
+     "src": "Review sheet appendix"
+    },
+    {
+     "n": "Fatty acid synthesis",
+     "eq": "acetyl-CoA →(acetyl-CoA carboxylase, rate-limiting) malonyl-CoA; repeat: attach, condense, reduce, dehydrate, reduce (NADPH)",
+     "note": "Cytosol. Malonyl-CoA inhibits carnitine acyltransferase I, so synthesis and β-oxidation don't run together.",
+     "src": "Review sheet appendix"
+    },
+    {
+     "n": "Urea cycle",
+     "eq": "carbamoyl phosphate + ornithine → citrulline (matrix) → argininosuccinate → arginine → urea + ornithine (cytosol)",
+     "note": "Liver. Fumarate links to the citric acid cycle.",
+     "src": "Review sheet appendix"
+    },
+    {
+     "n": "Pentose phosphate pathway",
+     "eq": "glucose 6-P →(G6PD, rate-limiting) → 2 NADPH + CO₂ + ribose 5-P",
+     "note": "NADPH for fatty acid synthesis and glutathione reduction; ribose 5-P for nucleotides.",
+     "src": "Review sheet appendix"
+    }
+   ]
+  }
+ ]
+};

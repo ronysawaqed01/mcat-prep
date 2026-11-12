@@ -178,7 +178,7 @@ const SUBJECTS=[
  {id:"psych-soc",name:"Psychology and Sociology",chapters:["Biology and Behavior","Sensation and Perception","Learning and Memory","Cognition, Consciousness, and Language","Motivation, Emotion, and Stress","Identity and Personality","Psychological Disorders","Social Processes, Attitudes, and Behavior","Social Interaction","Social Thinking","Social Structure and Demographics","Social Stratification"]}
 ];
 /* Chapters that are built: id -> number of questions */
-const BUILT={"biology-01":81,"biology-02":62,"biology-03":49,"biology-04":47,"biology-05":43,"biology-06":42,"biology-07":49,"biology-08":44,"biology-09":43,"biology-10":43,"biology-11":35,"biology-12":39,"general-chemistry-01":39,"general-chemistry-02":34,"general-chemistry-03":54,"general-chemistry-04":38,"general-chemistry-05":31,"general-chemistry-06":31,"general-chemistry-07":32,"general-chemistry-08":32,"general-chemistry-09":27,"general-chemistry-10":26,"general-chemistry-11":17,"general-chemistry-12":21,"organic-chemistry-01":31,"organic-chemistry-02":27,"organic-chemistry-03":23,"organic-chemistry-04":29,"organic-chemistry-05":18,"organic-chemistry-06":16,"organic-chemistry-07":15,"organic-chemistry-08":16,"organic-chemistry-09":16,"organic-chemistry-10":13,"organic-chemistry-11":18,"organic-chemistry-12":17};
+const BUILT={"biology-01":81,"biology-02":62,"biology-03":49,"biology-04":47,"biology-05":43,"biology-06":42,"biology-07":49,"biology-08":44,"biology-09":43,"biology-10":43,"biology-11":35,"biology-12":39,"general-chemistry-01":39,"general-chemistry-02":34,"general-chemistry-03":54,"general-chemistry-04":38,"general-chemistry-05":31,"general-chemistry-06":31,"general-chemistry-07":32,"general-chemistry-08":32,"general-chemistry-09":27,"general-chemistry-10":26,"general-chemistry-11":17,"general-chemistry-12":21,"organic-chemistry-01":31,"organic-chemistry-02":27,"organic-chemistry-03":23,"organic-chemistry-04":29,"organic-chemistry-05":18,"organic-chemistry-06":16,"organic-chemistry-07":15,"organic-chemistry-08":16,"organic-chemistry-09":16,"organic-chemistry-10":13,"organic-chemistry-11":18,"organic-chemistry-12":17,"biochemistry-01":23};
 
 /* ---------- helpers ---------- */
 const STATUSES=["new","learning","reviewing","mastered"];
@@ -189,8 +189,8 @@ const app=document.getElementById("app");
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const pad=n=>String(n).padStart(2,"0");
 const chapId=(s,i)=>`${s.id}-${pad(i+1)}`;
-const SHEETS={"biology":"biology-equations","general-chemistry":"general-chemistry-equations","organic-chemistry":"organic-chemistry-equations"};
-const SHEET_BUILT={"biology-equations":true,"general-chemistry-equations":true,"organic-chemistry-equations":true};
+const SHEETS={"biology":"biology-equations","general-chemistry":"general-chemistry-equations","organic-chemistry":"organic-chemistry-equations","biochemistry":"biochemistry-equations"};
+const SHEET_BUILT={"biology-equations":true,"general-chemistry-equations":true,"organic-chemistry-equations":true,"biochemistry-equations":true};
 function findChap(id){for(const s of SUBJECTS){const i=s.chapters.findIndex((c,k)=>chapId(s,k)===id);if(i>=0)return {subj:s,i,title:s.chapters[i]};}return null;}
 function loadStore(id){
   const base={status:{},filters:{status:[...STATUSES],topics:null},count:"all",shuffle:true};
