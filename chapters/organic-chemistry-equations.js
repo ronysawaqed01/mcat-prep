@@ -198,6 +198,101 @@ window.SHEET_DATA["organic-chemistry-equations"]={
      "src": "Lecture"
     }
    ]
+  },
+  {
+   "label": "Ch 5 · Alcohols",
+   "items": [
+    {
+     "n": "Alcohol oxidation",
+     "eq": "1° → aldehyde (PCC, anhydrous) → carboxylic acid (Jones/KMnO₄/CrO₃) · 2° → ketone · 3° → no reaction",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Alcohol acidity",
+     "eq": "alcohol pKa ≈ 16–18 · phenol pKa ≈ 10",
+     "note": "Resonance (phenoxide) and electron-withdrawing groups increase acidity.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Acid-catalyzed dehydration",
+     "eq": "protonate OH → lose H₂O → (carbocation) → lose β-H → alkene",
+     "note": "1°: E2-like (rate = ease of β-H removal). 2°/3°: E1 (rate = carbocation stability; watch for hydride/methyl shifts). Major product = most substituted, trans alkene (Zaitsev). Heat favors elimination.",
+     "src": "Lecture"
+    },
+    {
+     "n": "Tosylate formation",
+     "eq": "R–OH + TsCl (pyridine) → R–OTs",
+     "note": "O attacks sulfur; C–O bond intact → retention. OTs⁻ is an excellent leaving group.",
+     "src": "Lecture + Anki deck"
+    }
+   ]
+  },
+  {
+   "label": "Ch 6 · Aldehydes & Ketones I",
+   "items": [
+    {
+     "n": "Carbonyl anatomy",
+     "eq": "δ⁻ O (base) · δ⁺ C (electrophile) · sp² planar · acidic α-H",
+     "note": "Acid first step: protonate the carbonyl. Aldehydes > ketones in reactivity.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Nucleophilic additions",
+     "eq": "H₂O → hydrate (gem-diol) · 1 ROH → hemiacetal/hemiketal · 2 ROH → acetal/ketal (+H₂O) · RNH₂ → imine · HCN → cyanohydrin",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Protecting carbonyls",
+     "eq": "acetal/ketal: stable to base, nucleophiles, hydrides · removed by aqueous acid",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Carbonyl redox",
+     "eq": "NaBH₄: aldehyde → 1° alcohol, ketone → 2° alcohol · LiAlH₄: also esters/acids → 1° alcohols · oxidants: aldehyde → acid",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Glucose ring",
+     "eq": "C-5 OH attacks C-1 CHO → cyclic hemiacetal · β (64%, all equatorial) / α (36%)",
+     "src": "Lecture"
+    }
+   ]
+  },
+  {
+   "label": "Ch 7 · Aldehydes & Ketones II (Enolates)",
+   "items": [
+    {
+     "n": "α-H acidity",
+     "eq": "ketone/aldehyde α-H pKa ≈ 17–20 · β-dicarbonyl CH₂ pKa ≈ 9–11",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Keto–enol tautomerism",
+     "eq": "keto ⇌ enol (keto favored) · acid: protonate O first · base: remove α-H first",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Kinetic vs thermodynamic enolate",
+     "eq": "LDA, −78 °C → less substituted (kinetic) · NaOH/RO⁻, RT → more substituted (thermodynamic)",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Aldol",
+     "eq": "enolate + carbonyl → β-hydroxy carbonyl (addition) → −H₂O → α,β-unsaturated carbonyl (condensation)",
+     "note": "Retro-aldol: break α–β bond, β-carbon → C=O. Aldolase in glycolysis.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Claisen condensation",
+     "eq": "2 esters + matching alkoxide → β-keto ester + ROH",
+     "src": "Lecture"
+    },
+    {
+     "n": "Michael addition",
+     "eq": "enolate + α,β-unsaturated carbonyl (β-carbon) → 1,5-dicarbonyl",
+     "src": "Lecture + Anki deck"
+    }
+   ]
   }
  ]
 };
