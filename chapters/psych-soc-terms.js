@@ -355,6 +355,135 @@ window.SHEET_DATA["psych-soc-terms"]={
      "src": "Anki"
     }
    ]
+  },
+  {
+   "label": "Ch 7 · Psychological Disorders",
+   "items": [
+    {
+     "n": "Approaches",
+     "eq": "biomedical (biology) · biopsychosocial (bio + psych + social) · DSM-5 = categorical, symptom-based",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Schizophrenia",
+     "eq": "≥ 6 mo · positive: hallucinations, delusions, disorganized speech/behavior · negative: flat affect, avolition, alogia",
+     "note": "Brief psychotic < 1 mo; schizophreniform 1–6 mo. Excess dopamine (D2), enlarged ventricles, hypofrontality.",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Mood",
+     "eq": "MDD ≥ 2 wk (SIG E CAPS) · persistent depressive ≥ 2 yr · bipolar I = mania ≥ 1 wk · bipolar II = hypomania + MDE · cyclothymia ≥ 2 yr",
+     "note": "Low serotonin/NE, high cortisol. Lithium for bipolar.",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Anxiety / OCD / trauma",
+     "eq": "GAD, panic, phobias, social anxiety, agoraphobia · OCD (own category) · PTSD ≥ 1 mo; acute stress 3 d–1 mo",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Dissociative / somatic",
+     "eq": "DID, dissociative amnesia (± fugue), depersonalization/derealization · somatic symptom, illness anxiety, conversion",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Personality clusters",
+     "eq": "A weird: paranoid, schizoid, schizotypal · B wild: antisocial, borderline, histrionic, narcissistic · C worried: avoidant, dependent, OCPD",
+     "note": "Ego-syntonic.",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Neurocognitive",
+     "eq": "Alzheimer's: β-amyloid plaques + tau tangles, ↓ACh · Parkinson's: ↓dopamine in substantia nigra, Lewy bodies, L-DOPA",
+     "src": "Khan notes + Anki"
+    }
+   ]
+  },
+  {
+   "label": "Ch 8 · Social Processes, Attitudes, and Behavior",
+   "items": [
+    {
+     "n": "Asch",
+     "eq": "~75% conformed ≥ once · ~37% of critical responses conformed · one dissenter ↓ conformity",
+     "note": "Notes' '37% conform every time' is wrong.",
+     "src": "Khan notes (corrected)"
+    },
+    {
+     "n": "Milgram",
+     "eq": "~65% gave max 450 V · ↓ with proximity of learner, absent/illegitimate authority, defiant peers",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Group effects",
+     "eq": "social facilitation (simple ↑) · social loafing · group polarization · groupthink · deindividuation · bystander effect (diffusion of responsibility)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Norms",
+     "eq": "folkways < mores < taboos · laws = formal",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Deviance",
+     "eq": "differential association (learned) · labeling (primary → secondary) · strain (Merton: goals vs means)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Attitudes",
+     "eq": "ABC: affective, behavioral, cognitive · cognitive dissonance · self-perception · foot-in-the-door / door-in-the-face",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "ELM",
+     "eq": "central route (motivated + able, argument quality, lasting) vs peripheral route (cues, short-lived)",
+     "src": "Khan notes + Anki"
+    }
+   ]
+  },
+  {
+   "label": "Ch 9 · Social Interaction",
+   "items": [
+    {
+     "n": "Status",
+     "eq": "ascribed (given) · achieved (earned) · master (dominant)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Roles",
+     "eq": "role conflict (between roles) · role strain (within one role) · role exit",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Groups",
+     "eq": "primary vs secondary · in-group / out-group / reference group · dyad vs triad",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Organizations",
+     "eq": "Weber's bureaucracy · iron law of oligarchy (Michels) · McDonaldization (Ritzer)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Goffman",
+     "eq": "dramaturgy: front stage vs back stage · impression management",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Attachment",
+     "eq": "secure · avoidant · ambivalent/resistant · disorganized (Ainsworth) · Harlow: contact comfort",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Altruism",
+     "eq": "empathy-altruism · kin selection / inclusive fitness · reciprocal altruism",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Animal behavior",
+     "eq": "optimal foraging · monogamy, polygyny (1♂ many♀), polyandry (1♀ many♂) · game theory",
+     "src": "Khan notes + Anki"
+    }
+   ]
   }
  ]
 };
