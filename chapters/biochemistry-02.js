@@ -10,17 +10,17 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "s": "Lecture + Anki deck + Review sheet",
    "q": "Which property does an enzyme change?",
    "c": [
-    "The RATE: it lowers the ACTIVATION ENERGY by stabilizing the TRANSITION STATE (an alternate pathway). It does NOT change ΔG, ΔH, Keq or the final equilibrium position, catalyzes forward and reverse reactions equally, and is not consumed",
     "ΔG of the reaction",
+    "The amount of product at equilibrium",
     "Keq",
-    "The amount of product at equilibrium"
+    "The RATE: it lowers the ACTIVATION ENERGY by stabilizing the TRANSITION STATE (an alternate pathway). It does NOT change ΔG, ΔH, Keq or the final equilibrium position, catalyzes forward and reverse reactions equally, and is not consumed"
    ],
-   "a": 0,
+   "a": 3,
    "w": [
-    "Correct. Equilibrium is reached faster, not shifted.",
     "Unchanged.",
     "Unchanged.",
-    "Unchanged."
+    "Unchanged.",
+    "Correct. Equilibrium is reached faster, not shifted."
    ],
    "h": [
     "Catalyst.",
@@ -56,16 +56,16 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "s": "Lecture + Anki deck",
    "q": "How does the induced-fit model differ from lock-and-key?",
    "c": [
+    "INDUCED FIT: the active site (and substrate) change CONFORMATION as they interact, reaching full complementarity only after binding; LOCK-AND-KEY: the active site is already exactly complementary",
     "Lock-and-key says both change shape.",
     "They're identical.",
-    "INDUCED FIT: the active site (and substrate) change CONFORMATION as they interact, reaching full complementarity only after binding; LOCK-AND-KEY: the active site is already exactly complementary",
     "Induced fit says enzymes are rigid."
    ],
-   "a": 2,
+   "a": 0,
    "w": [
+    "Correct. Induced fit still preserves specificity; the right interactions must line up. Hexokinase closing around glucose is the classic example.",
     "Reversed.",
     "Different.",
-    "Correct. Induced fit still preserves specificity; the right interactions must line up. Hexokinase closing around glucose is the classic example.",
     "Opposite."
    ],
    "h": [
@@ -80,16 +80,16 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "q": "Which enzyme class uses an electron-carrier coenzyme (NAD⁺, FAD) and includes 'dehydrogenases' and 'oxidases'?",
    "c": [
     "Hydrolases",
-    "Ligases",
     "Isomerases",
-    "OXIDOREDUCTASES (redox). An 'OXIDASE' uses O₂ as the electron acceptor (e.g., cytochrome c oxidase, complex IV)"
+    "OXIDOREDUCTASES (redox). An 'OXIDASE' uses O₂ as the electron acceptor (e.g., cytochrome c oxidase, complex IV)",
+    "Ligases"
    ],
-   "a": 3,
+   "a": 2,
    "w": [
     "Use water.",
-    "Join.",
     "Rearrange.",
-    "Correct. Glyceraldehyde-3-phosphate dehydrogenase and isocitrate dehydrogenase are oxidoreductases."
+    "Correct. Glyceraldehyde-3-phosphate dehydrogenase and isocitrate dehydrogenase are oxidoreductases.",
+    "Join."
    ],
    "h": [
     "Electrons move.",
@@ -172,16 +172,16 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "q": "Match the vitamin to its coenzyme form.",
    "c": [
     "B1 → FAD; B2 → TPP",
-    "B1 thiamine → TPP (α-keto acid decarboxylations, e.g., PDH); B2 riboflavin → FAD; B3 niacin → NAD⁺; B5 pantothenic acid → COENZYME A; B6 pyridoxine → PLP (transamination); B7 biotin → CARBOXYLATIONS (e.g., pyruvate carboxylase); B9 folate → one-carbon/DNA synthesis; B12 cobalamin",
+    "B7 → NAD⁺",
     "B3 → CoA",
-    "B7 → NAD⁺"
+    "B1 thiamine → TPP (α-keto acid decarboxylations, e.g., PDH); B2 riboflavin → FAD; B3 niacin → NAD⁺; B5 pantothenic acid → COENZYME A; B6 pyridoxine → PLP (transamination); B7 biotin → CARBOXYLATIONS (e.g., pyruvate carboxylase); B9 folate → one-carbon/DNA synthesis; B12 cobalamin"
    ],
-   "a": 1,
+   "a": 3,
    "w": [
     "Swapped.",
-    "Correct. The lecture left B5's role vague and tied B6 mainly to neurotransmitters; PLP's key MCAT role is amino acid transamination. Folate deficiency → neural tube defects; B12 deficiency → megaloblastic anemia and subacute combined degeneration. Fat-soluble: A, D, E, K.",
+    "Biotin → carboxylation.",
     "B3 → NAD⁺.",
-    "Biotin → carboxylation."
+    "Correct. The lecture left B5's role vague and tied B6 mainly to neurotransmitters; PLP's key MCAT role is amino acid transamination. Folate deficiency → neural tube defects; B12 deficiency → megaloblastic anemia and subacute combined degeneration. Fat-soluble: A, D, E, K."
    ],
    "h": [
     "B1 TPP.",
@@ -195,16 +195,16 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "q": "In a Michaelis–Menten plot at a fixed enzyme concentration, what happens as [S] increases?",
    "c": [
     "V rises without limit.",
-    "V rises (hyperbolically) toward Vmax as more active sites are occupied; at SATURATION all active sites are bound, so adding substrate no longer helps. Vmax can only be raised by adding more ENZYME (Vmax = kcat[E]T)",
+    "V decreases.",
     "Vmax increases with [S].",
-    "V decreases."
+    "V rises (hyperbolically) toward Vmax as more active sites are occupied; at SATURATION all active sites are bound, so adding substrate no longer helps. Vmax can only be raised by adding more ENZYME (Vmax = kcat[E]T)"
    ],
-   "a": 1,
+   "a": 3,
    "w": [
     "It plateaus.",
-    "Correct. Michaelis–Menten describes INITIAL rates.",
+    "No.",
     "Vmax depends on [E].",
-    "No."
+    "Correct. Michaelis–Menten describes INITIAL rates."
    ],
    "h": [
     "Saturation.",
@@ -264,17 +264,17 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "p": "P1",
    "q": "Which variant has the highest AFFINITY for its substrate?",
    "c": [
-    "MUTANT 1 (lowest Km = 0.2 mM)",
     "Wild type",
+    "Mutant 3",
     "Mutant 2",
-    "Mutant 3"
+    "MUTANT 1 (lowest Km = 0.2 mM)"
    ],
-   "a": 0,
+   "a": 3,
    "w": [
-    "Correct. Affinity is judged by Km alone.",
     "Km 0.5.",
+    "Km 0.35.",
     "Highest Km (lowest affinity).",
-    "Km 0.35."
+    "Correct. Affinity is judged by Km alone."
    ],
    "h": [
     "Affinity ↔ Km.",
@@ -288,15 +288,15 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "p": "P1",
    "q": "Which variant is the most CATALYTICALLY EFFICIENT?",
    "c": [
-    "MUTANT 2: kcat/Km = 12/1.0 = 12 mM⁻¹s⁻¹, vs mutant 1 = 9, wild type = 2.4, mutant 3 ≈ 1.3",
     "Mutant 1",
+    "MUTANT 2: kcat/Km = 12/1.0 = 12 mM⁻¹s⁻¹, vs mutant 1 = 9, wild type = 2.4, mutant 3 ≈ 1.3",
     "Wild type",
     "Mutant 3"
    ],
-   "a": 0,
+   "a": 1,
    "w": [
-    "Correct. Binding well ≠ converting well; catalytic efficiency (kcat/Km) captures both. (The lecture briefly said 'lowest' efficiency before correcting to highest.)",
     "Best affinity, but 1.8/0.2 = 9 < 12.",
+    "Correct. Binding well ≠ converting well; catalytic efficiency (kcat/Km) captures both. (The lecture briefly said 'lowest' efficiency before correcting to highest.)",
     "2.4.",
     "Lowest."
    ],
@@ -311,16 +311,16 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "s": "Lecture + Anki deck",
    "q": "What does kcat (turnover number) represent?",
    "c": [
-    "The number of substrate molecules converted to product per enzyme active site per second at saturation; kcat = Vmax/[E]T",
     "Substrate affinity",
     "The equilibrium constant",
+    "The number of substrate molecules converted to product per enzyme active site per second at saturation; kcat = Vmax/[E]T",
     "The inhibitor constant"
    ],
-   "a": 0,
+   "a": 2,
    "w": [
-    "Correct. Carbonic anhydrase has one of the highest (~10⁶ s⁻¹), and its kcat/Km approaches the diffusion limit.",
     "That's Km.",
     "No.",
+    "Correct. Carbonic anhydrase has one of the highest (~10⁶ s⁻¹), and its kcat/Km approaches the diffusion limit.",
     "No."
    ],
    "h": [
@@ -359,15 +359,15 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "q": "What are Km and Vmax for the uninhibited enzyme?",
    "c": [
     "Km = 0.5 mM; Vmax = 0.02 µM/s",
-    "Km = 2 mM (x-int = −1/Km = −0.5); Vmax = 50 µM/s (y-int = 1/Vmax = 0.02)",
     "Km = −0.5 mM; Vmax = 50",
+    "Km = 2 mM (x-int = −1/Km = −0.5); Vmax = 50 µM/s (y-int = 1/Vmax = 0.02)",
     "Km = 2; Vmax = 0.02"
    ],
-   "a": 1,
+   "a": 2,
    "w": [
     "Those are the intercepts, not the reciprocals.",
-    "Correct. Slope = Km/Vmax = 0.04.",
     "Km can't be negative.",
+    "Correct. Slope = Km/Vmax = 0.04.",
     "Reciprocal Vmax too."
    ],
    "h": [
@@ -407,16 +407,16 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "q": "Inhibitor Y keeps the x-intercept but doubles the y-intercept. What type is it?",
    "c": [
     "Competitive",
-    "Mixed with E preference",
     "Uncompetitive",
-    "NONCOMPETITIVE: binds an ALLOSTERIC site on E and ES with EQUAL affinity; Vmax falls to 25 µM/s, Km unchanged (lines cross on the x-axis); NOT overcome by more substrate"
+    "NONCOMPETITIVE: binds an ALLOSTERIC site on E and ES with EQUAL affinity; Vmax falls to 25 µM/s, Km unchanged (lines cross on the x-axis); NOT overcome by more substrate",
+    "Mixed with E preference"
    ],
-   "a": 3,
+   "a": 2,
    "w": [
     "Would keep the y-intercept.",
-    "Lines would cross off-axis.",
     "Parallel lines.",
-    "Correct. Substrate still binds the remaining active enzyme normally, so Km is unchanged; fewer functional enzymes → lower Vmax."
+    "Correct. Substrate still binds the remaining active enzyme normally, so Km is unchanged; fewer functional enzymes → lower Vmax.",
+    "Lines would cross off-axis."
    ],
    "h": [
     "Same x-intercept.",
@@ -430,16 +430,16 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "p": "P2",
    "q": "Inhibitor Z gives a parallel line (y-int 0.04, x-int −1.0). What type is it and what are the new apparent values?",
    "c": [
+    "UNCOMPETITIVE: binds ONLY the ES complex, 'locking' substrate in; both Vmax (→ 25 µM/s) and apparent Km (→ 1 mM) DECREASE by the same factor, so the slope is unchanged",
     "Competitive; Km 4",
     "Noncompetitive; Km 2",
-    "UNCOMPETITIVE: binds ONLY the ES complex, 'locking' substrate in; both Vmax (→ 25 µM/s) and apparent Km (→ 1 mM) DECREASE by the same factor, so the slope is unchanged",
     "Mixed; Km 3"
    ],
-   "a": 2,
+   "a": 0,
    "w": [
-    "No.",
-    "No.",
     "Correct. Removing ES pulls E + S → ES (Le Châtelier), raising apparent affinity.",
+    "No.",
+    "No.",
     "Lines would intersect."
    ],
    "h": [
@@ -453,17 +453,17 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "s": "Lecture + Anki deck + Review sheet",
    "q": "A mixed inhibitor binds the free enzyme more tightly than the ES complex. What happens to Km and Vmax?",
    "c": [
+    "Km ↑ (behaves partly like a competitive inhibitor), Vmax ↓; the Lineweaver–Burk lines intersect at a point off both axes. If it preferred ES, Km would ↓",
     "Km ↓, Vmax ↑",
-    "Both ↑",
     "Km unchanged, Vmax unchanged",
-    "Km ↑ (behaves partly like a competitive inhibitor), Vmax ↓; the Lineweaver–Burk lines intersect at a point off both axes. If it preferred ES, Km would ↓"
+    "Both ↑"
    ],
-   "a": 3,
+   "a": 0,
    "w": [
+    "Correct. Equal affinity for E and ES is the special case: noncompetitive.",
     "No.",
     "Vmax falls.",
-    "Vmax falls.",
-    "Correct. Equal affinity for E and ES is the special case: noncompetitive."
+    "Vmax falls."
    ],
    "h": [
     "Prefers E → like competitive.",
@@ -476,15 +476,15 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "s": "Lecture + Anki deck",
    "q": "Aspirin acetylates a serine in cyclooxygenase (COX). What kind of inhibition is this, and how is activity restored?",
    "c": [
-    "IRREVERSIBLE (covalent) inhibition; activity returns only when the cell makes NEW enzyme. (Platelets have no nucleus, so aspirin's antiplatelet effect lasts their whole lifespan)",
     "Competitive; add more arachidonic acid",
+    "IRREVERSIBLE (covalent) inhibition; activity returns only when the cell makes NEW enzyme. (Platelets have no nucleus, so aspirin's antiplatelet effect lasts their whole lifespan)",
     "Noncompetitive; dilute it",
     "Uncompetitive; remove product"
    ],
-   "a": 0,
+   "a": 1,
    "w": [
-    "Correct. A SUICIDE inhibitor is a substrate analog that the enzyme itself converts into a covalently bound inactivator. COX makes prostaglandins (inflammation).",
     "Covalent modification can't be outcompeted.",
+    "Correct. A SUICIDE inhibitor is a substrate analog that the enzyme itself converts into a covalently bound inactivator. COX makes prostaglandins (inflammation).",
     "No.",
     "No."
    ],
@@ -523,15 +523,15 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "q": "Which is an example of feedback inhibition vs allosteric activation?",
    "c": [
     "Both involve the active site only.",
-    "Feedback inhibition increases product.",
     "FEEDBACK INHIBITION: a downstream product inhibits an earlier enzyme in its own pathway (A → B → C → D; D inhibits E₁). ALLOSTERIC ACTIVATION: e.g., fructose 2,6-bisphosphate binds PFK-1 away from the active site and increases its activity",
+    "Feedback inhibition increases product.",
     "Allosteric effectors are always inhibitors."
    ],
-   "a": 2,
+   "a": 1,
    "w": [
     "Allosteric sites differ from the active site.",
-    "Decreases.",
     "Correct. HETEROTROPIC effectors differ from the substrate (F-2,6-BP); HOMOTROPIC effectors are the substrate itself.",
+    "Decreases.",
     "Both directions."
    ],
    "h": [
@@ -545,17 +545,17 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "s": "Anki deck + Review sheet",
    "q": "Which statement about covalent modification is correct?",
    "c": [
+    "Phosphorylation (via kinases, removed by phosphatases) and glycosylation can ACTIVATE or INACTIVATE enzymes; e.g., phosphorylation activates glycogen phosphorylase but inactivates glycogen synthase",
     "Phosphorylation always inactivates enzymes.",
-    "Covalent modification is irreversible.",
     "Glycosylation adds phosphate.",
-    "Phosphorylation (via kinases, removed by phosphatases) and glycosylation can ACTIVATE or INACTIVATE enzymes; e.g., phosphorylation activates glycogen phosphorylase but inactivates glycogen synthase"
+    "Covalent modification is irreversible."
    ],
-   "a": 3,
+   "a": 0,
    "w": [
+    "Correct. Review-sheet rule of thumb: catabolic enzymes tend to be active when phosphorylated, anabolic ones inactive (with exceptions).",
     "Depends on the enzyme.",
-    "Usually reversible.",
     "Adds sugar.",
-    "Correct. Review-sheet rule of thumb: catabolic enzymes tend to be active when phosphorylated, anabolic ones inactive (with exceptions)."
+    "Usually reversible."
    ],
    "h": [
     "Kinase on, phosphatase off.",
@@ -568,16 +568,16 @@ window.CHAPTER_DATA["biochemistry-02"]={
    "s": "Lecture correction + Anki deck + Review sheet",
    "q": "What is a zymogen?",
    "c": [
+    "An INACTIVE ENZYME PRECURSOR that becomes active when CLEAVED (e.g., trypsinogen → trypsin, pepsinogen → pepsin, often named with '-ogen'); this prevents digestive enzymes from damaging the cells that make them",
     "Any precursor molecule, including angiotensinogen",
     "An active enzyme bound to inhibitor",
-    "An INACTIVE ENZYME PRECURSOR that becomes active when CLEAVED (e.g., trypsinogen → trypsin, pepsinogen → pepsin, often named with '-ogen'); this prevents digestive enzymes from damaging the cells that make them",
     "A coenzyme"
    ],
-   "a": 2,
+   "a": 0,
    "w": [
+    "Correct.",
     "The lecture broadened the term to include angiotensinogen; angiotensinogen is a hormone precursor, not an enzyme precursor. (Angiotensin II is a hormone that binds a receptor; it isn't a receptor itself.)",
     "No.",
-    "Correct.",
     "No."
    ],
    "h": [
