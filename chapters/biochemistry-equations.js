@@ -342,6 +342,56 @@ window.SHEET_DATA["biochemistry-equations"]={
    ]
   },
   {
+   "label": "Ch 9 · Carbohydrate Metabolism I",
+   "items": [
+    {
+     "n": "Glycolysis (net)",
+     "eq": "glucose + 2 NAD⁺ + 2 ADP + 2 Pᵢ → 2 pyruvate + 2 NADH + 2 ATP + 2 H₂O",
+     "note": "Cytoplasm. Irreversible: hexokinase/glucokinase, PFK-1 (rate-limiting), pyruvate kinase.",
+     "src": "Review sheet"
+    },
+    {
+     "n": "PFK-1 regulation",
+     "eq": "+ F-2,6-BP, AMP · − ATP, citrate",
+     "note": "Insulin → PFK-2 (kinase) ↑ F-2,6-BP; glucagon → phosphatase domain ↓ F-2,6-BP (liver).",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Transporters / kinases",
+     "eq": "GLUT2 high Km, insulin-independent (liver, β-cell) · GLUT4 insulin-dependent (muscle, fat) · hexokinase low Km (G6P-inhibited) · glucokinase high Km",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Fermentation",
+     "eq": "pyruvate + NADH → lactate + NAD⁺ (LDH)",
+     "note": "Regenerates NAD⁺ for GAPDH. Cori cycle returns lactate to liver.",
+     "src": "Lecture"
+    },
+    {
+     "n": "Pyruvate dehydrogenase",
+     "eq": "pyruvate + CoA + NAD⁺ → acetyl-CoA + CO₂ + NADH",
+     "note": "Irreversible; TPP, lipoate, CoA, FAD, NAD⁺. − acetyl-CoA, NADH, ATP.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Glycogen",
+     "eq": "synthesis: glycogen synthase (α-1,4) + branching enzyme (α-1,6) from UDP-glucose · breakdown: glycogen phosphorylase (→ G1P) + debranching enzyme",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Gluconeogenesis bypasses",
+     "eq": "pyruvate carboxylase + PEPCK · fructose-1,6-bisphosphatase (rate-limiting) · glucose-6-phosphatase (liver, kidney)",
+     "note": "Cost per glucose ≈ 4 ATP + 2 GTP + 2 NADH. Not from even-chain fatty acids.",
+     "src": "Lecture + Review sheet (corrected)"
+    },
+    {
+     "n": "Pentose phosphate pathway",
+     "eq": "G6P →(G6PD) → NADPH + ribose 5-P + CO₂",
+     "src": "Lecture + Review sheet"
+    }
+   ]
+  },
+  {
    "label": "Pathway · DNA Replication",
    "pathway": true,
    "fig": "<a href=\"img/bc-p82.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p82.jpg\" alt=\"DNA replication diagram\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
