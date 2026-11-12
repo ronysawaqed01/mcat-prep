@@ -395,6 +395,73 @@ window.SHEET_DATA["organic-chemistry-equations"]={
      "src": "Anki deck + Review sheet"
     }
    ]
+  },
+  {
+   "label": "Ch 11 · Spectroscopy",
+   "items": [
+    {
+     "n": "IR peaks",
+     "eq": "O–H alcohol 3200–3600 (broad) · O–H acid 2500–3300 (very broad) · N–H ~3300 (sharp) · C≡C / C≡N 2100–2260 · C=O ~1700–1750 (strong) · C=C 1600–1680 (weak)",
+     "note": "C–H: sp³ < 3000, sp² > 3000, sp ~3300. Fingerprint region < 1500.",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "¹H-NMR shifts (δ, ppm)",
+     "eq": "alkyl 0.7–1.9 · C(=O)CH₃ 2.0–2.4 · alkyne 2.5–3.0 · vinyl 4.5–6.5 · aromatic 6.5–8 · aldehyde 9.5–10 · acid 10.5–12",
+     "note": "TMS = 0. Electron-withdrawing → deshielded → downfield (left).",
+     "src": "Anki deck"
+    },
+    {
+     "n": "n + 1 rule",
+     "eq": "peaks = n + 1 (n = H's on adjacent carbons)",
+     "note": "Equivalent H's don't split each other. Integration = relative # of H.",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Mass spec isotope peaks",
+     "eq": "# C ≈ (M+1 height / M height) ÷ 1.1% · M:M+2 = 1:1 → Br · 3:1 → Cl",
+     "note": "Base peak = tallest; molecular ion = intact M⁺•.",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "UV–Vis",
+     "eq": "more conjugation → smaller HOMO–LUMO gap → longer λ absorbed (E = hc/λ)",
+     "src": "Anki deck + Review sheet"
+    }
+   ]
+  },
+  {
+   "label": "Ch 12 · Separations & Purifications",
+   "items": [
+    {
+     "n": "Retention factor",
+     "eq": "Rf = distance spot traveled / distance solvent front traveled",
+     "v": "0 ≤ Rf ≤ 1",
+     "note": "Normal phase (silica): polar → low Rf. Reverse phase flips it.",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Acid–base extraction",
+     "eq": "NaHCO₃ removes RCOOH · NaOH removes RCOOH + phenol · HCl removes amines · neutrals stay organic",
+     "note": "Charged → aqueous; reprotonate/deprotonate to recover.",
+     "src": "Added"
+    },
+    {
+     "n": "Distillation choice",
+     "eq": "simple: BP < 150 °C and ΔBP ≥ 25 °C · fractional: ΔBP < 25 °C · vacuum: BP > 150 °C",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Protein chromatography",
+     "eq": "size-exclusion: large out first · cation exchange (− beads) binds + proteins · anion exchange (+ beads) binds − proteins · affinity: specific ligand",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Filtration",
+     "eq": "vacuum → keep solid (residue) · gravity (hot) → keep filtrate",
+     "src": "Anki deck + Review sheet"
+    }
+   ]
   }
  ]
 };
