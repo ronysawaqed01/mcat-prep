@@ -102,6 +102,56 @@ window.SHEET_DATA["biochemistry-equations"]={
    ]
   },
   {
+   "label": "Ch 4 · Carbohydrate Structure & Function",
+   "items": [
+    {
+     "n": "Carbohydrate formula",
+     "eq": "Cₙ(H₂O)ₙ",
+     "v": "glucose C₆H₁₂O₆",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Number of stereoisomers",
+     "eq": "2ⁿ (n = chiral carbons)",
+     "v": "aldohexose: 4 chiral C → 16",
+     "src": "Anki deck"
+    },
+    {
+     "n": "D vs L",
+     "eq": "–OH on highest-numbered chiral carbon: right = D, left = L",
+     "src": "Review sheet"
+    },
+    {
+     "n": "Epimers of D-glucose",
+     "eq": "mannose = C2 epimer · galactose = C4 epimer",
+     "note": "Anomers = epimers at the anomeric carbon.",
+     "src": "Lecture"
+    },
+    {
+     "n": "Anomers (Haworth)",
+     "eq": "α: C1 –OH trans to CH₂OH (down) · β: cis (up)",
+     "note": "β-D-glucose ≈ 64% (all equatorial). Mutarotation via open chain.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Reducing sugar",
+     "eq": "free anomeric –OH (hemiacetal/hemiketal) → reducing",
+     "note": "All monosaccharides (incl. fructose), maltose, lactose = reducing; sucrose = non-reducing.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Disaccharides",
+     "eq": "maltose Glc α1-4 Glc · lactose Gal β1-4 Glc · sucrose Glc α1-β2 Fru",
+     "src": "Review sheet (corrected)"
+    },
+    {
+     "n": "Polysaccharides",
+     "eq": "amylose α1-4 · amylopectin α1-4 + α1-6 · glycogen (more branched) · cellulose β1-4",
+     "src": "Anki deck + Review sheet"
+    }
+   ]
+  },
+  {
    "label": "Pathway · DNA Replication",
    "pathway": true,
    "fig": "<a href=\"img/bc-p82.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p82.jpg\" alt=\"DNA replication diagram\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
