@@ -102,6 +102,39 @@ window.SHEET_DATA["biochemistry-equations"]={
    ]
   },
   {
+   "label": "Ch 3 · Nonenzymatic Protein Function & Analysis",
+   "items": [
+    {
+     "n": "Beer–Lambert law",
+     "eq": "A = εcl",
+     "v": "c = A/(εl)",
+     "note": "Protein concentration by UV (280 nm) or Bradford assay.",
+     "src": "Review sheet"
+    },
+    {
+     "n": "Protein separation",
+     "eq": "SDS-PAGE: size only (denatured) · native PAGE: size + charge + shape · IEF: stops at pH = pI · size-exclusion: large elute first · ion exchange: by charge · affinity: specific ligand",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Protein analysis",
+     "eq": "sequence: Edman degradation · structure: X-ray crystallography (NMR) · concentration: Bradford / BCA / UV",
+     "src": "Review sheet"
+    },
+    {
+     "n": "GPCR (Gs) cascade",
+     "eq": "ligand → Gα GDP→GTP → adenylyl cyclase → cAMP → PKA",
+     "note": "Gi inhibits adenylyl cyclase; Gq → PLC → IP₃ (Ca²⁺) + DAG (PKC). Signal ends by GTP hydrolysis.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Motor proteins",
+     "eq": "myosin–actin · kinesin → + end (periphery) · dynein → − end (center)",
+     "src": "Lecture + Anki deck"
+    }
+   ]
+  },
+  {
    "label": "Ch 4 · Carbohydrate Structure & Function",
    "items": [
     {
@@ -191,6 +224,120 @@ window.SHEET_DATA["biochemistry-equations"]={
      "n": "Fat-soluble vitamins",
      "eq": "A vision · D Ca²⁺/bone · E antioxidant · K clotting factors",
      "src": "Lecture + Review sheet"
+    }
+   ]
+  },
+  {
+   "label": "Ch 6 · DNA & Biotechnology",
+   "items": [
+    {
+     "n": "Chargaff's rules",
+     "eq": "A = T · G = C · purines = pyrimidines · %A + %T + %G + %C = 100",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Base pairing",
+     "eq": "A–T: 2 H-bonds · G–C: 3 H-bonds",
+     "note": "More GC → higher melting temperature.",
+     "src": "Lecture"
+    },
+    {
+     "n": "Purines vs pyrimidines",
+     "eq": "purines (2 rings): A, G · pyrimidines (1 ring): C, T, U",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Replication",
+     "eq": "helicase → topoisomerase → primase (RNA primer) → DNA polymerase (5′→3′) → ligase",
+     "note": "Leading continuous; lagging in Okazaki fragments. Semiconservative.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "PCR",
+     "eq": "copies ≈ 2ⁿ (n cycles) · denature ~95 °C → anneal ~55 °C → extend ~72 °C (Taq)",
+     "src": "Added"
+    },
+    {
+     "n": "Cancer genes",
+     "eq": "oncogene = gas pedal (gain of function) · tumor suppressor (p53, Rb) = brakes (loss of function)",
+     "src": "Review sheet"
+    }
+   ]
+  },
+  {
+   "label": "Ch 7 · RNA & the Genetic Code",
+   "items": [
+    {
+     "n": "Codons",
+     "eq": "64 codons = 61 sense + 3 stop · start AUG (Met) · stop UAA, UAG, UGA",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Strand rule",
+     "eq": "mRNA = coding strand (T→U) = complement of template",
+     "src": "Lecture"
+    },
+    {
+     "n": "Mutation notation",
+     "eq": "original aa · position · new aa (sickle cell = E6V)",
+     "src": "Lecture (corrected)"
+    },
+    {
+     "n": "RNA polymerases",
+     "eq": "I: rRNA · II: mRNA (TATA box ~25 bp upstream) · III: tRNA, 5S rRNA",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "mRNA processing",
+     "eq": "5′ 7-methylguanosine cap · 3′ poly-A tail · splicing (introns out, exons joined)",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Ribosomes",
+     "eq": "prokaryotes 70S (30S + 50S) · eukaryotes 80S (40S + 60S) · sites A → P → E",
+     "src": "Review sheet"
+    },
+    {
+     "n": "Operons",
+     "eq": "lac: inducible (normally off) · trp: repressible (normally on)",
+     "src": "Lecture + Review sheet"
+    }
+   ]
+  },
+  {
+   "label": "Ch 8 · Biological Membranes",
+   "items": [
+    {
+     "n": "Nernst equation",
+     "eq": "E = (RT/zF) ln([out]/[in]) = (61.5/z) log([out]/[in]) mV at 37 °C",
+     "v": "E_K ≈ −89 mV · E_Na ≈ +66 mV · E_Cl ≈ −64 mV (typical values)",
+     "src": "Review sheet"
+    },
+    {
+     "n": "Goldman–Hodgkin–Katz",
+     "eq": "Vm = 61.5 log[(P_K[K]o + P_Na[Na]o + P_Cl[Cl]i)/(P_K[K]i + P_Na[Na]i + P_Cl[Cl]o)]",
+     "note": "Resting ≈ −70 mV, near E_K.",
+     "src": "Review sheet"
+    },
+    {
+     "n": "Osmotic pressure",
+     "eq": "Π = iMRT",
+     "src": "Review sheet"
+    },
+    {
+     "n": "Na⁺/K⁺-ATPase",
+     "eq": "3 Na⁺ out · 2 K⁺ in · 1 ATP",
+     "src": "Added"
+    },
+    {
+     "n": "Transport types",
+     "eq": "simple diffusion · facilitated (channel/carrier) · primary active (ATP) · secondary active (symport/antiport, uses an ion gradient)",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Endocytosis",
+     "eq": "pinocytosis (fluid) · phagocytosis (solid) · receptor-mediated (clathrin)",
+     "src": "Review sheet"
     }
    ]
   },

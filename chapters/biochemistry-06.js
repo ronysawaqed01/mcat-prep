@@ -1,0 +1,405 @@
+window.CHAPTER_DATA=window.CHAPTER_DATA||{};
+window.CHAPTER_DATA["biochemistry-06"]={
+ "P": {
+  "P1": "A eukaryotic cell enters S phase. Helicase opens the double helix at many origins of replication, and topoisomerase relieves the supercoiling that builds up ahead of each replication fork. Primase lays down short RNA primers, DNA polymerase extends them using dNTPs, and DNA ligase seals the gaps between fragments on one strand. At chromosome ends, a few bases are lost with every round of replication unless the enzyme telomerase is active.",
+  "P2": "Two double-stranded DNA samples of equal length are heated slowly while absorbance at 260 nm is monitored. Sample 1 is 30% G + C; Sample 2 is 60% G + C. Sample 1 melts (Tm) at a lower temperature. A third sample, from a cancer cell line, has an inactivating mutation in TP53 and an activating mutation in RAS."
+ },
+ "Q": [
+  {
+   "t": "Nucleotides",
+   "s": "Lecture + Anki deck + Review sheet",
+   "q": "What is the difference between a nucleoside and a nucleotide?",
+   "c": [
+    "NUCLEOSIDE = 5-carbon sugar + nitrogenous base (no phosphate); NUCLEOTIDE = nucleoside + 1–3 PHOSPHATES on the 5′ carbon",
+    "They're identical.",
+    "A nucleotide lacks a base.",
+    "A nucleoside has three phosphates."
+   ],
+   "a": 0,
+   "w": [
+    "Correct. Adenine (base) + ribose = adenosine (nucleoside); + 3 phosphates = ATP.",
+    "Phosphate is the difference.",
+    "Has a base.",
+    "No phosphate."
+   ],
+   "h": [
+    "-side: no phosphate.",
+    "-tide: phosphate.",
+    "5′ carbon."
+   ]
+  },
+  {
+   "t": "Nucleotides",
+   "s": "Lecture correction",
+   "q": "How does dATP differ from ATP?",
+   "c": [
+    "They're the same molecule.",
+    "ATP lacks adenine.",
+    "dATP has two phosphates.",
+    "dATP (deoxyadenosine triphosphate) lacks the 2′-OH on its sugar (deoxyribose); it's a DNA building block. ATP has ribose (2′-OH present) and is the energy currency and an RNA building block"
+   ],
+   "a": 3,
+   "w": [
+    "The lecture called deoxyadenosine triphosphate 'also known as ATP'; the missing 2′-OH makes it a different molecule.",
+    "No.",
+    "Three.",
+    "Correct. The 2′-OH makes RNA less stable (it can attack the backbone)."
+   ],
+   "h": [
+    "d = deoxy.",
+    "2′ position.",
+    "DNA vs RNA."
+   ]
+  },
+  {
+   "t": "DNA Structure",
+   "s": "Lecture + Anki deck + Review sheet",
+   "q": "Which statement about the Watson–Crick DNA model is correct?",
+   "c": [
+    "Two ANTIPARALLEL strands with a sugar–phosphate BACKBONE (phosphodiester bonds from 3′-OH to 5′-phosphate), bases paired inside by hydrogen bonds (A–T: 2, G–C: 3), forming a right-handed (B-DNA) double helix",
+    "Strands are parallel.",
+    "Bases are on the outside.",
+    "A pairs with G."
+   ],
+   "a": 0,
+   "w": [
+    "Correct. Sequences are written 5′ → 3′. Rosalind Franklin's X-ray data were key.",
+    "Antiparallel.",
+    "Inside.",
+    "A–T, G–C."
+   ],
+   "h": [
+    "Antiparallel.",
+    "Backbone outside.",
+    "2 vs 3 H-bonds."
+   ]
+  },
+  {
+   "t": "DNA Structure",
+   "s": "Lecture + Anki deck + Review sheet",
+   "q": "Which bases are purines?",
+   "c": [
+    "Cytosine and thymine",
+    "ADENINE and GUANINE (two rings); pyrimidines (C, T, U) have one ring. Mnemonics: 'PURe As Gold'; 'CUT the PYe'",
+    "Uracil and thymine",
+    "All five"
+   ],
+   "a": 1,
+   "w": [
+    "Pyrimidines.",
+    "Correct. Each base pair = 1 purine + 1 pyrimidine, keeping the helix width constant.",
+    "Pyrimidines.",
+    "No."
+   ],
+   "h": [
+    "Two rings.",
+    "A and G.",
+    "Pure as gold."
+   ]
+  },
+  {
+   "t": "DNA Structure",
+   "s": "Lecture + Anki deck + Review sheet",
+   "q": "A double-stranded DNA sample is 22% adenine. What percentage is guanine?",
+   "c": [
+    "22%",
+    "28%: A = T = 22% (44% total), leaving 56% for G + C, so G = C = 28% (Chargaff's rules)",
+    "56%",
+    "78%"
+   ],
+   "a": 1,
+   "w": [
+    "That's T.",
+    "Correct. Purines = pyrimidines.",
+    "That's G + C.",
+    "No."
+   ],
+   "h": [
+    "A = T.",
+    "100 − 44 = 56.",
+    "Split in half."
+   ]
+  },
+  {
+   "t": "DNA Structure",
+   "s": "Passage + Lecture",
+   "p": "P2",
+   "q": "Why does Sample 2 (60% G + C) have a higher melting temperature?",
+   "c": [
+    "It's longer.",
+    "It has more uracil.",
+    "G–C pairs have THREE hydrogen bonds (A–T has two) and stronger base stacking, so more energy is needed to DENATURE (separate) the strands",
+    "It's single-stranded."
+   ],
+   "a": 2,
+   "w": [
+    "Same length.",
+    "DNA has thymine.",
+    "Correct. Denatured DNA absorbs more 260 nm light (hyperchromic effect); cooling lets complementary strands REANNEAL.",
+    "Double-stranded."
+   ],
+   "h": [
+    "Count H-bonds.",
+    "3 vs 2.",
+    "Higher Tm."
+   ]
+  },
+  {
+   "t": "Chromatin",
+   "s": "Lecture + Anki deck + Review sheet",
+   "q": "Why does DNA wrap tightly around histones, and what does histone acetylation do?",
+   "c": [
+    "Histones are negative; acetylation adds charge.",
+    "Histones bind bases only.",
+    "Acetylation tightens DNA.",
+    "Histones are rich in LYSINE and ARGININE (positive), attracting DNA's negative phosphate backbone (nucleosomes). ACETYLATION of lysine neutralizes its + charge, LOOSENING the DNA (euchromatin) and INCREASING transcription"
+   ],
+   "a": 3,
+   "w": [
+    "Histones are positive.",
+    "Bind the backbone.",
+    "Loosens.",
+    "Correct. Heterochromatin: dense, dark, silent; euchromatin: loose, light, expressed."
+   ],
+   "h": [
+    "+ histones, − DNA.",
+    "Acetyl neutralizes.",
+    "Loosen → expressed."
+   ]
+  },
+  {
+   "t": "Chromatin",
+   "s": "Lecture correction + Anki deck",
+   "q": "How does DNA methylation affect gene expression?",
+   "c": [
+    "Methylation of cytosines (especially in CpG-rich PROMOTERS) recruits proteins that compact chromatin and block transcription-factor binding, SILENCING the gene; it's heritable (EPIGENETIC) without changing the sequence",
+    "It always activates genes.",
+    "It cuts the DNA.",
+    "It physically blocks DNA polymerase."
+   ],
+   "a": 0,
+   "w": [
+    "Correct. (The lecture pictured the methyl group as a branch that physically stops RNA polymerase mid-gene; the main effect is at promoters via chromatin changes.) Methylation also marks the parental strand in bacterial mismatch repair.",
+    "Usually silencing.",
+    "No.",
+    "Affects transcription."
+   ],
+   "h": [
+    "CpG promoters.",
+    "Silencing.",
+    "Epigenetic."
+   ]
+  },
+  {
+   "t": "Replication",
+   "s": "Passage + Lecture + Anki deck",
+   "p": "P1",
+   "q": "Match each enzyme to its job.",
+   "c": [
+    "Helicase relieves supercoils; topoisomerase unwinds.",
+    "HELICASE unwinds/separates strands; TOPOISOMERASE relieves supercoiling (torsion) ahead of the fork; PRIMASE makes RNA primers; DNA POLYMERASE adds nucleotides; LIGASE seals nicks between fragments",
+    "Ligase lays primers.",
+    "Primase joins fragments."
+   ],
+   "a": 1,
+   "w": [
+    "Swapped.",
+    "Correct. Single-stranded binding proteins keep the separated strands apart.",
+    "No.",
+    "No."
+   ],
+   "h": [
+    "Unwind.",
+    "Untwist.",
+    "Prime, extend, seal."
+   ]
+  },
+  {
+   "t": "Replication",
+   "s": "Lecture correction + Anki deck",
+   "q": "Why does DNA replication need an RNA primer?",
+   "c": [
+    "DNA polymerase can only ADD nucleotides to an existing 3′-OH; it can't start a chain from nothing. PRIMASE (an RNA polymerase) can start de novo, providing that 3′-OH; primers are later replaced with DNA",
+    "Nobody knows.",
+    "Primers prevent mutations.",
+    "RNA is more stable."
+   ],
+   "a": 0,
+   "w": [
+    "Correct.",
+    "The lecture said the reason is unknown; it's this requirement for a 3′-OH.",
+    "No.",
+    "Less stable."
+   ],
+   "h": [
+    "Polymerase needs 3′-OH.",
+    "Can't start alone.",
+    "Primase can."
+   ]
+  },
+  {
+   "t": "Replication",
+   "s": "Passage + Lecture + Anki deck",
+   "p": "P1",
+   "q": "Why is one strand made continuously and the other in Okazaki fragments?",
+   "c": [
+    "One strand is made 3′ → 5′.",
+    "Both are continuous.",
+    "Polymerase only synthesizes 5′ → 3′ (reading the template 3′ → 5′). The LEADING strand runs toward the fork, so it's continuous; the LAGGING strand runs away from the fork, so it's made in short OKAZAKI fragments joined by LIGASE",
+    "Okazaki fragments are on the leading strand."
+   ],
+   "a": 2,
+   "w": [
+    "Always 5′ → 3′.",
+    "No.",
+    "Correct. Each new nucleotide comes from a dNTP, releasing pyrophosphate (PPᵢ), which drives the reaction.",
+    "Lagging."
+   ],
+   "h": [
+    "5′ → 3′ only.",
+    "Toward vs away from fork.",
+    "Ligase joins."
+   ]
+  },
+  {
+   "t": "Replication",
+   "s": "Lecture + Anki deck",
+   "q": "How do prokaryotic and eukaryotic replication origins differ?",
+   "c": [
+    "Both have one origin.",
+    "Bacteria have ONE origin on a circular chromosome; eukaryotes have MANY origins per linear chromosome, needed to copy their much larger genomes in time",
+    "Eukaryotes have none.",
+    "Bacteria have thousands."
+   ],
+   "a": 1,
+   "w": [
+    "Eukaryotes have many.",
+    "Correct. Replication is semiconservative in both (each daughter helix keeps one old strand).",
+    "No.",
+    "One."
+   ],
+   "h": [
+    "Circular vs linear.",
+    "One vs many.",
+    "Genome size."
+   ]
+  },
+  {
+   "t": "Telomeres",
+   "s": "Passage + Lecture correction + Review sheet",
+   "p": "P1",
+   "q": "Why do telomeres shorten, and what does telomerase do?",
+   "c": [
+    "Lagging-strand synthesis can't finish the very END of a linear chromosome (the last primer can't be replaced), so telomeres (repetitive TTAGGG sequences) SHORTEN each division. TELOMERASE EXTENDS them using its own RNA template; it's active in stem/germ cells and many cancers, not most somatic cells",
+    "Telomerase removes bases each round.",
+    "Telomeres grow each division.",
+    "Only bacteria have telomeres."
+   ],
+   "a": 0,
+   "w": [
+    "Correct.",
+    "The lecture described telomerase as too weak to build every base, causing shortening; the shortening is the end-replication problem, and telomerase counteracts it.",
+    "They shrink without telomerase.",
+    "Linear chromosomes."
+   ],
+   "h": [
+    "End-replication problem.",
+    "Telomerase adds.",
+    "Cancer cells use it."
+   ]
+  },
+  {
+   "t": "Repair & Cancer",
+   "s": "Passage + Anki deck + Review sheet",
+   "p": "P2",
+   "q": "How do the TP53 and RAS mutations each promote cancer?",
+   "c": [
+    "Both are proto-oncogenes activated.",
+    "Neither affects the cell cycle.",
+    "Both are tumor suppressors.",
+    "TP53 is a TUMOR SUPPRESSOR (p53 halts the cycle or triggers apoptosis after DNA damage): losing it 'cuts the brakes.' RAS is a PROTO-ONCOGENE: an activating mutation makes it an ONCOGENE that 'steps on the gas' (drives division)"
+   ],
+   "a": 3,
+   "w": [
+    "p53 is a suppressor.",
+    "Both do.",
+    "RAS is a proto-oncogene.",
+    "Correct. Oncogenes: gain of function (one allele enough); tumor suppressors: usually loss of both alleles (Rb is another)."
+   ],
+   "h": [
+    "Brakes vs gas.",
+    "p53 suppressor.",
+    "RAS oncogene."
+   ]
+  },
+  {
+   "t": "Repair & Cancer",
+   "s": "Anki deck + Review sheet",
+   "q": "Which repair pathway fixes thymine dimers caused by UV light?",
+   "c": [
+    "Mismatch repair",
+    "Base excision repair",
+    "NUCLEOTIDE EXCISION REPAIR (cut out the helix-distorting segment and resynthesize); BASE EXCISION repair fixes small non-distorting lesions (e.g., deaminated cytosine); MISMATCH repair (MSH2, MLH1) fixes replication errors missed by polymerase PROOFREADING (3′→5′ exonuclease)",
+    "Telomerase"
+   ],
+   "a": 2,
+   "w": [
+    "That's for mismatches.",
+    "Non-distorting lesions.",
+    "Correct. Defective NER causes xeroderma pigmentosum.",
+    "No."
+   ],
+   "h": [
+    "Bulky lesion.",
+    "Excise a stretch.",
+    "NER."
+   ]
+  },
+  {
+   "t": "Biotechnology",
+   "s": "Anki deck + Review sheet",
+   "q": "Which statement about PCR is correct?",
+   "c": [
+    "It needs no primers.",
+    "It works at 37 °C only.",
+    "It uses RNA polymerase.",
+    "PCR amplifies a DNA segment through repeated cycles of DENATURATION (~95 °C), PRIMER ANNEALING (~55 °C) and EXTENSION (~72 °C) by a heat-stable polymerase (Taq); the target doubles each cycle (≈2ⁿ copies)"
+   ],
+   "a": 3,
+   "w": [
+    "Needs two primers flanking the target.",
+    "Cycles of temperatures.",
+    "DNA polymerase.",
+    "Correct. Gel ELECTROPHORESIS then separates DNA by SIZE (smaller fragments move farther toward the + electrode, since DNA is negative)."
+   ],
+   "h": [
+    "Denature, anneal, extend.",
+    "Taq.",
+    "Doubling."
+   ]
+  },
+  {
+   "t": "Biotechnology",
+   "s": "Anki deck + Review sheet",
+   "q": "Which statement about recombinant DNA and cloning is correct?",
+   "c": [
+    "cDNA contains introns.",
+    "Bacteria splice introns.",
+    "Restriction enzymes cut at specific (often palindromic) sites, leaving sticky ends; DNA LIGASE joins the insert into a vector (plasmid). cDNA is made from mRNA by REVERSE TRANSCRIPTASE, so it LACKS INTRONS and can be expressed in bacteria",
+    "Ligase cuts DNA."
+   ],
+   "a": 2,
+   "w": [
+    "No introns.",
+    "They can't.",
+    "Correct. Hybridization (Southern blot) detects specific DNA sequences with labeled probes.",
+    "Joins."
+   ],
+   "h": [
+    "Cut and paste.",
+    "cDNA from mRNA.",
+    "No introns."
+   ]
+  }
+ ]
+};
