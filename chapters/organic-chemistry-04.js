@@ -124,18 +124,18 @@ window.CHAPTER_DATA["organic-chemistry-04"]={
    "t": "SN1",
    "s": "Passage + Lecture",
    "p": "P1",
-   "q": "Which substrate reacts FASTEST by SN1?",
+   "q": "Among substrates B, C and D, which reacts FASTEST by SN1?",
    "c": [
-    "A (tertiary)",
-    "B (secondary)",
-    "C: its allylic cation delocalizes onto a SECONDARY carbon, so it's resonance-stabilized and the major contributor is secondary",
-    "D: allylic but delocalized only onto another primary carbon"
+    "B (secondary, no resonance)",
+    "B and D react at about the same rate.",
+    "C: its allylic cation delocalizes onto a SECONDARY carbon, so it's resonance-stabilized and its major contributor is secondary",
+    "D: allylic, but delocalized only onto another primary carbon"
    ],
    "a": 2,
    "w": [
-    "Fast, but the lecture argues resonance plus a secondary contributor wins.",
-    "Slowest of the stable options.",
-    "Correct (per the lecture's ranking). SN1 rate is set by carbocation stability because forming it is the slow step. The lecture's order: aromatic/benzylic > secondary-allylic > primary-allylic > tertiary > secondary. (In reality, tertiary and simple allylic are close; MCAT questions use clear-cut cases.)",
+    "No resonance stabilization.",
+    "D is resonance-stabilized; B isn't.",
+    "Correct. SN1 rate is set by carbocation stability because forming it is the slow step. Draw each cation: C's positive charge is shared with a secondary carbon (better than D's primary–primary sharing). The lecture ranks resonance-stabilized cations above simple tertiary ones; in reality, tertiary (A) and secondary-allylic (C) are close, so the MCAT uses clearer comparisons.",
     "Weaker resonance stabilization than C."
    ],
    "h": [
