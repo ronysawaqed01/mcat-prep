@@ -635,6 +635,84 @@ window.SHEET_DATA["general-chemistry-equations"]={
      "src": "Lecture + Anki deck"
     }
    ]
+  },
+  {
+   "label": "Ch 8 · The Gas Phase",
+   "items": [
+    {
+     "n": "Pressure units",
+     "eq": "1 atm = 760 mmHg = 760 torr = 101.3 kPa ≈ 14.7 psi",
+     "note": "P = F/A; 1 Pa = 1 N/m².",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "Ideal gas law",
+     "eq": "PV = nRT",
+     "v": "R = 0.0821 L·atm/mol·K = 8.314 J/mol·K · T in K",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "Combined gas law",
+     "eq": "P₁V₁/(n₁T₁) = P₂V₂/(n₂T₂)",
+     "note": "Cancel what's constant to get the simple laws.",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "Simple gas laws",
+     "eq": "Boyle P₁V₁ = P₂V₂ · Charles V₁/T₁ = V₂/T₂ · Gay-Lussac P₁/T₁ = P₂/T₂ · Avogadro V₁/n₁ = V₂/n₂",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Gas density & molar mass",
+     "eq": "ρ = PM/RT   ·   M = ρRT/P",
+     "note": "Or M = mass ÷ n with n from PV = nRT.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Molar volume",
+     "eq": "1 mol ideal gas = 22.4 L at STP (273 K, 1 atm)",
+     "note": "Same T, P: liter ratios = mole ratios (gases only).",
+     "src": "Lecture part 2 + Anki deck"
+    },
+    {
+     "n": "Dalton's law",
+     "eq": "P_total = P_A + P_B + … · P_A = X_A·P_total",
+     "v": "X_A = n_A / n_total",
+     "src": "Lecture part 2 + Review sheet"
+    },
+    {
+     "n": "Henry's law",
+     "eq": "[A] = k_H·P_A   ·   [A]₁/P₁ = [A]₂/P₂",
+     "note": "Gas solubility ∝ its partial pressure (the bends, soda fizz).",
+     "src": "Lecture part 2 + Review sheet"
+    },
+    {
+     "n": "Kinetic energy of a gas",
+     "eq": "KE_avg = ½mv² = (3/2)k_B·T",
+     "v": "k_B = 1.38 × 10⁻²³ J/K",
+     "note": "Depends only on T. U(monatomic) = (3/2)nRT.",
+     "src": "Lecture part 2 + Anki deck + Review sheet"
+    },
+    {
+     "n": "rms speed",
+     "eq": "u_rms = √(3RT/M)",
+     "v": "R = 8.314 · M in kg/mol",
+     "src": "Lecture part 2 + Review sheet"
+    },
+    {
+     "n": "Graham's law",
+     "eq": "r₁/r₂ = √(M₂/M₁)",
+     "note": "Lighter gas effuses/diffuses faster.",
+     "src": "Lecture part 2 + Review sheet"
+    },
+    {
+     "n": "Van der Waals",
+     "eq": "(P + an²/V²)(V − nb) = nRT",
+     "v": "a = attractions · b = molecular volume",
+     "note": "Ideal at high T, low P. Moderate high P / low T → V < ideal; extreme P → V > ideal.",
+     "src": "Lecture part 2 + Review sheet"
+    }
+   ]
   }
  ]
 };
