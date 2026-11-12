@@ -713,6 +713,180 @@ window.SHEET_DATA["general-chemistry-equations"]={
      "src": "Lecture part 2 + Review sheet"
     }
    ]
+  },
+  {
+   "label": "Ch 9 · Solutions",
+   "items": [
+    {
+     "n": "Concentration units",
+     "eq": "M = mol solute / L solution · m = mol solute / kg solvent · X_A = n_A / n_total",
+     "note": "% by mass = mass solute / mass solution × 100. N = n × M.",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Dilution",
+     "eq": "M₁V₁ = M₂V₂",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Solubility product",
+     "eq": "Ksp = [A]ᵃ[B]ᵇ  (solid excluded)",
+     "note": "For AB: molar solubility s = √Ksp. For AB₂: Ksp = 4s³.",
+     "src": "Lecture + Recap + Review sheet"
+    },
+    {
+     "n": "Ion product vs Ksp",
+     "eq": "Q < Ksp unsaturated · Q = Ksp saturated · Q > Ksp precipitate",
+     "note": "Common ion → solubility ↓. Complex-ion formation (large Kf) → solubility ↑.",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Raoult's law",
+     "eq": "P_A = X_A·P°_A",
+     "note": "Nonvolatile solute lowers vapor pressure.",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Boiling point elevation",
+     "eq": "ΔTb = i·Kb·m",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Freezing point depression",
+     "eq": "ΔTf = i·Kf·m",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Osmotic pressure",
+     "eq": "Π = iMRT",
+     "v": "i = van 't Hoff factor (glucose 1, NaCl 2, CaCl₂ 3)",
+     "note": "Osmolarity = i × M. Water moves toward higher solute concentration. Oncotic = osmotic pressure from plasma proteins.",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "Solubility rules (always soluble)",
+     "eq": "Group 1, NH₄⁺, NO₃⁻ salts",
+     "note": "Halides except Ag⁺, Pb²⁺, Hg₂²⁺. Sulfates except Ca²⁺, Sr²⁺, Ba²⁺, Pb²⁺, Hg₂²⁺, Ag⁺. OH⁻, CO₃²⁻, PO₄³⁻, S²⁻ mostly insoluble.",
+     "src": "Anki deck + Review sheet"
+    }
+   ]
+  },
+  {
+   "label": "Ch 10 · Acids and Bases",
+   "items": [
+    {
+     "n": "pH & pOH",
+     "eq": "pH = −log[H⁺] · pOH = −log[OH⁻] · pH + pOH = 14",
+     "note": "−log(A × 10⁻ᴮ) ≈ B − log A.",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Acid/base constants",
+     "eq": "Ka = [H₃O⁺][A⁻]/[HA] · Kb = [BH⁺][OH⁻]/[B] · Ka·Kb = Kw · pKa + pKb = 14",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "Henderson–Hasselbalch",
+     "eq": "pH = pKa + log([A⁻]/[HA])   ·   pOH = pKb + log([BH⁺]/[B])",
+     "note": "Buffer works best within ±1 of pKa. At half-equivalence, pH = pKa.",
+     "src": "Recap + Anki deck + Review sheet"
+    },
+    {
+     "n": "Weak acid pH",
+     "eq": "[H⁺] ≈ √(Ka·C)",
+     "src": "Lecture"
+    },
+    {
+     "n": "Equivalence point",
+     "eq": "N_a·V_a = N_b·V_b",
+     "note": "SA + SB → pH 7 · WA + SB → pH > 7 · WB + SA → pH < 7. Indicator range should match the equivalence pH.",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Strong acids",
+     "eq": "HCl, HBr, HI, HNO₃, H₂SO₄, HClO₄ (HClO₃)",
+     "note": "HF is weak.",
+     "src": "Lecture + Recap"
+    },
+    {
+     "n": "Conjugate base stability (acid strength)",
+     "eq": "size (down a group) · electronegativity (across a period) · resonance · induction · hybridization (more s character)",
+     "src": "Lecture + High-yield lecture"
+    },
+    {
+     "n": "Polyprotic acids",
+     "eq": "H₃PO₄ pKa ≈ 2.1, 7.2, 12.3 · H₂CO₃ pKa₁ ≈ 6.1",
+     "note": "One buffer region and equivalence point per proton.",
+     "src": "Lecture + Anki deck"
+    }
+   ]
+  },
+  {
+   "label": "Ch 11 · Oxidation–Reduction",
+   "items": [
+    {
+     "n": "Redox definitions",
+     "eq": "OIL RIG: oxidation is loss, reduction is gain (of e⁻)",
+     "note": "Oxidizing agent is reduced; reducing agent is oxidized.",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "Oxidation number rules",
+     "eq": "element = 0 · monatomic ion = charge · F = −1 · O = −2 (peroxide −1) · H = +1 (metal hydride −1) · Σ = overall charge",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Half-reaction balancing (acidic)",
+     "eq": "atoms → O with H₂O → H with H⁺ → charge with e⁻ → equalize e⁻ → add",
+     "note": "Basic: then add OH⁻ to both sides to cancel H⁺.",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Net ionic equation",
+     "eq": "split (aq) ionic compounds · keep s, l, g · cancel spectators",
+     "src": "Anki deck + Review sheet"
+    }
+   ]
+  },
+  {
+   "label": "Ch 12 · Electrochemistry",
+   "items": [
+    {
+     "n": "Cell potential",
+     "eq": "E°cell = E°red(cathode) − E°red(anode)",
+     "note": "Higher E° is reduced. Don't multiply E° by coefficients.",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "Free energy & cell potential",
+     "eq": "ΔG° = −nFE°cell = −RT ln K",
+     "v": "F ≈ 96,485 C/mol e⁻",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "Cell types",
+     "eq": "galvanic: E > 0, ΔG < 0, anode (−) · electrolytic: E < 0, ΔG > 0, anode (+) · concentration: E° = 0",
+     "note": "An Ox, Red Cat. Electrons flow anode → cathode.",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Nernst equation",
+     "eq": "E = E° − (RT/nF) ln Q = E° − (0.0592/n) log Q  (25 °C)",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Electrolysis (Faraday's law)",
+     "eq": "mol e⁻ = I·t / F",
+     "v": "I in A · t in s",
+     "src": "Anki deck"
+    },
+    {
+     "n": "ETC reduction potentials",
+     "eq": "NAD⁺ −0.32 → FAD ~0 → Q +0.05 → cyt c +0.25 → O₂ +0.82 V",
+     "note": "Electrons flow toward higher E°; complexes I, III, IV pump H⁺.",
+     "src": "Lecture"
+    }
+   ]
   }
  ]
 };
