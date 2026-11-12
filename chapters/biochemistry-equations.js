@@ -491,6 +491,49 @@ window.SHEET_DATA["biochemistry-equations"]={
    ]
   },
   {
+   "label": "Ch 12 · Bioenergetics & Regulation of Metabolism",
+   "items": [
+    {
+     "n": "Free energy",
+     "eq": "ΔG = ΔG°′ + RT ln Q · ΔG = ΔH − TΔS",
+     "note": "ΔG°′: 1 M, 1 atm, 25 °C, pH 7.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Coupled reactions",
+     "eq": "ΔG°′(total) = sum of ΔG°′ of coupled steps",
+     "v": "PEP + ADP → pyruvate + ATP: −61.9 + 30.5 = −31.4 kJ/mol",
+     "src": "Added"
+    },
+    {
+     "n": "Phosphate group transfer potentials (ΔG°′ hydrolysis, kJ/mol)",
+     "eq": "PEP −61.9 · cAMP −50.4 · 1,3-BPG −49.4 · creatine-P −43.1 · ATP −30.5 · G6P −13.8 · AMP −9.2",
+     "src": "Lecture (corrected) + Review sheet"
+    },
+    {
+     "n": "Respiratory quotient",
+     "eq": "RQ = CO₂ produced / O₂ consumed",
+     "v": "carbohydrate 1.0 · protein ~0.8 · fat 0.7",
+     "src": "Added"
+    },
+    {
+     "n": "Metabolic states",
+     "eq": "fed: ↑ insulin (anabolic) · postabsorptive: ↑ glucagon (glycogenolysis → gluconeogenesis, fat oxidation) · starvation: ketones (brain ~2/3), protein breakdown last",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Hormones",
+     "eq": "insulin ↓ glucose · glucagon, cortisol, epinephrine, GH ↑ glucose · T₃/T₄ ↑ BMR · ghrelin ↑ appetite · leptin ↓ appetite",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Tissue fuels",
+     "eq": "brain: glucose (ketones in starvation) · heart: fatty acids · RBC: glucose only · liver: can't use ketones · muscle burst: creatine phosphate",
+     "src": "Lecture + Review sheet"
+    }
+   ]
+  },
+  {
    "label": "Pathway · DNA Replication",
    "pathway": true,
    "fig": "<a href=\"img/bc-p82.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p82.jpg\" alt=\"DNA replication diagram\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
