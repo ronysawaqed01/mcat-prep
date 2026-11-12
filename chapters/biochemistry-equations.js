@@ -441,6 +441,56 @@ window.SHEET_DATA["biochemistry-equations"]={
    ]
   },
   {
+   "label": "Ch 11 · Lipid & Amino Acid Metabolism",
+   "items": [
+    {
+     "n": "Fatty acid synthesis",
+     "eq": "acetyl-CoA + CO₂ + ATP →(ACC, biotin) malonyl-CoA → fatty acid synthase (NADPH) → palmitate 16:0",
+     "note": "Cytoplasm. ACC: + insulin, citrate. Acetyl-CoA exported as citrate.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "β-oxidation round",
+     "eq": "oxidation (FAD) → hydration → oxidation (NAD⁺) → thiolysis (CoA) → acetyl-CoA + acyl-CoA (n − 2)",
+     "note": "Matrix. Entry via carnitine shuttle; CPT-I rate-limiting, inhibited by malonyl-CoA.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "β-oxidation yield (even Cₙ)",
+     "eq": "rounds = n/2 − 1 · acetyl-CoA = n/2 · NADH = FADH₂ = n/2 − 1",
+     "v": "palmitate: 7 rounds, 8 acetyl-CoA, ≈ 106 ATP net",
+     "src": "Added"
+    },
+    {
+     "n": "Omega numbering",
+     "eq": "ω-n = first double bond n carbons from the methyl (ω) end",
+     "note": "ω-3, ω-6 essential.",
+     "src": "Lecture (clarified)"
+    },
+    {
+     "n": "Cholesterol synthesis",
+     "eq": "HMG-CoA →(HMG-CoA reductase, rate-limiting; statins) mevalonate",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Lipoproteins",
+     "eq": "chylomicron (diet TAG) · VLDL (liver TAG) → IDL → LDL (cholesterol → tissues) · HDL (cholesterol → liver)",
+     "src": "Review sheet (corrected)"
+    },
+    {
+     "n": "Ketone bodies",
+     "eq": "acetyl-CoA → acetoacetate ⇌ β-hydroxybutyrate (→ acetone)",
+     "note": "Liver makes (can't use); brain uses in starvation; excess → DKA.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Amino acid catabolism",
+     "eq": "N → urea · purely ketogenic: Leu, Lys",
+     "src": "Review sheet"
+    }
+   ]
+  },
+  {
    "label": "Pathway · DNA Replication",
    "pathway": true,
    "fig": "<a href=\"img/bc-p82.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p82.jpg\" alt=\"DNA replication diagram\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
