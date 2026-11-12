@@ -118,6 +118,86 @@ window.SHEET_DATA["organic-chemistry-equations"]={
      "src": "Lecture + Anki deck"
     }
    ]
+  },
+  {
+   "label": "Ch 3 · Bonding",
+   "items": [
+    {
+     "n": "Hybridization domain trick",
+     "eq": "write s p p p → cross off one per domain (bond of any order or lone pair) → leftover p = unhybridized",
+     "note": "4 → sp³ (109.5°) · 3 → sp² (120°) + 1 p · 2 → sp (180°) + 2 p.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "s character",
+     "eq": "sp 50% · sp² 33% · sp³ 25%",
+     "note": "More s → shorter/stronger bonds, more electronegative carbon.",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Formal charge",
+     "eq": "FC = valence − nonbonding e⁻ − bonds",
+     "note": "Lone pair = 1 domain for hybridization but 2 electrons for FC. Carbocation +1 (sp², empty p); carbanion −1 (sp³).",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Major resonance contributor",
+     "eq": "full octets → fewest charges → (−) on most EN atom / (+) on least EN or most substituted C",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Carbocation stability",
+     "eq": "resonance-stabilized (benzylic/allylic) ≳ 3° > 2° > 1° > methyl",
+     "note": "Carbanions: the reverse trend (alkyl groups destabilize −). Cations rearrange (1,2-hydride or methyl shifts) to more stable sites.",
+     "src": "Lecture + Anki deck"
+    }
+   ]
+  },
+  {
+   "label": "Ch 4 · Analyzing Organic Reactions",
+   "items": [
+    {
+     "n": "SN1",
+     "eq": "rate = k[substrate] · 2+ steps via carbocation · racemization",
+     "note": "3° (or resonance) substrates · polar protic solvent · weak nucleophile OK. Rate ∝ carbocation stability.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "SN2",
+     "eq": "rate = k[substrate][Nu] · 1 concerted step · inversion",
+     "note": "Methyl > 1° > 2° (never 3°) · strong nucleophile · polar aprotic (DMSO, DMF, acetone).",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Nucleophilicity",
+     "eq": "↑ with negative charge, ↓ EN, ↓ sterics",
+     "note": "Protic: I⁻ > Br⁻ > Cl⁻ > F⁻ · Aprotic: F⁻ > Cl⁻ > Br⁻ > I⁻ (tracks basicity).",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Leaving groups",
+     "eq": "good LG = weak base = conjugate base of a strong acid",
+     "note": "I⁻ > Br⁻ > Cl⁻ ≫ F⁻; OH needs protonation or tosylation.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Acyl reactivity ladder",
+     "eq": "acid chloride > anhydride > thioester > ester > amide > carboxylate",
+     "note": "Leaving-group conjugate acid pKa: HCl −7 · RCOOH 4–5 · RSH ~10 · ROH 16–18 · NH₃ 38.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Carbon oxidation levels",
+     "eq": "alkane < alcohol < aldehyde/ketone < carboxylic acid < CO₂",
+     "note": "Oxidants: PCC (mild, 1° → aldehyde), KMnO₄, CrO₃, H₂CrO₄ (strong). Reductants: NaBH₄ (mild), LiAlH₄ (strong).",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Speed of reactions",
+     "eq": "intramolecular > acid–base > substitution",
+     "src": "Lecture"
+    }
+   ]
   }
  ]
 };
