@@ -152,6 +152,49 @@ window.SHEET_DATA["biochemistry-equations"]={
    ]
   },
   {
+   "label": "Ch 5 · Lipid Structure & Function",
+   "items": [
+    {
+     "n": "Fatty acid notation",
+     "eq": "C:D cis-Δⁿ (carbons : double bonds, position from carboxyl C)",
+     "v": "palmitate 16:0 · stearate 18:0 · oleate 18:1 Δ9 · linoleate 18:2 Δ9,12 · arachidonate 20:4",
+     "src": "Added"
+    },
+    {
+     "n": "Melting point / fluidity",
+     "eq": "longer + saturated → higher MP, less fluid · cis C=C → kinks → lower MP, more fluid",
+     "note": "Cholesterol buffers fluidity (↓ at high T, ↑ at low T).",
+     "src": "Review sheet + Added"
+    },
+    {
+     "n": "Energy density",
+     "eq": "fat ≈ 9 kcal/g · carbohydrate ≈ protein ≈ 4 kcal/g",
+     "src": "Added"
+    },
+    {
+     "n": "Isoprene / terpenes",
+     "eq": "isoprene C₅H₈ · monoterpene = 2 isoprene (C₁₀)",
+     "note": "Precursors of steroids (cholesterol) and vitamin A.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Steroid skeleton",
+     "eq": "3 cyclohexane + 1 cyclopentane fused rings",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Lipid classes",
+     "eq": "TAG = glycerol + 3 FA (ester) · glycerophospholipid = glycerol + 2 FA + phosphate head · sphingolipid = sphingosine backbone · wax = long FA + long alcohol",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Fat-soluble vitamins",
+     "eq": "A vision · D Ca²⁺/bone · E antioxidant · K clotting factors",
+     "src": "Lecture + Review sheet"
+    }
+   ]
+  },
+  {
    "label": "Pathway · DNA Replication",
    "pathway": true,
    "fig": "<a href=\"img/bc-p82.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p82.jpg\" alt=\"DNA replication diagram\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
