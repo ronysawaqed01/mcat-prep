@@ -293,6 +293,108 @@ window.SHEET_DATA["organic-chemistry-equations"]={
      "src": "Lecture + Anki deck"
     }
    ]
+  },
+  {
+   "label": "Ch 8 · Carboxylic Acids",
+   "items": [
+    {
+     "n": "Carboxylic acid acidity",
+     "eq": "RCOOH pKa ≈ 4–5 (acetic 4.76) · β-dicarbonyl α-H ≈ 9–14",
+     "note": "Carboxylate resonance; withdrawing groups lower pKa, donating groups raise it.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Fischer esterification",
+     "eq": "RCOOH + R′OH ⇌(H⁺) RCOOR′ + H₂O",
+     "note": "Acid catalyst; excess alcohol or removing water drives it forward.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Anhydride formation",
+     "eq": "2 RCOOH →(heat) (RCO)₂O + H₂O",
+     "note": "Two different acids → 3 products (2 symmetric + mixed).",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Acid halide / reduction",
+     "eq": "RCOOH + SOCl₂ or PBr₃ → RCOX · RCOOH + LiAlH₄ → RCH₂OH (not NaBH₄)",
+     "src": "Anki deck"
+    },
+    {
+     "n": "β-keto acid decarboxylation",
+     "eq": "RCOCH₂COOH →(heat) RCOCH₃ + CO₂",
+     "note": "Six-membered cyclic transition state → enol → ketone. Isocitrate → (oxalosuccinate) → α-ketoglutarate.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Saponification",
+     "eq": "triacylglycerol + 3 NaOH → glycerol + 3 RCOO⁻Na⁺ (soap → micelles)",
+     "src": "Anki deck"
+    }
+   ]
+  },
+  {
+   "label": "Ch 9 · Carboxylic Acid Derivatives",
+   "items": [
+    {
+     "n": "Reactivity ladder",
+     "eq": "acid chloride > anhydride > thioester > ester ≈ acid > amide > carboxylate",
+     "note": "Better leaving group (lower conjugate-acid pKa) → more reactive. Only 'downhill' conversions are easy.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Leaving-group conjugate acid pKa",
+     "eq": "HCl ≈ −7 · RCOOH ≈ 4–5 · RSH ≈ 8–10 · ROH ≈ 16–18 · NH₃ ≈ 38",
+     "src": "Lecture"
+    },
+    {
+     "n": "Anhydride cleavage",
+     "eq": "(RCO)₂O + R′OH → ester + acid · + R′NH₂ → amide + acid · + H₂O → 2 acids",
+     "src": "Review sheet"
+    },
+    {
+     "n": "Energy coupling in metabolism",
+     "eq": "thioester → carboxylate pays for GTP · acyl phosphate (1,3-BPG) → carboxylate pays for ATP · PEP → pyruvate (enol → keto) pays for ATP",
+     "note": "Energy comes from more stable products, not from 'high-energy bonds.'",
+     "src": "Lecture"
+    },
+    {
+     "n": "Naming",
+     "eq": "ester: alkyl …oate · amide: –amide (N- substituents) · cyclic ester = lactone · cyclic amide = lactam",
+     "src": "Anki deck + Review sheet"
+    }
+   ]
+  },
+  {
+   "label": "Ch 10 · Nitrogen & Phosphorus",
+   "items": [
+    {
+     "n": "Peptide bond",
+     "eq": "partial C=N double bond (resonance) → planar, no rotation about C–N",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Strecker synthesis",
+     "eq": "aldehyde + NH₄Cl + KCN → imine → α-aminonitrile → (H₂O) amino acid (racemic)",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Gabriel synthesis",
+     "eq": "K-phthalimide + diethyl bromomalonate + R–X → hydrolysis, decarboxylation → amino acid (racemic)",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Phosphoric acid pKa",
+     "eq": "H₃PO₄: pKa ≈ 2.1, 7.2, 12.4",
+     "note": "H₂PO₄⁻/HPO₄²⁻ buffers at physiological pH.",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Phosphodiester formation",
+     "eq": "dNTP + DNAₙ → DNAₙ₊₁ + PPᵢ → 2 Pᵢ",
+     "src": "Anki deck + Review sheet"
+    }
+   ]
   }
  ]
 };
