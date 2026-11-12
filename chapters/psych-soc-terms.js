@@ -484,6 +484,127 @@ window.SHEET_DATA["psych-soc-terms"]={
      "src": "Khan notes + Anki"
     }
    ]
+  },
+  {
+   "label": "Ch 10 · Social Thinking",
+   "items": [
+    {
+     "n": "Attribution",
+     "eq": "dispositional (internal) vs situational (external) · Kelley: consistency, distinctiveness, consensus",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Biases",
+     "eq": "fundamental attribution error · actor–observer · self-serving · halo · just-world · optimism",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Prejudice triad",
+     "eq": "stereotype (cognitive) → prejudice (affective) → discrimination (behavioral)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Expectation effects",
+     "eq": "stereotype threat (own anxiety) · self-fulfilling prophecy (others' expectations)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Reducing prejudice",
+     "eq": "contact hypothesis: equal status + superordinate goals + cooperation (Robbers Cave, jigsaw)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Culture lens",
+     "eq": "ethnocentrism vs cultural relativism · in-group favoritism · out-group homogeneity",
+     "src": "Khan notes + Anki"
+    }
+   ]
+  },
+  {
+   "label": "Ch 11 · Social Structure and Demographics",
+   "items": [
+    {
+     "n": "Theories",
+     "eq": "functionalism (manifest/latent) · conflict (Marx) · symbolic interactionism · social constructionism · rational choice/exchange · feminist",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Authority (Weber)",
+     "eq": "traditional · charismatic · rational-legal",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Sick role (Parsons)",
+     "eq": "excused from duties + not blamed · must try to recover + seek help",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Culture",
+     "eq": "material vs symbolic · cultural lag · diffusion · assimilation · subculture · counterculture",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Natural increase",
+     "eq": "(crude birth rate − crude death rate) / 1000 × 100%",
+     "v": "rates per 1,000/yr; replacement TFR ≈ 2.1",
+     "src": "Added"
+    },
+    {
+     "n": "Demographic transition",
+     "eq": "1: high B, high D · 2: D falls · 3: B falls · 4: low B, low D",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Social movements",
+     "eq": "proactive vs reactive · alterative, redemptive, reformative, revolutionary · relative deprivation",
+     "src": "Khan notes + Anki"
+    }
+   ]
+  },
+  {
+   "label": "Ch 12 · Social Stratification + Research Methods",
+   "items": [
+    {
+     "n": "Stratification",
+     "eq": "caste (closed) vs class (open) · SES = income, wealth, education, occupation · bourgeoisie vs proletariat",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Mobility",
+     "eq": "vertical (up/down) vs horizontal · intergenerational vs intragenerational",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Poverty",
+     "eq": "absolute (basic needs) vs relative (vs others) · social exclusion · spatial inequality",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Study designs",
+     "eq": "RCT (causal) · cohort (exposure → outcome, RR) · case-control (outcome → exposure, OR) · cross-sectional (prevalence)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Errors",
+     "eq": "Type I = α (false +) · Type II = β (false −) · power = 1 − β",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Skew",
+     "eq": "right: mode < median < mean · left: mean < median < mode · normal: 68-95-99.7",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Correlation",
+     "eq": "r ∈ [−1, 1] · r² = shared variance · correlation ≠ causation",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Ethics (Belmont)",
+     "eq": "respect for persons · beneficence · justice · IRB · debriefing",
+     "src": "Khan notes + Anki"
+    }
+   ]
   }
  ]
 };
