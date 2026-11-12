@@ -422,6 +422,121 @@ window.CHAPTER_DATA["organic-chemistry-03"]={
     "SN2: backside only.",
     "Racemic vs inversion."
    ]
+  },
+  {
+   "t": "Resonance",
+   "s": "Recap (resonance lecture)",
+   "q": "Why can electrons delocalize through buta-1,3-diene (C=C–C=C) but NOT through allene (C=C=C)?",
+   "c": [
+    "Buta-1,3-diene is CONJUGATED: every atom is sp² with parallel p orbitals forming a continuous 'wire.' In a CUMULATED system like allene, the central carbon is sp, and its two p orbitals are PERPENDICULAR to each other, so the two π bonds can't overlap",
+    "Allene has no π bonds.",
+    "Allene is aromatic.",
+    "Both delocalize equally."
+   ],
+   "a": 0,
+   "w": [
+    "Correct. Conjugation = alternating single and multiple bonds (an uninterrupted chain of sp² atoms). An sp³ atom breaks the wire.",
+    "It has two.",
+    "No.",
+    "Only conjugated systems delocalize."
+   ],
+   "h": [
+    "Count domains on the middle carbon.",
+    "sp → perpendicular p orbitals.",
+    "Conjugated = parallel p's."
+   ]
+  },
+  {
+   "t": "Carbanions",
+   "s": "Recap (resonance lecture)",
+   "q": "Rank carbanion stability: methyl, primary, secondary, tertiary.",
+   "c": [
+    "Tertiary > secondary > primary > methyl",
+    "Same order as carbocations",
+    "All equal",
+    "METHYL > primary > secondary > tertiary: alkyl groups DONATE electron density, which helps electron-poor carbocations but DESTABILIZES electron-rich carbanions"
+   ],
+   "a": 3,
+   "w": [
+    "That's the carbocation order.",
+    "Opposite.",
+    "No.",
+    "Correct. Lecture's 'Robin Hood' rule: donate to the poor (cations), steal from the rich (anions). Electron-withdrawing groups (like F) and resonance stabilize carbanions."
+   ],
+   "h": [
+    "Carbanion = electron-rich.",
+    "Alkyls donate.",
+    "Opposite of cations."
+   ]
+  },
+  {
+   "t": "Carbanions",
+   "s": "Recap (carbocation lecture) correction",
+   "q": "Which reagent could actually deprotonate methane (pKa ≈ 50) to make a methyl carbanion?",
+   "c": [
+    "Essentially only an organolithium-type base whose conjugate acid has a HIGHER pKa (e.g., butyllithium, conjugate acid butane pKa ≈ 50); in practice, carbanions/carbanion equivalents are made as organometallics (Grignard, organolithium) rather than by deprotonating alkanes",
+    "LiAlH₄",
+    "NaOH",
+    "Water"
+   ],
+   "a": 0,
+   "w": [
+    "Correct. Rule: a base deprotonates acids whose pKa is lower than its own conjugate acid's pKa.",
+    "The lecture said LiAlH₄, but it's a hydride DONOR used for reductions, not a base for C–H deprotonation; hydride's conjugate acid (H₂, pKa ≈ 35) is far below 50, so equilibrium lies far left.",
+    "pKa of water 15.7 ≪ 50.",
+    "No."
+   ],
+   "h": [
+    "Compare conjugate-acid pKa values.",
+    "Need pKa ≥ 50.",
+    "Organolithium."
+   ]
+  },
+  {
+   "t": "Radicals",
+   "s": "Recap (resonance lecture)",
+   "q": "How does a tyrosine side chain act as an antioxidant against a hydroxyl radical (•OH)?",
+   "c": [
+    "Tyrosine donates a proton only.",
+    "Tyrosine becomes a carbocation.",
+    "Its phenol O–H donates a hydrogen ATOM (one electron + one proton) to •OH, forming water; the resulting tyrosyl radical is RESONANCE-STABILIZED around the aromatic ring (single-electron 'fish-hook' arrows), making it much less reactive",
+    "It's not an antioxidant."
+   ],
+   "a": 2,
+   "w": [
+    "One electron moves with the H (homolytic).",
+    "Radical, not cation.",
+    "Correct. Two tyrosyl radicals can couple (dityrosine). Glutathione (cysteine thiol) is the cell's main radical scavenger; oxidized glutathione (disulfide) is reduced back by NADPH.",
+    "It is."
+   ],
+   "h": [
+    "Phenol O–H.",
+    "Fish-hook arrows = 1 electron.",
+    "Radical delocalized in ring."
+   ]
+  },
+  {
+   "t": "Resonance",
+   "s": "Recap (resonance lecture)",
+   "q": "A delocalized carbocation's major resonance contributor places + on a secondary carbon flanked by two alkyl groups; minor contributors place it on less-substituted carbons. Where does a nucleophile attack preferentially?",
+   "c": [
+    "At random",
+    "At the carbon carrying the MOST positive character (the major contributor's cationic carbon); the real ion is a HYBRID of all contributors, weighted toward the most stable",
+    "At the least substituted carbon always",
+    "At a hydrogen"
+   ],
+   "a": 1,
+   "w": [
+    "Charge isn't evenly spread.",
+    "Correct. Resonance structures aren't separate molecules; brackets 'freeze' the skeleton while electrons move.",
+    "Not here.",
+    "No."
+   ],
+   "h": [
+    "Hybrid.",
+    "Weighted by stability.",
+    "Most + character."
+   ]
   }
  ]
 };

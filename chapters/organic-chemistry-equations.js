@@ -150,6 +150,12 @@ window.SHEET_DATA["organic-chemistry-equations"]={
      "eq": "resonance-stabilized (benzylic/allylic) ≳ 3° > 2° > 1° > methyl",
      "note": "Carbanions: the reverse trend (alkyl groups destabilize −). Cations rearrange (1,2-hydride or methyl shifts) to more stable sites.",
      "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Carbanion stability",
+     "eq": "methyl > 1° > 2° > 3° (opposite of carbocations)",
+     "note": "Withdrawing groups and resonance stabilize carbanions. Conjugated (sp² chain) systems delocalize; cumulated (allene) do not.",
+     "src": "Recap"
     }
    ]
   },
@@ -196,6 +202,12 @@ window.SHEET_DATA["organic-chemistry-equations"]={
      "n": "Speed of reactions",
      "eq": "intramolecular > acid–base > substitution",
      "src": "Lecture"
+    },
+    {
+     "n": "Conjugate-base stability (5 factors)",
+     "eq": "size (down a group) · electronegativity (across a period) · resonance · hybridization (more s → more stable) · induction (closer EWG → stronger)",
+     "note": "Equilibrium favors the weaker acid. ΔG < 0 when the reaction goes from stronger acid → weaker acid. Each pKa unit = 10×.",
+     "src": "Recap"
     }
    ]
   },

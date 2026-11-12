@@ -2,7 +2,8 @@ window.CHAPTER_DATA=window.CHAPTER_DATA||{};
 window.CHAPTER_DATA["organic-chemistry-04"]={
  "P": {
   "P1": "A student compares four alkyl bromides in SN1 reactions with water as solvent and nucleophile:\nA: 2-bromo-2-methylpropane (tertiary)\nB: 2-bromopropane (secondary)\nC: 1-bromobut-2-ene, BrCH₂–CH=CH–CH₃ (primary, allylic; its cation delocalizes to a secondary carbon)\nD: 3-bromoprop-1-ene, BrCH₂–CH=CH₂ (primary, allylic; its cation delocalizes only to another primary carbon)\nShe also runs (R)-2-bromobutane with sodium cyanide (NaCN) in DMSO.",
-  "P2": "Carboxylic acid derivatives react with nucleophiles by nucleophilic acyl substitution: the nucleophile adds to the carbonyl carbon, and then a leaving group is expelled. Approximate pKa values of the leaving groups' conjugate acids: HCl ≈ −7, RCOOH ≈ 4–5, RSH ≈ 10, ROH ≈ 16, NH₃ (as acid) ≈ 38. The derivatives are acid chlorides (–COCl), anhydrides (–COOCOR), thioesters (–COSR, e.g., acetyl-CoA), esters (–COOR), amides (–CONH₂) and carboxylates (–COO⁻)."
+  "P2": "Carboxylic acid derivatives react with nucleophiles by nucleophilic acyl substitution: the nucleophile adds to the carbonyl carbon, and then a leaving group is expelled. Approximate pKa values of the leaving groups' conjugate acids: HCl ≈ −7, RCOOH ≈ 4–5, RSH ≈ 10, ROH ≈ 16, NH₃ (as acid) ≈ 38. The derivatives are acid chlorides (–COCl), anhydrides (–COOCOR), thioesters (–COSR, e.g., acetyl-CoA), esters (–COOR), amides (–CONH₂) and carboxylates (–COO⁻).",
+  "P3": "The lecture's five factors that stabilize a conjugate base (and therefore make the parent acid stronger and the leaving group better): (1) SIZE of the atom bearing the charge; (2) ELECTRONEGATIVITY of that atom; (3) RESONANCE; (4) HYBRIDIZATION; (5) INDUCTIVE effects. Approximate pKa values: HI −10, HBr −9, HCl −7, H₃O⁺ −1.7, HF 3.2, RCOOH 4–5, H₂CO₃ 6.4, RSH ≈ 10, NH₄⁺ 9.2, HCN 9.2, H₂O 15.7, ROH 16–18, terminal alkyne 25, NH₃ 38, alkene C–H 44, alkane 50."
  },
  "Q": [
   {
@@ -536,6 +537,148 @@ window.CHAPTER_DATA["organic-chemistry-04"]={
     "Know your reagents.",
     "Find nucleophile & electrophile.",
     "Then stereochem."
+   ]
+  },
+  {
+   "t": "Conjugate Base Stability",
+   "s": "Passage + Recap",
+   "p": "P3",
+   "q": "For the reaction RS⁻ + ROH ⇌ RSH + RO⁻, what is the sign of ΔG for the forward direction?",
+   "c": [
+    "POSITIVE: equilibrium favors the WEAKER acid/more stable base. RSH (pKa ≈ 10) is a stronger acid than ROH (16–18), so RS⁻ is the more stable base and the reaction lies to the LEFT",
+    "Negative",
+    "Zero",
+    "Can't be determined"
+   ],
+   "a": 0,
+   "w": [
+    "Correct. Sulfur is LARGER (period 3), spreading the charge over more volume; size beats electronegativity when comparing down a group.",
+    "That would require RO⁻ to be more stable.",
+    "No.",
+    "pKa values determine it."
+   ],
+   "h": [
+    "Compare conjugate acid pKa.",
+    "Lower pKa wins (stays as base).",
+    "Lies left → ΔG > 0."
+   ]
+  },
+  {
+   "t": "Conjugate Base Stability",
+   "s": "Passage + Recap",
+   "p": "P3",
+   "q": "Why is RO⁻ more stable than R₂N⁻ (the conjugate base of an amine)?",
+   "c": [
+    "Within a PERIOD, ELECTRONEGATIVITY dominates (size barely changes): oxygen holds negative charge better than nitrogen, so ROH (pKa ≈ 16) is far more acidic than amines (≈ 38)",
+    "Nitrogen is larger.",
+    "N has resonance.",
+    "They're equally stable."
+   ],
+   "a": 0,
+   "w": [
+    "Correct. Rule: size across groups (down a column), electronegativity across a row.",
+    "Slightly, but size matters between periods, not within one.",
+    "No resonance here.",
+    "Different by ~10²⁰."
+   ],
+   "h": [
+    "Same period.",
+    "EN wins.",
+    "O > N."
+   ]
+  },
+  {
+   "t": "Conjugate Base Stability",
+   "s": "Passage + Recap",
+   "p": "P3",
+   "q": "Acetic acid (pKa ≈ 4.8) vs ethanol (pKa ≈ 16): about how many times more acidic is acetic acid, and why?",
+   "c": [
+    "About 12 times; size",
+    "About 10¹¹–10¹² times: pKa is LOGARITHMIC; acetate's charge is RESONANCE-delocalized over two oxygens, while ethoxide's sits on one",
+    "About 4 times; induction",
+    "Equal"
+   ],
+   "a": 1,
+   "w": [
+    "Each pKa unit is a factor of 10.",
+    "Correct.",
+    "No.",
+    "No."
+   ],
+   "h": [
+    "Log scale.",
+    "Δ pKa ≈ 11–12.",
+    "Resonance."
+   ]
+  },
+  {
+   "t": "Conjugate Base Stability",
+   "s": "Passage + Recap correction",
+   "p": "P3",
+   "q": "Why is an acetylide anion (HC≡C⁻, from an alkyne, pKa 25) more stable than a vinyl anion (H₂C=CH⁻, pKa 44)?",
+   "c": [
+    "The acetylide has two p orbitals that pull electrons in.",
+    "The acetylide is larger.",
+    "The vinyl anion has resonance.",
+    "HYBRIDIZATION: the acetylide lone pair sits in an sp orbital (50% s character) held closer to the nucleus than an sp² (33% s) or sp³ (25% s) lone pair, so it's more stabilized"
+   ],
+   "a": 3,
+   "w": [
+    "The lecture credits 'electronegative p orbitals'; the accepted reason is the opposite: more s character makes the orbital effectively more electronegative.",
+    "Same atom.",
+    "No resonance.",
+    "Correct. Acidity: alkyne C–H (25) > alkene C–H (44) > alkane C–H (50)."
+   ],
+   "h": [
+    "Where is the lone pair?",
+    "More s character.",
+    "Closer to nucleus."
+   ]
+  },
+  {
+   "t": "Conjugate Base Stability",
+   "s": "Recap",
+   "q": "Which is the strongest acid: CH₃CH₂CH₂COOH, CH₃CH₂CHFCOOH (F on C2), CH₂FCH₂CH₂COOH (F on C4)?",
+   "c": [
+    "Butanoic acid (no F)",
+    "The 4-fluoro acid",
+    "The 2-fluoro acid: the electronegative F WITHDRAWS density through σ bonds, stabilizing the carboxylate; INDUCTION weakens with distance, so F next to the COOH helps most",
+    "All equal"
+   ],
+   "a": 2,
+   "w": [
+    "Alkyl groups donate (weaker).",
+    "F is too far away to help much.",
+    "Correct. MCAT-favorite question type.",
+    "No."
+   ],
+   "h": [
+    "Withdrawing group.",
+    "Closer = stronger effect.",
+    "2-fluoro."
+   ]
+  },
+  {
+   "t": "Leaving Groups",
+   "s": "Recap",
+   "q": "Which alkyl halide reacts fastest in SN1/SN2 (all else equal)?",
+   "c": [
+    "R–F",
+    "R–I: iodide is the LARGEST halide, so I⁻ is the most stable conjugate base (HI is the strongest acid) and the best leaving group. Order: I > Br > Cl ≫ F",
+    "R–Cl",
+    "R–Br"
+   ],
+   "a": 1,
+   "w": [
+    "F⁻ is a poor leaving group (HF is weak, pKa 3.2).",
+    "Correct.",
+    "Middle.",
+    "Second."
+   ],
+   "h": [
+    "Bigger halide.",
+    "More stable anion.",
+    "Iodide."
    ]
   }
  ]
