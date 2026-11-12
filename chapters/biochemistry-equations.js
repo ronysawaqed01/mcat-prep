@@ -392,6 +392,55 @@ window.SHEET_DATA["biochemistry-equations"]={
    ]
   },
   {
+   "label": "Ch 10 · Carbohydrate Metabolism II (Aerobic Respiration)",
+   "items": [
+    {
+     "n": "Citric acid cycle (per acetyl-CoA)",
+     "eq": "acetyl-CoA + 3 NAD⁺ + FAD + GDP + Pᵢ + 2 H₂O → 2 CO₂ + 3 NADH + FADH₂ + GTP + CoA",
+     "note": "Rate-limiting: isocitrate dehydrogenase (− ATP, NADH; + ADP, NAD⁺, Ca²⁺).",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Order",
+     "eq": "citrate → isocitrate → α-KG → succinyl-CoA → succinate → fumarate → malate → OAA",
+     "src": "Lecture"
+    },
+    {
+     "n": "Reduction potentials (E°′, V)",
+     "eq": "NAD⁺ −0.32 · FAD −0.22 · Q +0.04 · cyt c +0.25 · O₂ +0.82",
+     "src": "Lecture"
+    },
+    {
+     "n": "Free energy from ΔE",
+     "eq": "ΔG°′ = −nFΔE°′ · ΔE°′ = E(acceptor) − E(donor)",
+     "v": "F = 96,485 C/mol e⁻",
+     "src": "Lecture + Gen Chem Ch 12"
+    },
+    {
+     "n": "ETC complexes",
+     "eq": "I NADH→Q (4 H⁺) · II succinate→Q (0 H⁺) · III QH₂→cyt c (4 H⁺) · IV cyt c→O₂ (2 H⁺)",
+     "src": "Review sheet"
+    },
+    {
+     "n": "ATP yield",
+     "eq": "NADH ≈ 2.5 ATP · FADH₂ ≈ 1.5 ATP · glucose ≈ 30–32 ATP",
+     "note": "Glycerol 3-P shuttle → FADH₂; malate–aspartate shuttle → NADH.",
+     "src": "Review sheet + Added"
+    },
+    {
+     "n": "Inhibitors / uncouplers",
+     "eq": "cyanide, CO → Complex IV · oligomycin → ATP synthase F₀ · DNP, thermogenin → uncouple (heat)",
+     "src": "Added"
+    },
+    {
+     "n": "Overall respiration",
+     "eq": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O",
+     "note": "CO₂: 2 PDH + 4 TCA; H₂O from O₂ at Complex IV.",
+     "src": "Lecture"
+    }
+   ]
+  },
+  {
    "label": "Pathway · DNA Replication",
    "pathway": true,
    "fig": "<a href=\"img/bc-p82.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p82.jpg\" alt=\"DNA replication diagram\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
