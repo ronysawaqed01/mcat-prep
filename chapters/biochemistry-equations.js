@@ -45,6 +45,63 @@ window.SHEET_DATA["biochemistry-equations"]={
    ]
   },
   {
+   "label": "Ch 2 · Enzymes",
+   "items": [
+    {
+     "n": "Michaelis–Menten",
+     "eq": "V = Vmax[S] / (Km + [S])",
+     "v": "[S] = Km → V = ½Vmax · [S] = 3Km → ¾Vmax · [S] ≫ Km → V ≈ Vmax",
+     "note": "Initial rates. Hyperbolic curve.",
+     "src": "Lecture + Review sheet"
+    },
+    {
+     "n": "Vmax and kcat",
+     "eq": "Vmax = kcat[E]T",
+     "note": "kcat = turnover number (substrate → product per enzyme per second). Only more enzyme raises Vmax.",
+     "src": "Lecture"
+    },
+    {
+     "n": "Km",
+     "eq": "Km = (k₋₁ + kcat) / k₁",
+     "note": "[S] at ½Vmax. Low Km = high affinity.",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Catalytic efficiency",
+     "eq": "kcat / Km",
+     "note": "Highest = best enzyme. When [S] ≪ Km: V ≈ (kcat/Km)[E][S].",
+     "src": "Lecture"
+    },
+    {
+     "n": "Lineweaver–Burk",
+     "eq": "1/V = (Km/Vmax)(1/[S]) + 1/Vmax",
+     "v": "x-int = −1/Km · y-int = 1/Vmax · slope = Km/Vmax",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Inhibitor effects",
+     "eq": "competitive: Km ↑, Vmax = · noncompetitive: Km =, Vmax ↓ · uncompetitive: Km ↓, Vmax ↓ (parallel) · mixed: Vmax ↓, Km ↑ or ↓",
+     "note": "LB plots: competitive cross on y-axis; noncompetitive on x-axis; mixed off-axis.",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "Hill coefficient",
+     "eq": "n > 1 positive · n = 1 none · n < 1 negative cooperativity",
+     "src": "Lecture"
+    },
+    {
+     "n": "Enzyme classes",
+     "eq": "oxidoreductase · transferase (kinase) · hydrolase (phosphatase, protease, lipase) · lyase · isomerase · ligase",
+     "src": "Lecture + Review sheet (corrected)"
+    },
+    {
+     "n": "Vitamin → coenzyme",
+     "eq": "B1 TPP · B2 FAD · B3 NAD⁺ · B5 CoA · B6 PLP · B7 biotin (carboxylation) · B9 folate · B12 cobalamin",
+     "src": "Lecture + Added"
+    }
+   ]
+  },
+  {
    "label": "Pathway · DNA Replication",
    "pathway": true,
    "fig": "<a href=\"img/bc-p82.jpg\" target=\"_blank\" rel=\"noopener\"><img src=\"img/bc-p82.jpg\" alt=\"DNA replication diagram\" loading=\"lazy\" style=\"width:100%;max-width:860px;display:block;margin:0 auto;border:1px solid var(--line,#e5e5e5);border-radius:8px;background:#fff\"></a><div class=\"src\" style=\"text-align:center;margin-top:4px\">Tap the diagram to open it full size</div>",
