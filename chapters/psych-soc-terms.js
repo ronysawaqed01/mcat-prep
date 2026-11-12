@@ -181,6 +181,180 @@ window.SHEET_DATA["psych-soc-terms"]={
      "src": "Khan notes + Anki"
     }
    ]
+  },
+  {
+   "label": "Ch 4 · Cognition, Consciousness, and Language",
+   "items": [
+    {
+     "n": "EEG waves",
+     "eq": "beta (alert) · alpha (relaxed, eyes closed) · theta (N1–N2) · spindles + K-complexes (N2) · delta (N3) · REM (beta-like)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Sleep cycle",
+     "eq": "~90 min: N1 → N2 → N3 → N2 → REM · N3 early, REM later",
+     "note": "REM: dreams, atonia. Sleepwalking/night terrors in N3.",
+     "src": "Khan notes (corrected)"
+    },
+    {
+     "n": "Circadian",
+     "eq": "SCN (hypothalamus) → pineal → melatonin (dark → sleepy)",
+     "src": "Anki"
+    },
+    {
+     "n": "Sleep disorders",
+     "eq": "dyssomnias: insomnia, narcolepsy (cataplexy), sleep apnea (obstructive vs central) · parasomnias: sleepwalking, night terrors",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Dream theories",
+     "eq": "Freud (manifest vs latent content) · activation-synthesis (brainstem noise) · problem-solving · memory consolidation",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Drug classes",
+     "eq": "depressants (alcohol, barbiturates, benzos: GABA) · stimulants (cocaine, amphetamines, nicotine, caffeine, MDMA) · opioids (respiratory depression) · hallucinogens (LSD, mescaline, ketamine)",
+     "note": "All raise mesolimbic dopamine. Tolerance ↑ dose; withdrawal = opposite effects.",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Attention models",
+     "eq": "Broadbent early filter · Treisman attenuation · late selection · cocktail party effect · inattentional & change blindness",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Piaget",
+     "eq": "sensorimotor 0–2 (object permanence) · preoperational 2–7 (egocentric, no conservation) · concrete 7–11 (conservation, concrete logic) · formal 11+ (abstract)",
+     "note": "Assimilation (fit into schema) vs accommodation (change schema).",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Problem solving",
+     "eq": "algorithm · heuristic · trial and error · insight · mental set · functional fixedness",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Biases",
+     "eq": "availability · representativeness · confirmation · hindsight · belief perseverance · overconfidence · framing",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Intelligence",
+     "eq": "Spearman g · Gardner multiple (8) · Sternberg triarchic · fluid ↓ with age, crystallized stable",
+     "v": "Ratio IQ = mental age / chronological age × 100",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Language theories",
+     "eq": "nativist (Chomsky, LAD, critical period) · learning (Skinner) · interactionist (Vygotsky) · Sapir–Whorf (linguistic relativity)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Language components",
+     "eq": "phonology (phonemes) · morphology (morphemes) · semantics · syntax · pragmatics",
+     "src": "Khan notes"
+    }
+   ]
+  },
+  {
+   "label": "Ch 5 · Motivation, Emotion, and Stress",
+   "items": [
+    {
+     "n": "Motivation theories",
+     "eq": "instinct · drive-reduction (homeostasis) · arousal (Yerkes–Dodson inverted U) · incentive · Maslow hierarchy · self-determination (autonomy, competence, relatedness)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Hunger",
+     "eq": "lateral hypothalamus: start eating · ventromedial: stop · ghrelin ↑ hunger · leptin ↓ hunger",
+     "src": "Khan notes (corrected)"
+    },
+    {
+     "n": "Emotion theories",
+     "eq": "James–Lange (arousal → emotion) · Cannon–Bard (simultaneous) · Schachter–Singer (arousal + label) · Lazarus (appraisal first)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Universal emotions (Ekman)",
+     "eq": "happiness, sadness, fear, anger, surprise, disgust (+ contempt)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Stress appraisal (Lazarus)",
+     "eq": "primary (threat?) → secondary (resources to cope?)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "General adaptation syndrome (Selye)",
+     "eq": "alarm → resistance → exhaustion",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Stressors",
+     "eq": "catastrophes · significant life changes · daily hassles · eustress vs distress",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "HPA axis",
+     "eq": "CRH → ACTH → cortisol (chronic → immunosuppression)",
+     "src": "Khan notes + Anki"
+    }
+   ]
+  },
+  {
+   "label": "Ch 6 · Identity and Personality",
+   "items": [
+    {
+     "n": "Self terms",
+     "eq": "self-concept · self-esteem · self-efficacy (task) · locus of control (internal/external) · learned helplessness",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Erikson",
+     "eq": "trust/mistrust (0–1) · autonomy/shame (1–3) · initiative/guilt (3–6) · industry/inferiority (6–12) · identity/role confusion (12–20) · intimacy/isolation (20–40) · generativity/stagnation (40–65) · integrity/despair (65+)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Freud psychosexual",
+     "eq": "oral · anal · phallic (Oedipus) · latent · genital · fixation",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Kohlberg",
+     "eq": "preconventional (punishment/reward) · conventional (rules, approval) · postconventional (social contract, universal principles)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Vygotsky",
+     "eq": "zone of proximal development · scaffolding · more knowledgeable other",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Social self",
+     "eq": "Cooley looking-glass self · Mead: 'I' (spontaneous) vs 'me' (socialized), generalized other",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Freud structure",
+     "eq": "id (pleasure) · ego (reality) · superego (morals)",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Defense mechanisms",
+     "eq": "repression (unconscious) · suppression (conscious) · displacement · projection · rationalization · reaction formation · regression · sublimation · denial · intellectualization",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Personality theories",
+     "eq": "psychoanalytic · humanistic (Rogers: real vs ideal self, unconditional positive regard) · trait (Big Five OCEAN; Eysenck PEN; Allport cardinal/central/secondary) · behaviorist · social cognitive (reciprocal determinism) · biological · situational",
+     "src": "Khan notes + Anki"
+    },
+    {
+     "n": "Neo-Freudians",
+     "eq": "Jung (collective unconscious, archetypes) · Adler (inferiority) · Horney (basic anxiety)",
+     "src": "Anki"
+    }
+   ]
   }
  ]
 };
