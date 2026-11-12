@@ -67,6 +67,57 @@ window.SHEET_DATA["organic-chemistry-equations"]={
      "src": "Lecture + Review sheet + Anki deck"
     }
    ]
+  },
+  {
+   "label": "Ch 2 · Isomers",
+   "items": [
+    {
+     "n": "Isomer flowchart",
+     "eq": "same formula → different connectivity = structural · same connectivity = stereoisomers → conformational (σ rotation) or configurational (enantiomers, diastereomers incl. cis/trans)",
+     "src": "Lecture + Anki deck + Review sheet"
+    },
+    {
+     "n": "Enantiomers vs diastereomers",
+     "eq": "enantiomers: opposite at ALL stereocenters · diastereomers: opposite at some, not all",
+     "note": "Epimers differ at exactly one; anomers = epimers at the anomeric carbon (α trans, β cis to CH₂OH).",
+     "src": "Lecture + Anki deck"
+    },
+    {
+     "n": "Stereoisomer count",
+     "eq": "max = 2ⁿ (n = stereocenters); meso forms reduce the count",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Specific rotation",
+     "eq": "[α] = α_obs / (c · l)",
+     "v": "c in g/mL · l in dm",
+     "note": "(+) dextrorotatory, (−) levorotatory: measured, not predicted from R/S. Racemic and meso → 0°.",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Enantiomeric excess",
+     "eq": "ee = |%major − %minor| = (α_obs / α_pure) × 100",
+     "src": "Anki deck"
+    },
+    {
+     "n": "Butane conformations (most → least stable)",
+     "eq": "anti > gauche > eclipsed > totally eclipsed",
+     "note": "Strain types: angle, torsional, steric. Chair cyclohexane: bulky groups equatorial (avoid 1,3-diaxial).",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Fischer projections",
+     "eq": "horizontal = toward viewer · vertical = away",
+     "note": "1 swap or 90° rotation inverts; 2 swaps or 180° rotation retains.",
+     "src": "Anki deck + Review sheet"
+    },
+    {
+     "n": "Alkene stability",
+     "eq": "more substituted > less substituted · trans > cis",
+     "note": "Trans/cis: steric strain. Substitution: hyperconjugation.",
+     "src": "Lecture + Anki deck"
+    }
+   ]
   }
  ]
 };
