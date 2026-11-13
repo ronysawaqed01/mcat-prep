@@ -647,6 +647,28 @@ window.CHAPTER_DATA["physics-03"]={
 "More disorder?",
 "Phase order: s < l < g."
 ]
+},
+{
+"t": "Heat capacity",
+"s": "Khan Academy gap check",
+"q": "Why is a gas's molar heat capacity at constant pressure (Cp) larger than at constant volume (Cv)?",
+"c": [
+"Constant-volume heating does work on the container",
+"Cp and Cv are actually equal for ideal gases",
+"Gas molecules move faster at constant pressure",
+"At constant P, some heat goes into expansion work"
+],
+"a": 3,
+"w": [
+"W = 0 when the volume is constant.",
+"They differ by R.",
+"The same ΔT means the same KE change in both cases.",
+"Why it's correct: At constant volume, W = 0 and all heat raises internal energy (temperature). At constant pressure, the gas expands and does work (PΔV), so more heat is needed for the same ΔT. For an ideal gas, Cp − Cv = R; monatomic gas: Cv = 3/2 R, Cp = 5/2 R."
+],
+"h": [
+"Where does the extra heat go?",
+"Cp − Cv = R."
+]
 }
 ]
 };

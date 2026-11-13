@@ -517,6 +517,28 @@ window.CHAPTER_DATA["general-chemistry-12"]={
 "Both needed."
 ],
 "_fixed": 1
+},
+{
+"t": "Batteries",
+"s": "Khan Academy gap check",
+"q": "When a car's lead-acid battery is RECHARGED, how does it function?",
+"c": [
+"It can't be recharged because PbSO₄ is insoluble",
+"As an electrolytic cell",
+"As a galvanic cell with ΔG < 0",
+"As a concentration cell with identical electrodes"
+],
+"a": 1,
+"w": [
+"PbSO₄ stays on the electrodes, which allows recharging.",
+"Why it's correct: Discharging: a galvanic cell (spontaneous, ΔG < 0, E° > 0), with Pb oxidized at the anode and PbO₂ reduced at the cathode, both forming PbSO₄. Recharging: an external voltage drives the nonspontaneous reverse reaction, so it acts as an electrolytic cell. Ni-Cd batteries are also rechargeable. In both modes oxidation occurs at the anode.",
+"Recharging is nonspontaneous (ΔG > 0).",
+"Its electrodes and reactions differ."
+],
+"h": [
+"External power.",
+"Reverse of discharge."
+]
 }
 ]
 };

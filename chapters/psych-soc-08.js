@@ -2,7 +2,8 @@ window.CHAPTER_DATA=window.CHAPTER_DATA||{};
 window.CHAPTER_DATA["psych-soc-08"]={
 "P": {
 "P1": "In Asch's line studies, a participant judged which of three lines matched a standard after hearing several confederates unanimously give an obviously wrong answer. In Milgram's studies, participants were told by an experimenter in a lab coat to give increasingly strong 'shocks' to a learner in another room. In Zimbardo's Stanford Prison Experiment, college students were randomly assigned to be guards or prisoners in a mock prison.",
-"P2": "A student who believes cheating is wrong cheats on an exam and afterward decides 'everyone cheats; it's not a big deal.' Separately, a charity first asks people to sign a small petition, and a week later asks them to donate; signers donate far more often than people asked only to donate."
+"P2": "A student who believes cheating is wrong cheats on an exam and afterward decides 'everyone cheats; it's not a big deal.' Separately, a charity first asks people to sign a small petition, and a week later asks them to donate; signers donate far more often than people asked only to donate.",
+"K1": "In a replication of Asch's line-judgment study, 50 participants each completed 18 trials, 12 of which were 'critical' trials where the 6 confederates unanimously gave a wrong answer. Alone, participants erred on fewer than 1% of trials. With the group, 37% of all critical-trial answers conformed to the wrong majority. About 75% of participants conformed at least once, and about 5% conformed on every critical trial. In a variation, one confederate always gave the correct answer."
 },
 "Q": [
 {
@@ -255,7 +256,7 @@ window.CHAPTER_DATA["psych-soc-08"]={
 "q": "According to the elaboration likelihood model, when is persuasion through the CENTRAL route more likely?",
 "c": [
 "When people are motivated and able to think",
-"When the audience is distracted",
+"When the audience is tired and distracted",
 "When the speaker is attractive",
 "When the message is irrelevant"
 ],
@@ -394,693 +395,489 @@ window.CHAPTER_DATA["psych-soc-08"]={
 "_fixed": 1
 },
 {
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ describes the tendency of people to perform at a different level when others are around.",
+"t": "Conformity",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Passage: which statement correctly summarizes the Asch results?",
 "c": [
-"Compliance",
-"Social facilitation",
-"Recency bias",
-"Group Polarization"
+"All participants conformed at least once",
+"37% of critical answers; ~5% every time",
+"37% of participants conformed on every trial",
+"Fewer than 1% ever conformed"
 ],
 "a": 1,
 "w": [
-"“Compliance” belongs to a different idea: Compliance is the lowest level of conformity. Here a person changes their public behaviour but not their private beliefs",
-"Correct. Social facilitation describes the tendency of people to perform at a different level when others are around. For example a cyclist performing well in presence of opponents rather than when racing against time. .0, via Wikimedia Commons Khan Academy Link",
-"“Recency bias” belongs to a different idea: Recency bias is the idea that people place a lot of emphasis on your recent actions/performances.",
-"“Group Polarization” belongs to a different idea: Group Polarization is the tendency towards making more extreme decisions when in a group setting."
+"About 25% never conformed.",
+"Why it's correct: Correction: Khan's Asch video says '37% of participants conformed every time the group did'. The 37% is the overall conformity rate on critical TRIALS. Only ~5% of participants conformed on every trial; ~75% conformed at least once and ~25% never conformed.",
+"This is the common misreading repeated in Khan's video.",
+"<1% is the error rate when answering alone."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
+"Trials vs participants.",
+"Every time vs at least once."
+],
+"p": "K1"
 },
 {
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is a loss of self-awareness and inhibition in large groups.",
+"t": "Conformity",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Passage: when one confederate gave the correct answer, conformity dropped sharply. Why?",
 "c": [
-"Gestalt",
-"Primary",
-"Deindividuation",
+"The task became objectively easier",
+"A single dissenter breaks the group's unanimity",
+"Informational influence increased",
+"Participants became more obedient to authority"
+],
+"a": 1,
+"w": [
+"The lines were unchanged.",
+"Why it's correct: Unanimity is a key driver of conformity. One ally reduces normative pressure, and total compliance fell to about 5% (Khan's 'Factors' video). Group size beyond ~3–5, cultural collectivism and public responding also matter.",
+"The ally reduced pressure; it didn't increase information from the majority.",
+"Obedience to authority is a different phenomenon."
+],
+"h": [
+"Unanimity.",
+"One ally."
+],
+"p": "K1"
+},
+{
+"t": "Conformity",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "A tourist imitates locals' tipping habits because she assumes they know the correct custom. This is:",
+"c": [
+"Normative social influence",
+"Obedience",
+"Informational social influence",
 "Groupthink"
 ],
 "a": 2,
 "w": [
-"“Gestalt” belongs to a different idea: Gestalt psychologists believed that it was not possible to understand human behavior by breaking it down into parts, so people must be viewed as a whole.",
-"“Primary” belongs to a different idea: Primary deviance is deviance that has no big consequences with mild reaction from others and the individual continues to behave the same way w/o feeling wrong.",
-"Correct. Deindividuation is a loss of self-awareness and inhibition in large groups. Tendency of losing awareness and restraint when in groups Khan Academy Link",
-"“Groupthink” belongs to a different idea: Groupthink is the tendency for groups to make decisions based on ideas and solutions that arise within the group without considering outside ideas."
+"She's seeking accuracy, not social approval.",
+"No authority figure gave a command.",
+"Why it's correct: Informational influence: conforming because we believe others have accurate information (internal acceptance). Normative influence: conforming to be liked or accepted, sometimes outwardly going along while privately disagreeing (Khan's 'go along outwardly, believe differently inside'). Asch's line study mainly showed normative influence.",
+"Groupthink is a group decision-making failure."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
+"Others know better.",
+"Accuracy motive."
 ]
 },
 {
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: According to the _____, when in a group, individuals are less likely to respond to a person in need.",
+"t": "Obedience",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "What prompted Stanley Milgram to begin his obedience studies in 1961?",
 "c": [
-"the Holocaust",
-"bystander effect",
-"social influence",
-"foot-in-the-door technique"
-],
-"a": 1,
-"w": [
-"“the Holocaust” belongs to a different idea: Milgrams studies on obedience were heavily influenced by the Holocaust.",
-"Correct. According to the bystander effect, when in a group, individuals are less likely to respond to a person in need. Diffusion of responsibility is a phenomenon whereby a person is less likely to take responsibility for action or inaction when others are present Khan Academy Link",
-"“social influence” belongs to a different idea: Peer pressure is the social influence placed on individuals by others they consider equals.",
-"“foot-in-the-door technique” belongs to a different idea: The foot-in-the-door technique is when a small request is initially made in order to get a person to later agree to a bigger request."
-],
-"h": [
-"Topic: Socialization",
-"The answer has 2 word(s) and starts with “B”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Socialization",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the social influence placed on individuals by others they consider equals.",
-"c": [
-"Normative social influence",
-"Internalization",
-"Informational social influence",
-"Peer pressure"
+"The Kitty Genovese murder",
+"The Stanford prison experiment",
+"Asch's line studies",
+"Adolf Eichmann's trial"
 ],
 "a": 3,
 "w": [
-"“Normative social influence” belongs to a different idea: Normative social influence is where a person conforms with a group in order to be liked and accepted by them.",
-"“Internalization” belongs to a different idea: Internalization is the deepest level of conformity. Here a person changes their public behaviour and their private beliefs. This is usually a long-term change and often the result of informational social influence.",
-"“Informational social influence” belongs to a different idea: Informational social influence is where a person conforms to a group in order to gain knowledge, or because they believe that someone else is 'right'.",
-"Correct. Peer pressure is the social influence placed on individuals by others they consider equals. Khan Academy Link"
+"That inspired bystander research (1964).",
+"That came later, in 1971.",
+"Asch studied conformity, not obedience to authority.",
+"Why it's correct: Eichmann, a Nazi officer who escaped to South America and was captured in 1960, claimed he was just following orders. Milgram (born 1933 to a Jewish family) asked whether ordinary people would obey harmful commands, to avoid the easy 'othering' of perpetrators (Khan)."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 2 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"1960 capture.",
+"'Following orders.'"
 ]
 },
 {
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is when an individual does not pull his or her weight in a group setting.",
+"t": "Obedience",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "In Milgram's study, ~65% of participants delivered the maximum 450 V shock. Which change INCREASED obedience?",
 "c": [
-"Recency bias",
-"Social control",
-"Group Polarization",
-"Social loafing"
+"The experimenter standing close by in a lab coat",
+"The learner sitting in the same room",
+"The experimenter giving all orders by telephone",
+"Two peer teachers refusing to continue"
 ],
-"a": 3,
+"a": 0,
 "w": [
-"“Recency bias” belongs to a different idea: Recency bias is the idea that people place a lot of emphasis on your recent actions/performances.",
-"“Social control” belongs to a different idea: Social control is the exertion of power by a group, institution, society to ensure that the behavior of individuals conforms to particular norms.",
-"“Group Polarization” belongs to a different idea: Group Polarization is the tendency towards making more extreme decisions when in a group setting.",
-"Correct. Social loafing is when an individual does not pull his or her weight in a group setting. Social loafing: In a group project, some members may exert less effort compared to when working individually - Social facilitation: A basketball player tends to perform better when playing in front of a supportive home crowd Khan Academy Link"
+"Why it's correct: Obedience rose with the authority's proximity and legitimacy (lab coat, clipboard, Yale setting). It fell when the learner was in the same room, when the teacher had to physically touch the learner, when the experimenter gave orders by phone, or when peers refused. Replications cluster around ~61–66% full compliance (Khan).",
+"Victim proximity DECREASED obedience.",
+"Distant authority DECREASED obedience.",
+"Defiant peers sharply REDUCED obedience."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Legitimate, nearby authority.",
+"Lab coat."
 ]
 },
 {
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the tendency for groups to make decisions based on ideas and solutions that arise within the group without considering outside ideas.",
+"t": "Ethics",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Why is Milgram's study considered ethically problematic?",
 "c": [
-"Deindividuation",
-"Compliance",
-"Groupthink",
-"Group Polarization"
+"Participants were paid too much",
+"Real electric shocks injured the learners",
+"Deception plus severe participant stress",
+"It used children without consent"
 ],
 "a": 2,
 "w": [
-"“Deindividuation” belongs to a different idea: Deindividuation is a loss of self-awareness and inhibition in large groups.",
-"“Compliance” belongs to a different idea: Compliance is when someone changes their behavior based on the requests of others.",
-"Correct. Groupthink is the tendency for groups to make decisions based on ideas and solutions that arise within the group without considering outside ideas. Individuals prioritize consensus and harmony over critical thinking, often leading to flawed decision-making .0, via Wikimedia Commons Khan Academy Link",
-"“Group Polarization” belongs to a different idea: Group Polarization is the tendency towards making more extreme decisions when in a group setting."
+"Payment wasn't the ethical issue.",
+"The learner was a confederate; no real shocks were given.",
+"Why it's correct: Participants believed they were shocking someone, showed intense distress, and were pressured with prods ('the experiment requires that you continue'). It's cited in debates that led to IRBs and informed consent. Khan notes it was seen as unethical even in the 1960s; Milgram was denied tenure at Harvard.",
+"Participants were adult men."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “G”",
-"Re-read the full card in the explanation after answering."
+"Deception + distress.",
+"No real shocks."
 ]
 },
 {
-"t": "Attitudes",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The _____ (... theory) suggests that beliefs and attitudes are influential to various psychological functions.",
+"t": "Stanford Prison",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which is a major methodological criticism of the Stanford Prison Experiment?",
 "c": [
-"informational social influence",
-"functional attitudes theory",
-"elaboration likelihood model",
-"social cognitive theory"
-],
-"a": 1,
-"w": [
-"“informational social influence” belongs to a different idea: Internalization is the deepest level of conformity. Here a person changes their public behaviour and their private beliefs. This is usually a long-term change and often the result of informational social influence.",
-"Correct. The functional attitudes theory suggests that beliefs and attitudes are influential to various psychological functions. table{border-collapse:collapse;}th,td{border:1px solid black;padding:10px;text-align:center;}FunctionDescriptionUtilitarian FunctionAttitudes based on expected rewards/punishments.Knowledge FunctionAttitudes for organizing and understanding information.Value-Expressive FunctionAttitudes express self-concept, values, and identity.Ego-Defensive FunctionAttitudes protect self-esteem and reduce anxiety. YouTube Link",
-"“elaboration likelihood model” belongs to a different idea: The elaboration likelihood model describes how people are persuaded to change their attitudes.",
-"“social cognitive theory” belongs to a different idea: The social cognitive theory states that attitudes are formed through watching others, personal factors, and the environment."
-],
-"h": [
-"Topic: Attitudes",
-"The answer has 3 word(s) and starts with “F”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Attitudes",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (... model) describes how people are persuaded to change their attitudes.",
-"c": [
-"elaboration likelihood model",
-"functional attitudes theory",
-"social cognitive theory",
-"informational social influence"
-],
-"a": 0,
-"w": [
-"Correct. The elaboration likelihood model describes how people are persuaded to change their attitudes. Central Route: - High motivation and ability - Deep evaluation of message content - Leads to strong, resistant attitudes Peripheral Route: - Low motivation or cognitive re - Reliance on peripheral cues (e.g., attractiveness, credibility) - Leads to weaker, more changeable attitudes Joe1992w, CC BY-SA 3.0, via Wikimedia Commons Davidvfu1, CC BY-SA 3.0, via Wikimedia Commons Khan Academy Link",
-"“functional attitudes theory” belongs to a different idea: The functional attitudes theory suggests that beliefs and attitudes are influential to various psychological functions.",
-"“social cognitive theory” belongs to a different idea: The social cognitive theory states that attitudes are formed through watching others, personal factors, and the environment.",
-"“informational social influence” belongs to a different idea: Internalization is the deepest level of conformity. Here a person changes their public behaviour and their private beliefs. This is usually a long-term change and often the result of informational social influence."
-],
-"h": [
-"Topic: Attitudes",
-"The answer has 3 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Attitudes",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (... theory) states that attitudes are formed through watching others, personal factors, and the environment.",
-"c": [
-"informational social influence",
-"functional attitudes theory",
-"social cognitive theory",
-"elaboration likelihood model"
-],
-"a": 2,
-"w": [
-"“informational social influence” belongs to a different idea: Internalization is the deepest level of conformity. Here a person changes their public behaviour and their private beliefs. This is usually a long-term change and often the result of informational social influence.",
-"“functional attitudes theory” belongs to a different idea: The functional attitudes theory suggests that beliefs and attitudes are influential to various psychological functions.",
-"Correct. The social cognitive theory states that attitudes are formed through watching others, personal factors, and the environment. Each factor affects the other in a process termed reciprocal determinism. People change their behavior or attitudes based on observation .0, via Wikimedia Commons Khan Academy Link Khan Academy Link",
-"“elaboration likelihood model” belongs to a different idea: The elaboration likelihood model describes how people are persuaded to change their attitudes."
-],
-"h": [
-"Topic: Attitudes",
-"The answer has 3 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ determine the boundaries of acceptable behavior within a society.",
-"c": [
-"Compliance",
-"Gesellschaft",
-"Conformity",
-"Norms"
+"Participants weren't randomly assigned roles",
+"It ran for too many months",
+"It had too large a sample",
+"Demand characteristics and selection bias"
 ],
 "a": 3,
 "w": [
-"“Compliance” belongs to a different idea: Compliance is when someone changes their behavior based on the requests of others.",
-"“Gesellschaft” belongs to a different idea: Gesellschaft emphasizes the larger society, in which importance is placed on secondary relationships that are based on impersonal ties.",
-"“Conformity” belongs to a different idea: Conformity is when someone changes their beliefs or behaviors in order to fit into a group or society.",
-"Correct. Norms determine the boundaries of acceptable behavior within a society. .0, via Wikimedia Commons Khan Academy Link"
+"Roles WERE randomly assigned; other flaws remain.",
+"It ran only 6 days.",
+"The sample was very small (~24).",
+"Why it's correct: Khan's 'Closer look': guards may have acted as they thought Zimbardo wanted (demand characteristics; Zimbardo also played superintendent), the ad for a 'prison life' study may have attracted certain personalities (selection bias), it had a tiny sample and no control group, so it isn't a true experiment. It was stopped after 6 of the planned 14 days."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “N”",
-"Re-read the full card in the explanation after answering."
+"Expectations shaped behavior.",
+"Who answered the ad?"
 ]
 },
 {
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ are informal norms with major importance for society and, if broken, can result in severe sanctions.",
+"t": "Bystander effect",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Kitty Genovese's 1964 murder is often used to illustrate the bystander effect. What has later research shown about the case?",
 "c": [
-"Mores",
-"Folkways",
-"Deviance",
-"Gesellschaft"
-],
-"a": 0,
-"w": [
-"Correct. Mores are informal norms with major importance for society and, if broken, can result in severe sanctions. Mores: Right vs Wrong - Folkways: Right vs Rude .0, via Wikimedia Commons Khan Academy Link",
-"“Folkways” belongs to a different idea: Folkways are informal norms that are less significant, yet they still shape our everyday behavior.",
-"“Deviance” belongs to a different idea: Deviance is the violation of norms, rules, or expectations in a society.",
-"“Gesellschaft” belongs to a different idea: Gesellschaft emphasizes the larger society, in which importance is placed on secondary relationships that are based on impersonal ties."
-],
-"h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ are informal norms that are less significant, yet they still shape our everyday behavior.",
-"c": [
-"Mores",
-"Folkways",
-"Deviance",
-"Sanctions"
+"It disproved the bystander effect",
+"The '38 silent witnesses' account was exaggerated",
+"No one was in the vicinity",
+"All 38 witnesses watched the entire attack and ignored it"
 ],
 "a": 1,
 "w": [
-"“Mores” belongs to a different idea: Mores are informal norms with major importance for society and, if broken, can result in severe sanctions.",
-"Correct. Folkways are informal norms that are less significant, yet they still shape our everyday behavior. Mores: Right vs Wrong Folkways: Right vs Rude .0, via Wikimedia Commons Khan Academy Link",
-"“Deviance” belongs to a different idea: Deviance is the violation of norms, rules, or expectations in a society.",
-"“Sanctions” belongs to a different idea: Sanctions are a method of enforcing compliance with social norms."
+"Lab studies still support the effect.",
+"Why it's correct: Later investigations found fewer witnesses actually saw the attack, and some did call police. Still, controlled studies (Darley & Latané) confirmed that the presence of others reduces helping through diffusion of responsibility, pluralistic ignorance and audience inhibition.",
+"Neighbors were present; the number was inflated.",
+"That original newspaper account was inaccurate."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “F”",
-"Re-read the full card in the explanation after answering."
+"Media account vs facts.",
+"The effect is still real in labs."
 ]
 },
 {
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the violation of norms, rules, or expectations in a society.",
+"t": "Bystander effect",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Someone collapses on a busy street, and each passerby assumes someone else will call 911. This is:",
 "c": [
-"Mores",
-"Deviance",
-"Anomie",
-"Sanctions"
-],
-"a": 1,
-"w": [
-"“Mores” belongs to a different idea: Mores are informal norms with major importance for society and, if broken, can result in severe sanctions.",
-"Correct. Deviance is the violation of norms, rules, or expectations in a society. table{border-collapse:collapse;width:100%;}th,td{border:1px solid black;padding:10px;text-align:center;}Positive Deviance (Overconformity)Negative Deviance (Underconformity)DefinitionExceeding normsFailing normsConsequencesPositive outcomes, innovationNegative outcomes, disruptionExamplesEmployee excels consistently, student offers groundbreaking idea, activist challenges conventionsEmployee consistently…",
-"“Anomie” belongs to a different idea: Anomie is state of instability due to a lack of attachment to social norms, or the breakdown of social bonds between individuals and society.",
-"“Sanctions” belongs to a different idea: Sanctions are a method of enforcing compliance with social norms."
-],
-"h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is when someone changes their beliefs or behaviors in order to fit into a group or society.",
-"c": [
-"Norms",
-"Deviance",
-"Conformity",
-"Compliance"
+"Social loafing",
+"Deindividuation in a crowd",
+"Diffusion of responsibility",
+"Groupthink"
 ],
 "a": 2,
 "w": [
-"“Norms” belongs to a different idea: Norms determine the boundaries of acceptable behavior within a society.",
-"“Deviance” belongs to a different idea: Deviance is the violation of norms, rules, or expectations in a society.",
-"Correct. Conformity is when someone changes their beliefs or behaviors in order to fit into a group or society. Regardless of what is right Conformity - Do as others do Compliance - Do as others want Obedience - Do as others command Khan Academy Link",
-"“Compliance” belongs to a different idea: Compliance is when someone changes their behavior based on the requests of others."
+"Social loafing is less effort on group tasks, not failing to help.",
+"Deindividuation is a loss of self-awareness in crowds, leading to disinhibition.",
+"Why it's correct: In groups, each person feels less personally responsible to act. Pluralistic ignorance is assuming no emergency because others look calm. To counteract the bystander effect, single out one person: 'You in the red shirt, call 911!'",
+"Groupthink is a flawed group decision process."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
+"Someone else will do it.",
+"Shared responsibility."
 ]
 },
 {
-"t": "Socialization",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is when someone changes their behavior based on the requests of others.",
+"t": "Social facilitation",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "An expert pianist plays better in front of an audience, but a beginner plays worse. This is explained by:",
 "c": [
-"Conformity",
-"Identification",
-"Obedience",
-"Compliance"
+"Social facilitation",
+"Social loafing",
+"The bystander effect",
+"Group polarization"
+],
+"a": 0,
+"w": [
+"Why it's correct: Zajonc: the presence of others increases arousal, which strengthens the dominant (most likely) response. For well-learned tasks that's correct performance (improvement); for new, difficult tasks it's errors (impairment). Khan adds that evaluation apprehension matters: friends who aren't judging may not affect you.",
+"Loafing is reduced effort in groups where individual effort isn't identifiable.",
+"That concerns helping in emergencies.",
+"That concerns group attitudes becoming more extreme."
+],
+"h": [
+"Arousal amplifies the dominant response.",
+"Easy vs hard tasks."
+]
+},
+{
+"t": "Groupthink",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "A cabinet suppresses doubts and pressures dissenters to agree, producing a disastrous unanimous decision. What is this?",
+"c": [
+"Group polarization",
+"Social facilitation",
+"Deindividuation in a crowd",
+"Groupthink"
 ],
 "a": 3,
 "w": [
-"“Conformity” belongs to a different idea: Conformity is when someone changes their beliefs or behaviors in order to fit into a group or society.",
-"“Identification” belongs to a different idea: Identification is the middle level of conformity. Here a person changes their public behavior and private beliefs, but only in the presence of the group.",
-"“Obedience” belongs to a different idea: Obedience is a change in behavior based on a command from someone seen as an authority figure.",
-"Correct. Compliance is when someone changes their behavior based on the requests of others. Compliance - Do as others want Conformity - Do as others do Obedience - Do as others command Khan Academy Link"
+"Polarization makes attitudes more extreme, but this is suppressed dissent.",
+"That's about performance in front of others.",
+"That's loss of self-awareness in crowds.",
+"Why it's correct: Janis's groupthink: cohesive groups prioritize harmony over critical evaluation, showing an illusion of invulnerability and unanimity, self-censorship, mindguards and direct pressure on dissenters. Correction: Khan's video labels 'criticism directed at the minority view' as confirmation bias; it's better described as direct pressure on dissenters, a groupthink symptom."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the term used to describe the thoughts and behavior expected of someone occupying a status.",
-"c": [
-"Role",
-"Norms",
-"Compliance",
-"Internalization"
-],
-"a": 0,
-"w": [
-"Correct. Role is the term used to describe the thoughts and behavior expected of someone occupying a status. The behavior expected of someone possessing a status. - Every person has multiple roles. - Role strain: Trouble in meeting expectations of the role. - Role conflict: Difficulty fulfilling multiple roles simultaneously. YouTube Link",
-"“Norms” belongs to a different idea: Norms determine the boundaries of acceptable behavior within a society.",
-"“Compliance” belongs to a different idea: Compliance is when someone changes their behavior based on the requests of others.",
-"“Internalization” belongs to a different idea: Internalization is the deepest level of conformity. Here a person changes their public behaviour and their private beliefs. This is usually a long-term change and often the result of informational social influence."
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 1 word(s) and starts with “R”",
-"Re-read the full card in the explanation after answering."
+"Harmony over accuracy.",
+"Janis."
 ]
 },
 {
 "t": "Socialization",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ emphasizes the larger society, in which importance is placed on secondary relationships that are based on impersonal ties.",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Khan describes children's books from the 1960s portraying women only as housewives. These books act as which agent of socialization?",
 "c": [
-"Gesellschaft",
-"Compliance",
-"Mores",
-"Norms"
-],
-"a": 0,
-"w": [
-"Correct. Gesellschaft emphasizes the larger society, in which importance is placed on secondary relationships that are based on impersonal ties. Example: one's sense of duty to a society or organization Gemeinschaft community1-Rural 2- Small scale 3- Kin-based 4- Interdependence 5- Generalization 6-Subsistence 7- Limited economy of scale 8-Low tech 9-Apprentice/informal 10- High mortality 11- Unpredictability from 1 to 7 (Lower trait covairiance) 10 and 11 (Present oriented)Gesellschaft society1- Urban 2- Large-scale 3- Strangers 4- Independence 5-…",
-"“Compliance” belongs to a different idea: Compliance is when someone changes their behavior based on the requests of others.",
-"“Mores” belongs to a different idea: Mores are informal norms with major importance for society and, if broken, can result in severe sanctions.",
-"“Norms” belongs to a different idea: Norms determine the boundaries of acceptable behavior within a society."
-],
-"h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “G”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Stratification",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is state of instability due to a lack of attachment to social norms, or the breakdown of social bonds between individuals and society.",
-"c": [
-"Mores",
-"Anomie",
-"Sanctions",
-"Deviance"
+"Peers",
+"Mass media",
+"Family",
+"Total institutions"
 ],
 "a": 1,
 "w": [
-"“Mores” belongs to a different idea: Mores are informal norms with major importance for society and, if broken, can result in severe sanctions.",
-"Correct. Anomie is state of instability due to a lack of attachment to social norms, or the breakdown of social bonds between individuals and society. During the Industrial Revolution, people left rural communities for city factory jobs, disrupting attachment to traditional norms, like community ties and extended family life, resulting in anomie/disconnect from their communities. Anomie = Normlessness. In contrast, anarchy is an absence of effective rules, hierarchy, or leaders. Note: According to the AAMC, anomie refers specifically to a lack of attachment to…",
-"“Sanctions” belongs to a different idea: Sanctions are a method of enforcing compliance with social norms.",
-"“Deviance” belongs to a different idea: Deviance is the violation of norms, rules, or expectations in a society."
+"Peers are same-age friends.",
+"Why it's correct: Agents of socialization: family (primary, earliest), schools, peers, mass media and workplace/religion. Media transmits norms such as gender roles (Khan's Amelia Bedelia example).",
+"Family is a primary agent, but books are media.",
+"Those are prisons, militaries and similar settings that resocialize members."
 ],
 "h": [
-"Topic: Social Stratification",
-"The answer has 1 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
+"Books, TV, internet.",
+"Gender-role messages."
 ]
 },
 {
-"t": "Social Stratification",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... theory) focuses on how anomic conditions can lead to deviance, and in turn reinforce social stratification.",
+"t": "Norms",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which ranks norms from mildest to most serious violation?",
 "c": [
-"Primary deviance",
-"Labeling theory",
+"Mores → folkways → taboos",
+"Taboos → mores → folkways",
+"Folkways → mores → taboos",
+"Folkways → taboos → mores"
+],
+"a": 2,
+"w": [
+"Folkways are the mildest.",
+"This is reversed.",
+"Why it's correct: Folkways: casual conventions (telling a friend their zipper is down; mild sanctions). Mores: moral norms (honesty; strong sanctions). Taboos: the strongest prohibitions (incest, cannibalism; extreme revulsion). Laws are formally codified norms. Norms change over time as attitudes shift (Khan's baseball example).",
+"Taboos are the most serious."
+],
+"h": [
+"Mildest first.",
+"Zipper → honesty → incest."
+]
+},
+{
+"t": "Deviance",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "A teen athlete starts taking steroids after joining a team where teammates use them. Which theory best explains this?",
+"c": [
+"Differential association (Sutherland)",
+"Functionalism's deviance clarifies norms",
 "Strain theory",
-"Secondary deviance"
-],
-"a": 2,
-"w": [
-"“Primary deviance” belongs to a different idea: Primary deviance is deviance with no serious consequences. The person committing the act is not labeled as a deviant",
-"“Labeling theory” belongs to a different idea: Labeling theory proposes deviance is socially constructed through reaction instead of action. According to this theory, no behavior is inherently deviant on its own.",
-"Correct. Strain theory focuses on how anomic conditions can lead to deviance, and in turn reinforce social stratification. poor people are not taught to appreciate their lot rather are instructed to pursue the American dream - social structure limit access to the goal of success through legitimate means - strain can be individualized through pain one may accrue while satisying his/her needs Khan Academy Link",
-"“Secondary deviance” belongs to a different idea: Secondary deviance is deviance that has more serious consequences and has a severe negative reaction that produces a stigmatizing label that results in more deviant behavior."
-],
-"h": [
-"Topic: Social Stratification",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Socialization",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Social influence refers to the process by which individuals change their behavior to meet the demands of a social environment. This theory can be used to describe the effects of _____.",
-"c": [
-"informational social influence",
-"fad",
-"others they consider equals",
-"hypnosis"
-],
-"a": 3,
-"w": [
-"“informational social influence” belongs to a different idea: Internalization is the deepest level of conformity. Here a person changes their public behaviour and their private beliefs. This is usually a long-term change and often the result of informational social influence.",
-"“fad” belongs to a different idea: A fad is a type of collective behavior in which a group of people enthusiastically follow an impulse for a finite period",
-"“others they consider equals” belongs to a different idea: Peer pressure is the social influence placed on individuals by others they consider equals.",
-"Correct. Social influence refers to the process by which individuals change their behavior to meet the demands of a social environment. This theory can be used to describe the effects of hypnosis. People will perform unusual acts simply because an authoritative figure tells them to do so. ex., powerful social influences produce a state of hypnosis > subject responds to social demands > play the role of what is expected from a good hypnotic subject. Khan Academy Link"
-],
-"h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “H”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (... technique) is when a small request is initially made in order to get a person to later agree to a bigger request.",
-"c": [
-"bystander effect",
-"foot-in-the-door technique",
-"the Holocaust",
-"less likely"
-],
-"a": 1,
-"w": [
-"“bystander effect” belongs to a different idea: According to the bystander effect, when in a group, individuals are less likely to respond to a person in need.",
-"Correct. The foot-in-the-door technique is when a small request is initially made in order to get a person to later agree to a bigger request. Khan Academy Link",
-"“the Holocaust” belongs to a different idea: Milgrams studies on obedience were heavily influenced by the Holocaust.",
-"“less likely” belongs to a different idea: According to the bystander effect, when in a group, individuals are less likely to respond to a person in need."
-],
-"h": [
-"Topic: Behavior",
-"The answer has 2 word(s) and starts with “F”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: When you say \"no\" to a large demand, only to subsequently agree to a smaller demand, this is called the _____ (... technique)",
-"c": [
-"an official reward or punishment",
-"passing responsibility of actions to others",
-"enforcing compliance with social norms",
-"door in the face technique"
-],
-"a": 3,
-"w": [
-"“an official reward or punishment” belongs to a different idea: A/an formal sanction is an official reward or punishment.",
-"“passing responsibility of actions to others” belongs to a different idea: Many participants in Milgram's experiment felt comfort from passing responsibility of actions to others.",
-"“enforcing compliance with social norms” belongs to a different idea: Sanctions are a method of enforcing compliance with social norms.",
-"Correct. When you say \"no\" to a large demand, only to subsequently agree to a smaller demand, this is called the door in the face technique Example: Person A asks to borrow $100 from Person B → Person B refuses → Person A then asks to borrow $10 → Person B agrees to give Person A $10 YouTube Link"
-],
-"h": [
-"Topic: Behavior",
-"The answer has 5 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the mental discomfort experienced by a person who holds two or more contradictory beliefs, ideas, or values.",
-"c": [
-"Compliance",
-"Groupthink",
-"Cognitive dissonance",
-"Primary deviance"
-],
-"a": 2,
-"w": [
-"“Compliance” belongs to a different idea: Compliance is the lowest level of conformity. Here a person changes their public behaviour but not their private beliefs",
-"“Groupthink” belongs to a different idea: Groupthink is the tendency for groups to make decisions based on ideas and solutions that arise within the group without considering outside ideas.",
-"Correct. Cognitive dissonance is the mental discomfort experienced by a person who holds two or more contradictory beliefs, ideas, or values. This discomfort is triggered by a situation in which a person’s belief clashes with new evidence perceived by the person.- Cognitive dissonance can be reduced by adding new cognitions to justify behaviors. .0, via Wikimedia Commons Khan Academy Link",
-"“Primary deviance” belongs to a different idea: Primary deviance is deviance with no serious consequences. The person committing the act is not labeled as a deviant"
-],
-"h": [
-"Topic: Behavior",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Socialization",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the middle level of conformity. Here a person changes their public behavior and private beliefs, but only in the presence of the group.",
-"c": [
-"Identification",
-"informational social influence",
-"Compliance",
-"Internalization"
-],
-"a": 0,
-"w": [
-"Correct. Identification is the middle level of conformity. Here a person changes their public behavior and private beliefs, but only in the presence of the group. Types of conformity: - Compliance: change in public behavior to go along with the majority but private beliefs do not change. - Identification: conforms to expectations of a social role (change of beliefs and behavior) only when present in that group. - Internalization: change in behavior and beliefs regardless of the presence of a group. Example: You dress like a celeb or buy something because a famous person you…",
-"“informational social influence” belongs to a different idea: Internalization is the deepest level of conformity. Here a person changes their public behaviour and their private beliefs. This is usually a long-term change and often the result of informational social influence.",
-"“Compliance” belongs to a different idea: Compliance is the lowest level of conformity. Here a person changes their public behaviour but not their private beliefs",
-"“Internalization” belongs to a different idea: Internalization is the deepest level of conformity. Here a person changes their public behaviour and their private beliefs. This is usually a long-term change and often the result of informational social influence."
-],
-"h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Socialization",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the deepest level of conformity. Here a person changes their public behaviour and their private beliefs. This is usually a long-term change and often the result of informational social influence.",
-"c": [
-"Internalization",
-"Peer pressure",
-"Identification",
-"Compliance"
-],
-"a": 0,
-"w": [
-"Correct. Internalization is the deepest level of conformity. Here a person changes their public behaviour and their private beliefs. This is usually a long-term change and often the result of informational social influence. Types of conformity: - Compliance: change in public behavior to go along with majority but private beliefs do not change - Identification: conforms to expectations of a social role (change of beliefs and behavior) only when present in that group - Internalization: change in behavior and beliefs regardless of presence of a group Khan Academy Link",
-"“Peer pressure” belongs to a different idea: Peer pressure is the social influence placed on individuals by others they consider equals.",
-"“Identification” belongs to a different idea: Identification is the middle level of conformity. Here a person changes their public behavior and private beliefs, but only in the presence of the group.",
-"“Compliance” belongs to a different idea: Compliance is the lowest level of conformity. Here a person changes their public behaviour but not their private beliefs"
-],
-"h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Socialization",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is a type of collective behavior that transmits illusions of threats, whether real or imaginary, through a population in society as a result of rumors and fear.",
-"c": [
-"Social influence",
-"Social control",
-"fad",
-"Mass hysteria"
-],
-"a": 3,
-"w": [
-"“Social influence” belongs to a different idea: Social influence refers to the process by which individuals change their behavior to meet the demands of a social environment. This theory can be used to describe the effects of hypnosis.",
-"“Social control” belongs to a different idea: Social control is the exertion of power by a group, institution, society to ensure that the behavior of individuals conforms to particular norms.",
-"“fad” belongs to a different idea: A fad is a type of collective behavior in which a group of people enthusiastically follow an impulse for a finite period",
-"Correct. Mass hysteria is a type of collective behavior that transmits illusions of threats, whether real or imaginary, through a population in society as a result of rumors and fear. Mass hysteria: Diffuse collective mass behavior. - Potentially destructive or threatening event → Widespread, highly emotional fear → Panic, mass movement, attempt to escape from perceived danger - Considered a psychiatric disorder Khan Academy Link"
-],
-"h": [
-"Topic: Socialization",
-"The answer has 2 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ (... organizations) have voluntary membership based on shared goals and interests.",
-"c": [
-"Social control",
-"Normative organizations",
-"Collective behavior",
-"Recency bias"
-],
-"a": 1,
-"w": [
-"“Social control” belongs to a different idea: Social control is the exertion of power by a group, institution, society to ensure that the behavior of individuals conforms to particular norms.",
-"Correct. Normative organizations have voluntary membership based on shared goals and interests. Strive to achieve a worthwhile goal Example: volunteer at soup kitchen because of belief in feeding the homeless as an essential purpose in society Khan Academy Link",
-"“Collective behavior” belongs to a different idea: Collective behavior refers to events that suddenly emerge. These events do not conform to rules or laws but instead are shaped based on the issue at hand.",
-"“Recency bias” belongs to a different idea: Recency bias is the idea that people place a lot of emphasis on your recent actions/performances."
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 2 word(s) and starts with “N”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ deviance is deviance that has no big consequences with mild reaction from others and the individual continues to behave the same way w/o feeling wrong.",
-"c": [
-"Secondary deviance",
-"Mores",
-"Primary",
 "Labeling theory"
 ],
-"a": 2,
+"a": 0,
 "w": [
-"“Secondary deviance” belongs to a different idea: Secondary deviance is deviance that has more serious consequences and has a severe negative reaction that produces a stigmatizing label that results in more deviant behavior.",
-"“Mores” belongs to a different idea: Mores govern what we think of as right vs wrong.",
-"Correct. Primary deviance is deviance that has no big consequences with mild reaction from others and the individual continues to behave the same way w/o feeling wrong. Example: If all the athletes on a team use steroids, the act of a player using steroids is not labeled as deviant, and his actions go unnoticed.",
-"“Labeling theory” belongs to a different idea: Labeling theory proposes deviance is socially constructed through reaction instead of action. According to this theory, no behavior is inherently deviant on its own."
+"Why it's correct: Differential association: deviance is learned through interactions and relationships with others who model and reward it ('monkey see, monkey do', per Khan). Labeling theory: deviance results from being labeled. Strain theory (Merton): deviance arises when people lack legitimate means to reach culturally valued goals.",
+"That's about deviance's social function, not individual learning.",
+"Strain involves blocked legitimate means to success.",
+"Labeling would require a deviant label to shape his identity."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Learned from associates.",
+"Peer models."
 ]
 },
 {
-"t": "Socialization",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the idea that first impression is more important than later data.",
+"t": "Deviance",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Merton's strain theory predicts that a person who accepts the goal of wealth but lacks legitimate means will most likely turn to:",
 "c": [
-"Secondary deviance",
-"Primacy bias",
-"Social control",
-"Recency bias"
+"Conformity",
+"Ritualism",
+"Retreatism",
+"Innovation"
+],
+"a": 3,
+"w": [
+"Conformists use legitimate means.",
+"Ritualists abandon the goal but keep following the rules.",
+"Retreatists reject both goals and means.",
+"Why it's correct: Merton's adaptations: conformity (accepts goals and means), innovation (accepts goals, rejects means, e.g., theft), ritualism (rejects goals, follows the rules), retreatism (rejects both) and rebellion (replaces both). Khan: a lack of equal opportunity increases the use of illegal means to achieve success."
+],
+"h": [
+"Same goal, new means.",
+"Blocked opportunity."
+]
+},
+{
+"t": "Deviance",
+"s": "Kaplan + Anki deck + Khan Academy (MCAT Foundation 7)",
+"q": "A teen shoplifts once (primary deviance), is labeled a 'thief', and comes to see herself that way, committing more theft. This progression is explained by:",
+"c": [
+"Strain theory",
+"Labeling theory (secondary deviance)",
+"Differential association (learning from peers)",
+"Social facilitation"
 ],
 "a": 1,
 "w": [
-"“Secondary deviance” belongs to a different idea: Secondary deviance is deviance that has more serious consequences and has a severe negative reaction that produces a stigmatizing label that results in more deviant behavior.",
-"Correct. Primacy bias is the idea that first impression is more important than later data. Example: You are a soccer player and have a great first game where you win 10-0 and score all the goals. However, for the rest of the season you are just average. The primacy bias states that people will remember you as being better than you are by virtue of that exceptional first game they witnessed. That impression is now stuck with them.",
-"“Social control” belongs to a different idea: Social control is the exertion of power by a group, institution, society to ensure that the behavior of individuals conforms to particular norms.",
-"“Recency bias” belongs to a different idea: Recency bias is the idea that people place a lot of emphasis on your recent actions/performances."
+"Blocked goals aren't the issue here.",
+"Why it's correct: Labeling theory: being labeled deviant can lead a person to internalize the label and engage in further 'secondary deviance'. Primary deviance has little effect on self-concept. This connects to stigma and self-fulfilling prophecy.",
+"No deviant peers taught her the behavior.",
+"That's unrelated to deviance."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 2 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Label → identity.",
+"Secondary deviance."
 ]
 },
 {
-"t": "Group Processes and Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the exertion of power by a group, institution, society to ensure that the behavior of individuals conforms to particular norms.",
+"t": "Collective behavior",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "After the 2001 anthrax letters, thousands of false anthrax alarms occurred even though there was no real exposure. This is an example of:",
 "c": [
-"Group Polarization",
-"Normative social influence",
-"Social control",
-"Informational social influence"
+"A fad",
+"A riot",
+"Mass hysteria",
+"A social movement"
 ],
 "a": 2,
 "w": [
-"“Group Polarization” belongs to a different idea: Group Polarization is the tendency towards making more extreme decisions when in a group setting.",
-"“Normative social influence” belongs to a different idea: Normative social influence is where a person conforms with a group in order to be liked and accepted by them.",
-"Correct. Social control is the exertion of power by a group, institution, society to ensure that the behavior of individuals conforms to particular norms. Examples might be religious texts to enforce moral standards, law enforcement to enforce laws, or stigmatization of undesirable behaviors.",
-"“Informational social influence” belongs to a different idea: Informational social influence is where a person conforms to a group in order to gain knowledge, or because they believe that someone else is 'right'."
+"Fads are trivial enthusiasms, not widespread fear.",
+"No violent crowd action is described.",
+"Why it's correct: Collective behavior is spontaneous, time-limited and often violates norms: fads (short-lived enthusiasms, like the Ice Bucket Challenge), mass hysteria (widespread, contagious fear or illness without a real cause, such as the 2,000+ false anthrax alarms) and riots (crowd violence). Khan notes these behaviors are typically time-limited.",
+"Movements are organized and long-term."
 ],
 "h": [
-"Topic: Group Processes and Behavior",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Contagious fear.",
+"No real threat."
+]
+},
+{
+"t": "Attitudes",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "'I love yoga (A) because I believe it helps me relax (C), so I go to class every week (B).' Which component is 'I love yoga'?",
+"c": [
+"Affective",
+"Cognitive",
+"Behavioral",
+"Normative"
+],
+"a": 0,
+"w": [
+"Why it's correct: The ABC model of attitudes: Affective (feelings/emotions), Behavioral (actions or intentions), Cognitive (beliefs/thoughts). 'Love' is a feeling (Khan's yoga sentence).",
+"Beliefs ('it helps me relax') are cognitive.",
+"Going to class weekly is behavioral.",
+"Norms aren't one of the three ABC components."
+],
+"h": [
+"Feeling word.",
+"ABC."
+]
+},
+{
+"t": "Attitude → behavior",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "According to the theory of planned behavior, intentions are shaped by attitudes, subjective norms and:",
+"c": [
+"The foot-in-the-door effect",
+"Perceived behavioral control",
+"Reciprocal determinism",
+"Cognitive dissonance"
+],
+"a": 1,
+"w": [
+"That's a compliance technique.",
+"Why it's correct: Ajzen's theory of planned behavior: attitude toward the behavior + subjective norms (what important others think) + perceived behavioral control (how easy it seems; e.g., also working 40 hours makes studying harder) → intention → behavior. The prototype-willingness model explains reactive, often risky behavior (especially in adolescents) driven by social images rather than planning.",
+"That's Bandura's model of person, behavior and environment.",
+"Dissonance is a consequence of inconsistency, not a TPB predictor."
+],
+"h": [
+"Three predictors of intention.",
+"How easy does it feel?"
+]
+},
+{
+"t": "Behavior → attitude",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Agreeing to sign a small petition makes someone more likely to later volunteer for the cause. This is:",
+"c": [
+"The mere-exposure effect on preferences",
+"The door-in-the-face technique",
+"Low-balling",
+"The foot-in-the-door phenomenon"
+],
+"a": 3,
+"w": [
+"That's liking through familiarity.",
+"That starts with a LARGE request.",
+"Low-balling changes the terms after agreement.",
+"Why it's correct: A small initial commitment increases compliance with a larger later request, partly because people adjust their self-image and attitudes to match their behavior. Other ways behavior shapes attitudes: role-playing (stepping into roles like parent or guard) and public declarations. The opposite technique is door-in-the-face (large request first, then smaller)."
+],
+"h": [
+"Small then large.",
+"Commitment."
+]
+},
+{
+"t": "Persuasion",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Under the elaboration likelihood model, a tired, distracted viewer is most persuaded by an ad's attractive spokesperson. Which route is this, and how long-lasting is the change?",
+"c": [
+"Peripheral route; permanent change",
+"Peripheral route; weaker, less durable change",
+"Central route; weaker change",
+"Central route; strong and long-lasting change"
+],
+"a": 1,
+"w": [
+"Peripheral changes tend to be fragile.",
+"Why it's correct: ELM: high motivation and ability → central route (thoughtful evaluation of arguments; durable change). Low motivation or ability (tired, distracted) → peripheral route (superficial cues like attractiveness, number of arguments; temporary change). Persuasion depends on message, source and target characteristics (Khan).",
+"A distracted viewer isn't using the central route.",
+"The central route requires careful processing of arguments."
+],
+"h": [
+"Superficial cues.",
+"Low ability/motivation."
+]
+},
+{
+"t": "Control",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Shoppers choosing a chocolate from 30 options were LESS satisfied than those choosing from 6. This illustrates:",
+"c": [
+"Cognitive dissonance",
+"Learned helplessness",
+"The tyranny (paradox) of choice",
+"The mere-exposure effect on preferences"
+],
+"a": 2,
+"w": [
+"Dissonance arises from conflicting cognitions.",
+"That results from uncontrollable negative events.",
+"Why it's correct: Too many options increase decision difficulty, regret and dissatisfaction (Iyengar's studies; Khan cites 30 vs 6 chocolates). In contrast, a modest increase in perceived control generally improves well-being (e.g., nursing-home residents caring for a plant).",
+"That's liking through familiarity."
+],
+"h": [
+"More options, less satisfaction.",
+"30 vs 6."
 ]
 }
 ]

@@ -2,7 +2,8 @@ window.CHAPTER_DATA=window.CHAPTER_DATA||{};
 window.CHAPTER_DATA["psych-soc-09"]={
 "P": {
 "P1": "Dr. Patel is a surgeon, mother, daughter and member of a mosque board. A hospital emergency keeps her from her son's school play, and the board wants weekly meetings on top of her surgical schedule. At work she acts calm and confident with patients, then vents frustrations with colleagues in the staff lounge.",
-"P2": "In the Strange Situation, a mother and her 1-year-old enter a playroom, a stranger joins, the mother leaves and returns twice. Infant A explores, is upset when the mother leaves and is comforted on her return. Infant B shows little distress and ignores the mother on return. Infant C is very distressed, clings, and both seeks and resists the mother on return. Infant D shows confused, contradictory behaviors such as freezing."
+"P2": "In the Strange Situation, a mother and her 1-year-old enter a playroom, a stranger joins, the mother leaves and returns twice. Infant A explores, is upset when the mother leaves and is comforted on her return. Infant B shows little distress and ignores the mother on return. Infant C is very distressed, clings, and both seeks and resists the mother on return. Infant D shows confused, contradictory behaviors such as freezing.",
+"K1": "Researchers place infant monkeys with two artificial 'mothers': a bare wire figure holding a milk bottle and a soft cloth-covered figure with no food. In a separate human study, 1-year-olds are observed in an unfamiliar playroom as their mother leaves and returns. Infant A explores freely, gets upset when Mom leaves, and is comforted on her return. Infant B barely reacts to Mom's leaving or return. Infant C is extremely distressed and alternately clings to and pushes away Mom when she returns."
 },
 "Q": [
 {
@@ -207,7 +208,7 @@ window.CHAPTER_DATA["psych-soc-09"]={
 "c": [
 "Aggression has no biological basis",
 "The amygdala activates; the prefrontal cortex inhibits",
-"The prefrontal cortex drives aggression",
+"The prefrontal cortex drives aggressive impulses",
 "Testosterone lowers aggression"
 ],
 "a": 1,
@@ -254,7 +255,7 @@ window.CHAPTER_DATA["psych-soc-09"]={
 "q": "Which pairing of social support type is correct?",
 "c": [
 "Emotional support: listening and empathy",
-"Informational support: a hug",
+"Informational support: a hug and kind words",
 "Tangible support: advice only",
 "Social support worsens health"
 ],
@@ -279,7 +280,7 @@ window.CHAPTER_DATA["psych-soc-09"]={
 "c": [
 "Foraging is entirely random",
 "Animals don't communicate",
-"Polyandry: one male, many females",
+"Polyandry: one male mating with many females",
 "Optimal foraging balances energy gain vs cost"
 ],
 "a": 3,
@@ -303,7 +304,7 @@ window.CHAPTER_DATA["psych-soc-09"]={
 "c": [
 "Why animals never cooperate",
 "Why strategies depend on what others do",
-"How animals learn to play games",
+"How animals learn to play games with each other",
 "Why genes are fixed"
 ],
 "a": 1,
@@ -424,7 +425,7 @@ window.CHAPTER_DATA["psych-soc-09"]={
 "Visual, auditory, chemical and tactile signals",
 "Pheromones are visual signals",
 "Bees use pheromones only for food",
-"Animal communication is always learned"
+"Animal communication is always learned, never innate"
 ],
 "a": 0,
 "w": [
@@ -441,647 +442,489 @@ window.CHAPTER_DATA["psych-soc-09"]={
 "_fixed": 1
 },
 {
-"t": "Social Interaction",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ describes the position a person occupies in a particular setting.",
+"t": "Status",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "A man trains for years and earns a spot on the Olympic team. 'Olympian' is his:",
 "c": [
-"Polyandry",
-"Polygyny",
-"Status",
-"Monogamy"
-],
-"a": 2,
-"w": [
-"“Polyandry” belongs to a different idea: Polyandry is the mating system that describes one female with multiple males.",
-"“Polygyny” belongs to a different idea: Polygyny is the mating system that describes one male with multiple females.",
-"Correct. Status describes the position a person occupies in a particular setting. Social StatusesASCRIBEDACHEIVEDDaughterFriendSisterWorkerFemaleStudent17 years oldTeam leaderAfrican AmericanClassmate Khan Academy Link",
-"“Monogamy” belongs to a different idea: Monogamy describes exclusive mating relationships."
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Stratification",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... status) is a position in a social group that one is born into or has no control over.",
-"c": [
-"Reference group",
-"Achieved status",
-"Master status",
-"Ascribed status"
+"Master status by definition",
+"A role",
+"Ascribed status",
+"Achieved status"
 ],
 "a": 3,
 "w": [
-"“Reference group” belongs to a different idea: Reference group is the group you compare yourself to.",
-"“Achieved status” belongs to a different idea: Achieved status is a position in a social group that one earns based on merit or one's choices.",
-"“Master status” belongs to a different idea: Master status is the social position that is the primary identifying characteristic of an individual.",
-"Correct. Ascribed status is a position in a social group that one is born into or has no control over. Society assigns labels regardless of personal traits or talents, such as elderly, white male, or black female. Khan Academy Link"
+"Being an Olympian could become a master status, but the key point is that it was earned.",
+"A role is the set of expected behaviors attached to a status.",
+"Ascribed status isn't earned; it's assigned at birth or involuntarily.",
+"Why it's correct: Achieved status is earned through effort and choices (Khan's Olympian example). Ascribed status is assigned involuntarily (race, sex, family of birth). A master status dominates how others see a person and can overshadow other statuses (e.g., 'convict', 'cancer patient')."
 ],
 "h": [
-"Topic: Social Stratification",
-"The answer has 2 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
+"Earned vs assigned.",
+"Keyword: earned."
 ]
 },
 {
-"t": "Social Stratification",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... status) is a position in a social group that one earns based on merit or one's choices.",
+"t": "Roles",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "A student is pulled between attending lectures, completing labs and studying for exams, all as part of being a student. This is:",
 "c": [
 "Master status",
-"Reference group",
-"Achieved status",
-"Ascribed status"
-],
-"a": 2,
-"w": [
-"“Master status” belongs to a different idea: Master status is the social position that is the primary identifying characteristic of an individual.",
-"“Reference group” belongs to a different idea: Reference group is the group you compare yourself to.",
-"Correct. Achieved status is a position in a social group that one earns based on merit or one's choices. Examples: Husband / Wife Football player Parent / Child Actors etc Khan Academy Link",
-"“Ascribed status” belongs to a different idea: Ascribed status is a position in a social group that one is born into or has no control over."
-],
-"h": [
-"Topic: Social Stratification",
-"The answer has 2 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the term used to describe difficulty managing multiple roles.",
-"c": [
-"Role conflict",
-"difficulty managing just one role",
-"Social capital",
-"Role strain"
-],
-"a": 0,
-"w": [
-"Correct. Role conflict is the term used to describe difficulty managing multiple roles. Role strain: trouble in meeting expectations of the role (an athlete has to perform well while not making rest of his team look weak) - Role conflict: Difficulty fulfilling multiple roles simultaneously (A student has to study as well as work part time to sustain their studies) Khan Academy Link",
-"“difficulty managing just one role” belongs to a different idea: Role strain is the term used to describe difficulty managing just one role.",
-"“Social capital” belongs to a different idea: Social capital is a term used to describe the benefits provided by social networks or the investment people make in their society in return for rewards.",
-"“Role strain” belongs to a different idea: Role strain is the term used to describe difficulty managing just one role."
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 2 word(s) and starts with “R”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Role conflict is the term used to describe _____.",
-"c": [
+"Role exit",
 "Role strain",
-"difficulty managing multiple roles",
-"the use of words",
-"difficulty managing just one role"
-],
-"a": 1,
-"w": [
-"“Role strain” belongs to a different idea: Role strain is the term used to describe difficulty managing just one role.",
-"Correct. Role conflict is the term used to describe difficulty managing multiple roles. Role strain: trouble in meeting expectations of the role (an athlete has to perform well while not making rest of his team look weak) - Role conflict: Difficulty fulfilling multiple roles simultaneously (A student has to study as well as work part time to sustain their studies) Khan Academy Link",
-"“the use of words” belongs to a different idea: Nonverbal communication is through means other than the use of words.",
-"“difficulty managing just one role” belongs to a different idea: Role strain is the term used to describe difficulty managing just one role."
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 4 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: A/an _____ is made up of two or more people with similar characteristics that share a sense of unity.",
-"c": [
-"dramaturgical approach",
-"belonging",
-"mere-exposure effect",
-"social group"
-],
-"a": 3,
-"w": [
-"“dramaturgical approach” belongs to a different idea: The dramaturgical approach to social interaction is when people create images of themselves in the same way that actors perform a role in front of an audience.",
-"“belonging” belongs to a different idea: Network support represents a sense of belonging to a person, group, or community.",
-"“mere-exposure effect” belongs to a different idea: The mere-exposure effect is a psychological phenomenon by which people tend to develop a preference for things merely because they are familiar with them.",
-"Correct. A/an social group is made up of two or more people with similar characteristics that share a sense of unity. Members interact regularly through communication - Each member assumes a specific set of status and roles - Certian rules / orderly procedures are agreed upon - Members of group feel sense of identity YouTube Link"
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the group you compete with or oppose.",
-"c": [
-"In-group",
-"Scapegoating",
-"Out-group",
-"Reference group"
-],
-"a": 2,
-"w": [
-"“In-group” belongs to a different idea: In-group is the group you are a member of based on affiliation.",
-"“Scapegoating” belongs to a different idea: Scapegoating is the practice of singling out a person or group for unmerited blame and consequent negative treatment.",
-"Correct. Out-group is the group you compete with or oppose. Khan Academy Link",
-"“Reference group” belongs to a different idea: Reference group is the group you compare yourself to."
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 1 word(s) and starts with “O”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: A/an _____ is an observable pattern of social relationships between individuals or groups.",
-"c": [
-"emotional bond",
-"social network",
-"social group",
-"exclusive mating relationships"
-],
-"a": 1,
-"w": [
-"“emotional bond” belongs to a different idea: Social attachment is a/an emotional bond to another person.",
-"Correct. A/an social network is an observable pattern of social relationships between individuals or groups. Social network: A web of direct or indirect ties connecting a person to people who influnece the person's behaviour Examples: You with your frineds, parents, teachers, colleagues, etc constitute your social network Zigomitros Athanasios - Thor4bp, CC BY-SA 3.0, via Wikimedia Commons Khan Academy Link",
-"“social group” belongs to a different idea: A/an social group is made up of two or more people with similar characteristics that share a sense of unity.",
-"“exclusive mating relationships” belongs to a different idea: Monogamy describes exclusive mating relationships."
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ refers to the maintenance of a public image, through various strategies.",
-"c": [
-"Impression management",
-"Role performance",
-"Evolutionary game theory",
-"Weak ties"
-],
-"a": 0,
-"w": [
-"Correct. Impression management refers to the maintenance of a public image, through various strategies. Some strategies: - Flattery - Boasting - Managing appearances - Ingratiation - Aligning actions - Alter-casting Impression management consists of a person influencing another person's interpretation of things by controlling the information they receive Khan Academy Link",
-"“Role performance” belongs to a different idea: Role performance refers to carrying out behaviors that are characteristic of a certain role.",
-"“Evolutionary game theory” belongs to a different idea: Evolutionary game theory is the application of game theory to evolving populations in biology. It defines a framework of contests, strategies, and analytics into which Darwinian competition can be modeled.",
-"“Weak ties” belongs to a different idea: Weak ties are loose connections between individuals, such as an acquaintance, coworker, etc."
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 2 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Verbal communication is through _____.",
-"c": [
-"one female with multiple males",
-"one male with multiple females",
-"the use of words",
-"spoken, written, or signed words"
-],
-"a": 3,
-"w": [
-"“one female with multiple males” belongs to a different idea: Polyandry is the mating system that describes one female with multiple males.",
-"“one male with multiple females” belongs to a different idea: Polygyny is the mating system that describes one male with multiple females.",
-"“the use of words” belongs to a different idea: Nonverbal communication is through means other than the use of words.",
-"Correct. Verbal communication is through spoken, written, or signed words. How we communicate: - Verbal: Words (What we say) 7% - Para-verbal: Tone (How we say) 38% - Non-verbal: Experssions (What we show) 55% Khan Academy Link"
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 5 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Animals use body language, facial expressions, visual displays, scents, and vocalizations to _____.",
-"c": [
-"communicate",
-"tangible/instrumental",
-"reciprocal",
-"reinforcement-modeling"
-],
-"a": 0,
-"w": [
-"Correct. Animals use body language, facial expressions, visual displays, scents, and vocalizations to communicate. Takes place not only between nonhuman animals, but between humans and other animals as well AnimalBody LanguageFacial ExpressionsVisual DisplaysScentsVocalizationsDogsTail wagging, crouching, rolling overRaised eyebrows, relaxed or tense mouthPlay bow, jumping, lungingScent marking with urineBarking, growling, whimperingPeacocksFeather display, raising crestExpanding colorful tail feathersDancing, struttingN/ALoud,…",
-"“tangible/instrumental” belongs to a different idea: Financial support, material goods, or services are all examples of tangible/instrumental support.",
-"“reciprocal” belongs to a different idea: Altruism performed among non-relatives and later repaid is called reciprocal altruism.",
-"“reinforcement-modeling” belongs to a different idea: An example of reinforcement-modeling is when a child throws a tantrum and a mother gives in and gives the child what he wants. This makes the child more likely to throw tantrums in the future."
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 1 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Social attachment is a/an _____ to another person.",
-"c": [
-"social network",
-"emotional bond",
-"strong",
-"useful information"
-],
-"a": 1,
-"w": [
-"“social network” belongs to a different idea: A/an social network is an observable pattern of social relationships between individuals or groups.",
-"Correct. Social attachment is a/an emotional bond to another person. Usually refers to the bond between a child and caregiver Secure attachment - Greets parents with positive emotions Ambivalent attachment - Wary of strangers Avoidant attachment - May avoid parents Disordered attachment - Confusion or apprehension YouTube Link",
-"“strong” belongs to a different idea: Secure attachment is when a child shows a strong preference for the caregiver compared to strangers.",
-"“useful information” belongs to a different idea: Informational support is providing useful information to a person."
-],
-"h": [
-"Topic: Social Behavior",
-"The answer has 2 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Secure attachment is when a child shows a _____ preference for the caregiver compared to strangers.",
-"c": [
-"Avoidant attachment",
-"no",
-"Disorganized attachment",
-"strong"
-],
-"a": 3,
-"w": [
-"“Avoidant attachment” belongs to a different idea: Avoidant attachment is when a child shows no preference for the caregiver compared to strangers.",
-"“no” belongs to a different idea: Avoidant attachment is when a child shows no preference for the caregiver compared to strangers.",
-"“Disorganized attachment” belongs to a different idea: Disorganized attachment is when the child shows no clear pattern of behavior in response to the caregiver’s absence or presence.",
-"Correct. Secure attachment is when a child shows a strong preference for the caregiver compared to strangers. Requires a consistent caregiver Secure attachment - Greets parents with positive emotions Ambivalent attachment - Wary of strangers Avoidant attachment - May avoid parents Disordered attachment - Confusion or apprehension YouTube Link"
-],
-"h": [
-"Topic: Social Behavior",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (What type of attachment) is when a child shows no preference for the caregiver compared to strangers.",
-"c": [
-"strong",
-"Secure attachment",
-"Avoidant attachment",
-"Disorganized attachment"
-],
-"a": 2,
-"w": [
-"“strong” belongs to a different idea: Secure attachment is when a child shows a strong preference for the caregiver compared to strangers.",
-"“Secure attachment” belongs to a different idea: Secure attachment is when a child shows a strong preference for the caregiver compared to strangers.",
-"Correct. Avoidant attachment is when a child shows no preference for the caregiver compared to strangers. It occurs when a caregiver has little or no response to a distressed child. A type of insecure attachment. Secure attachment: Greets parents with positive emotions Ambivalent attachment: Wary of strangers Avoidant attachment: May avoid parents Disordered attachment: Confusion or apprehension YouTube Link",
-"“Disorganized attachment” belongs to a different idea: Disorganized attachment is when the child shows no clear pattern of behavior in response to the caregiver’s absence or presence."
-],
-"h": [
-"Topic: Social Behavior",
-"The answer has 2 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Behavior",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ (... support) is the perception or reality that one is cared for by a social network.",
-"c": [
-"Social support",
-"Companionship support",
-"Material support",
-"Informational support"
-],
-"a": 0,
-"w": [
-"Correct. Social support is the perception or reality that one is cared for by a social network. Social SupportInformationEmotionTangibleAppraisalPerson is given informationPerson is given warmth and carePerson is given tangible support, like food or financial helpPerson is helped to realistically appraise the stressor Khan Academy Link",
-"“Companionship support” belongs to a different idea: Companionship support is the type of interpersonal support that gives someone a sense of social belonging.",
-"“Material support” belongs to a different idea: Material support is providing physical or monetary support.",
-"“Informational support” belongs to a different idea: Informational support is providing useful information to a person."
-],
-"h": [
-"Topic: Social Behavior",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Behavior",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ (... support) is listening to, affirming, and empathizing with someone’s feelings.",
-"c": [
-"Companionship support",
-"Emotional support",
-"Material support",
-"Informational support"
-],
-"a": 1,
-"w": [
-"“Companionship support” belongs to a different idea: Companionship support is the type of interpersonal support that gives someone a sense of social belonging.",
-"Correct. Emotional support is listening to, affirming, and empathizing with someone’s feelings. Pity: I acknowledge your suffering - Sympathy: I care about your suffering - Empathy: I feel your suffering - Compassion: I want to relieve your suffering Khan Academy Link",
-"“Material support” belongs to a different idea: Material support is providing physical or monetary support.",
-"“Informational support” belongs to a different idea: Informational support is providing useful information to a person."
-],
-"h": [
-"Topic: Social Behavior",
-"The answer has 2 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Behavior",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ (... support) affirms the qualities and skills of the person.",
-"c": [
-"Informational support",
-"Companionship support",
-"Material support",
-"Esteem support"
-],
-"a": 3,
-"w": [
-"“Informational support” belongs to a different idea: Informational support is providing useful information to a person.",
-"“Companionship support” belongs to a different idea: Companionship support is the type of interpersonal support that gives someone a sense of social belonging.",
-"“Material support” belongs to a different idea: Material support is providing physical or monetary support.",
-"Correct. Esteem support affirms the qualities and skills of the person. Khan Academy Link"
-],
-"h": [
-"Topic: Social Behavior",
-"The answer has 2 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Behavior",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ (Mating system) is when one member of a sex has multiple serious relationships with members of the opposite sex.",
-"c": [
-"Monogamy",
-"Polyandry",
-"Polygamy",
-"Random mating"
-],
-"a": 2,
-"w": [
-"“Monogamy” belongs to a different idea: Monogamy describes exclusive mating relationships.",
-"“Polyandry” belongs to a different idea: Polyandry is the mating system that describes one female with multiple males.",
-"Correct. Polygamy is when one member of a sex has multiple serious relationships with members of the opposite sex. Promiscuity: Many x many Polygamy: Many x one - Polygyny: 1 male x many females - Polyandry: 1 female x many males Monogamy: one x one YouTube Link",
-"“Random mating” belongs to a different idea: Random mating describes an ideal situation in which all individuals of one sex are equally potential partners of all members of the opposite sex"
-],
-"h": [
-"Topic: Social Behavior",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Behavior",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Promiscuity is the mating system that is characterized by _____.",
-"c": [
-"no exclusivity",
-"reciprocal altruism",
-"exclusive mating relationships",
-"Assortative mating"
-],
-"a": 0,
-"w": [
-"Correct. Promiscuity is the mating system that is characterized by no exclusivity. Promiscuity: Many x many Polygamy: Many x one - Polygyny: 1 male x many females - Polyandry: 1 female x many males Monogamy: one x one YouTube Link",
-"“reciprocal altruism” belongs to a different idea: Charities send out small gifts. By helping you out now, they hope you respond by giving them a larger gift in the future. This is an example of reciprocal altruism.",
-"“exclusive mating relationships” belongs to a different idea: Monogamy describes exclusive mating relationships.",
-"“Assortative mating” belongs to a different idea: Assortative mating is when individuals with similar phenotypes mate with one another more or less frequently than would be expected under a random mating pattern."
-],
-"h": [
-"Topic: Social Behavior",
-"The answer has 2 word(s) and starts with “N”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the practice of developing and maintaining relationships that form social networks willing to help each other.",
-"c": [
-"Social support",
-"Social attachment",
-"Interpersonal attraction",
-"Social capital"
-],
-"a": 3,
-"w": [
-"“Social support” belongs to a different idea: Social support is the perception or reality that one is cared for by a social network.",
-"“Social attachment” belongs to a different idea: Social attachment is a/an emotional bond to another person.",
-"“Interpersonal attraction” belongs to a different idea: Interpersonal attraction is the positive feelings and attitudes between people which leads to the development of platonic or romantic relationships.",
-"Correct. Social capital is the practice of developing and maintaining relationships that form social networks willing to help each other. Three types of social capital: 1. Bonding social capital (e.g. within families or ethnic groups) 2. Bridging social capital (e.g. across ethnic groups) 3. Linking social capital (e.g. between different social classes) Khan Academy Link"
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the evolutionary strategy that favors the reproductive success of an animal's relatives, even at a cost to that animal's own survival.",
-"c": [
-"Strong ties",
-"Weak ties",
-"Kin selection",
-"Altruism"
-],
-"a": 2,
-"w": [
-"“Strong ties” belongs to a different idea: Strong ties refer to solid connections between an individual and family, or close friends.",
-"“Weak ties” belongs to a different idea: Weak ties are loose connections between individuals, such as an acquaintance, coworker, etc.",
-"Correct. Kin selection is the evolutionary strategy that favors the reproductive success of an animal's relatives, even at a cost to that animal's own survival. Animals more likely to behave altruistically towards relatives than to unrelated members of same species. Khan Academy Link",
-"“Altruism” belongs to a different idea: Altruism is the belief that the well-being of others is equally, if not more, important than the well-being or survival of the self."
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 2 word(s) and starts with “K”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: A _____ (... organization) is an organization that offers a monetary reward or other financial benefit to its members.",
-"c": [
-"tangible/instrumental",
-"utilitarian organization",
-"coercive organization",
-"reciprocal altruism"
-],
-"a": 1,
-"w": [
-"“tangible/instrumental” belongs to a different idea: Financial support, material goods, or services are all examples of tangible/instrumental support.",
-"Correct. A utilitarian organization is an organization that offers a monetary reward or other financial benefit to its members. Most common example is when people join a company and work for them in order to recieve material capital Khan Academy Link",
-"“coercive organization” belongs to a different idea: A prison is an example of a coercive organization, which maintains control through force.",
-"“reciprocal altruism” belongs to a different idea: Charities send out small gifts. By helping you out now, they hope you respond by giving them a larger gift in the future. This is an example of reciprocal altruism."
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 2 word(s) and starts with “U”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Behavior",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Young babies are happy to be passed around, but then around 8 months _____ sets in.",
-"c": [
-"coercive organization",
-"reciprocal altruism",
-"stranger anxiety",
-"utilitarian organization"
-],
-"a": 2,
-"w": [
-"“coercive organization” belongs to a different idea: A prison is an example of a coercive organization, which maintains control through force.",
-"“reciprocal altruism” belongs to a different idea: Charities send out small gifts. By helping you out now, they hope you respond by giving them a larger gift in the future. This is an example of reciprocal altruism.",
-"Correct. Young babies are happy to be passed around, but then around 8 months stranger anxiety sets in.",
-"“utilitarian organization” belongs to a different idea: A utilitarian organization is an organization that offers a monetary reward or other financial benefit to its members."
-],
-"h": [
-"Topic: Social Behavior",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Behavior",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: An example of _____ (... modeling) is when a child throws a tantrum and a mother gives in and gives the child what he wants. This makes the child more likely to throw tantrums in the future.",
-"c": [
-"no",
-"reciprocal altruism",
-"strong",
-"reinforcement-modeling"
-],
-"a": 3,
-"w": [
-"“no” belongs to a different idea: Avoidant attachment is when a child shows no preference for the caregiver compared to strangers.",
-"“reciprocal altruism” belongs to a different idea: Charities send out small gifts. By helping you out now, they hope you respond by giving them a larger gift in the future. This is an example of reciprocal altruism.",
-"“strong” belongs to a different idea: Secure attachment is when a child shows a strong preference for the caregiver compared to strangers.",
-"Correct. An example of reinforcement-modeling is when a child throws a tantrum and a mother gives in and gives the child what he wants. This makes the child more likely to throw tantrums in the future."
-],
-"h": [
-"Topic: Social Behavior",
-"The answer has 1 word(s) and starts with “R”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Interacting with Others",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ refer to solid connections between an individual and family, or close friends.",
-"c": [
-"Strong ties",
-"Front stage",
-"Weak ties",
-"Ascribed status"
-],
-"a": 0,
-"w": [
-"Correct. Strong ties refer to solid connections between an individual and family, or close friends. This is contrasted by weak ties, which are looser connections between acquaintances, coworkers, etc. .0, via Wikimedia",
-"“Front stage” belongs to a different idea: Watching baseball with friends despite not liking baseball is what stage of dramaturgy? Front stage",
-"“Weak ties” belongs to a different idea: Weak ties are loose connections between individuals, such as an acquaintance, coworker, etc.",
-"“Ascribed status” belongs to a different idea: Prince of royal family Ascribed status"
-],
-"h": [
-"Topic: Interacting with Others",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Interacting with Others",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ are loose connections between individuals, such as an acquaintance, coworker, etc.",
-"c": [
-"Game theory",
-"Weak ties",
-"Strong ties",
-"In-group favouritism"
-],
-"a": 1,
-"w": [
-"“Game theory” belongs to a different idea: Game theory attempts to explain decision making between individuals as if they are participating in a game.",
-"Correct. Weak ties are loose connections between individuals, such as an acquaintance, coworker, etc. This is contrasted by strong ties, which are stronger connections such as between an individual and family or close friends. .0, via Wikimedia",
-"“Strong ties” belongs to a different idea: Strong ties refer to solid connections between an individual and family, or close friends.",
-"“In-group favouritism” belongs to a different idea: In-group favouritism is when we are friendly/favour people in our \"in\" group but are neutral to \"out\" group individuals."
-],
-"h": [
-"Topic: Interacting with Others",
-"The answer has 2 word(s) and starts with “W”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Interacting with Others",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ organizations have explicit policies and roles, put in place to effectively achieve its goals.",
-"c": [
-"Formal",
-"Role set",
-"McDonaldization",
 "Role conflict"
 ],
-"a": 0,
+"a": 2,
 "w": [
-"Correct. Formal organizations have explicit policies and roles, put in place to effectively achieve its goals. This is in contrast to informal organizations, which have a looser structure and without necessarily clearly defined roles or rules. E.g. a hospital would be a formal organization. A neighborhood children's playgroup would be an informal organization.",
-"“Role set” belongs to a different idea: Role set is a set of all roles that are associated with one status.",
-"“McDonaldization” belongs to a different idea: McDonaldization of society is a phenomenon that occurs when society, its institutions, and its organizations are adapted to have the same characteristics that are found in fast food chains. These include efficiency, calculability, predictability and standardization and control",
-"“Role conflict” belongs to a different idea: Role conflict is the term used to describe difficulty managing multiple roles."
+"That's a dominant status, not role tension.",
+"Role exit is disengaging from a role.",
+"Why it's correct: Role strain = tension among the demands of ONE status (student). Role conflict = tension between the roles of DIFFERENT statuses (Khan's man torn between his statuses as husband and friend). Role exit = leaving a role and adapting to a new identity.",
+"Role conflict involves multiple different statuses."
 ],
 "h": [
-"Topic: Interacting with Others",
-"The answer has 1 word(s) and starts with “F”",
-"Re-read the full card in the explanation after answering."
+"One status, many demands.",
+"Within vs between."
 ]
 },
 {
-"t": "Interacting with Others",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ refers to the specialization of tasks in society, in which individuals focus on a particular area of expertise.",
+"t": "Groups",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "A bride's family and closest friends are primary groups. Which is a secondary group at the wedding?",
 "c": [
-"Social psychology",
-"Division of labor",
-"Evolutionary game theory",
-"Role performance"
+"Her parents and siblings",
+"Her spouse",
+"Her co-workers from her office",
+"Her childhood best friends"
+],
+"a": 2,
+"w": [
+"Family is a classic primary group.",
+"Spouses are part of one's primary group.",
+"Why it's correct: Primary groups: small, intimate, long-lasting relationships valued for their own sake (family, close friends). Secondary groups: larger, impersonal, task-oriented, often a means to an end (co-workers, classmates). Secondary groups can become primary over time (Khan's Statistics 101 friends).",
+"Close long-term friends are primary."
+],
+"h": [
+"Task-oriented.",
+"Means to an end."
+]
+},
+{
+"t": "Networks",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "In social network research, 'homophily' refers to:",
+"c": [
+"The tendency to form ties with similar others",
+"Ties between dissimilar people",
+"The number of connections a person has in total",
+"A fear of social rejection"
+],
+"a": 0,
+"w": [
+"Why it's correct: Homophily ('love of the same'): people connect with others similar in age, race, education, beliefs and behaviors. It shapes health behaviors: if your network eats unhealthily, you're more likely to as well (Khan's social groups article).",
+"That's heterophily.",
+"That's degree centrality.",
+"That's not homophily."
+],
+"h": [
+"Birds of a feather.",
+"Similar traits."
+]
+},
+{
+"t": "Dramaturgy",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Goffman's dramaturgical approach describes a doctor who is calm and reassuring with patients but jokes and vents with colleagues in the break room. The break room is:",
+"c": [
+"Front stage",
+"Backstage",
+"The looking-glass self",
+"A total institution"
 ],
 "a": 1,
 "w": [
-"“Social psychology” belongs to a different idea: Social psychology studies how people act, think, and feel in the context of society.",
-"Correct. Division of labor refers to the specialization of tasks in society, in which individuals focus on a particular area of expertise. Division of labor has advantages and disadvantages. It can increase efficiency, due to specialization, though can also result in exploitation of labor. Division of labor can result in societies becoming more interdependent, as individuals rely on one another to accomplish different tasks needed for survival (i.e. a lawyer may practice law, but relies on a mechanic to repair a car).",
-"“Evolutionary game theory” belongs to a different idea: Evolutionary game theory is the application of game theory to evolving populations in biology. It defines a framework of contests, strategies, and analytics into which Darwinian competition can be modeled.",
-"“Role performance” belongs to a different idea: Role performance refers to carrying out behaviors that are characteristic of a certain role."
+"Front stage is the public performance (with patients).",
+"Why it's correct: Goffman (The Presentation of Self in Everyday Life, 1956; Khan's video says 'the 1940s') compared social life to theater. On the front stage, we perform roles for an audience (calm doctor with patients). Backstage, we drop the act and relax. Impression management describes the strategies we use to control how others see us.",
+"That's Cooley's concept.",
+"That's a setting like a prison or military base."
 ],
 "h": [
-"Topic: Interacting with Others",
-"The answer has 3 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
+"Private area.",
+"Drop the act."
+]
+},
+{
+"t": "Attraction",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Women who attended a 200-person lecture course 15 times were rated more attractive than those who attended 5 times, though they never interacted with students. This illustrates:",
+"c": [
+"Reciprocal liking",
+"The halo effect",
+"The similarity effect",
+"The mere-exposure effect"
+],
+"a": 3,
+"w": [
+"There was no interaction to reciprocate.",
+"Halo involves inferring other good traits from one positive trait.",
+"Similarity requires shared traits, which weren't manipulated.",
+"Why it's correct: Repeated exposure to a novel stimulus increases liking. It contributes to the proximity effect (we befriend people we see often). Khan finds the subtlety of the effect striking, since the women never spoke with anyone."
+],
+"h": [
+"Repeated exposure.",
+"Familiarity breeds liking."
+]
+},
+{
+"t": "Attraction",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "In 'face morph' studies, which composite face did participants rate as most attractive?",
+"c": [
+"A deliberately asymmetrical face",
+"An average of 32 different faces",
+"A single unaltered face",
+"A 4-face average"
+],
+"a": 1,
+"w": [
+"Asymmetry generally reduces attractiveness.",
+"Why it's correct: Averaged faces (more symmetrical, prototypical) are rated more attractive, and the 32-face composite was preferred over 4-, 8- or 16-face averages. Symmetry and averageness may signal genetic health. Standards of attractiveness also vary across cultures and history.",
+"Composites generally beat individual faces.",
+"More faces averaged → higher rated attractiveness."
+],
+"h": [
+"Averageness.",
+"More faces averaged."
+]
+},
+{
+"t": "Attraction",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Players cooperated more with an opponent whose photo had been subtly morphed with their OWN facial features. This supports:",
+"c": [
+"The similarity effect",
+"Proximity",
+"The just-world hypothesis",
+"The mere-exposure effect"
+],
+"a": 0,
+"w": [
+"Why it's correct: We like and trust people similar to us (in appearance, attitudes, background). Khan warns that similarity can become a similarity BIAS, making us less likely to befriend people who are different.",
+"Physical closeness wasn't manipulated.",
+"That's about believing people deserve their outcomes.",
+"Participants hadn't seen the opponent repeatedly."
+],
+"h": [
+"Own features.",
+"Trust."
+]
+},
+{
+"t": "Attachment",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Passage: in Harlow's study, the infant monkeys spent most of their time with which mother, and what did this show?",
+"c": [
+"The wire mother; food is what drives attachment",
+"The wire mother; comfort is irrelevant",
+"Neither mother; monkeys don't attach",
+"The cloth mother; contact comfort drives attachment"
+],
+"a": 3,
+"w": [
+"They visited the wire mother only to feed.",
+"Comfort was the decisive factor.",
+"They strongly preferred the cloth mother.",
+"Why it's correct: Monkeys fed from the wire mother but clung to the cloth mother, especially when frightened, showing attachment depends on contact comfort, not just food (contrary to drive-reduction views of attachment)."
+],
+"h": [
+"Soft vs food.",
+"Contact comfort."
+],
+"p": "K1"
+},
+{
+"t": "Attachment",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Passage: which attachment styles do Infants A, B and C show?",
+"c": [
+"Disorganized, avoidant, secure (attached)",
+"Avoidant, secure, disorganized",
+"Secure, avoidant, ambivalent (resistant)",
+"Secure, ambivalent, avoidant"
+],
+"a": 2,
+"w": [
+"A shows the secure pattern.",
+"Infant A is the secure pattern.",
+"Why it's correct: Ainsworth's Strange Situation. Secure (~60%, per Khan): distressed when the caregiver leaves and comforted on return. Avoidant: little distress, ignores the caregiver. Ambivalent/resistant: very distressed and alternates clinging with resistance. Disorganized: inconsistent, confused behavior, linked to abuse or neglect. Parenting responsiveness shapes these styles.",
+"Infant B's indifference is avoidant; Infant C's is ambivalent."
+],
+"h": [
+"Comforted on return = secure.",
+"Ignores = avoidant."
+],
+"p": "K1"
+},
+{
+"t": "Aggression",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Which biological factor is linked to aggression, according to Khan's video?",
+"c": [
+"Estrogen rising with age",
+"Testosterone, which declines with age in men",
+"High serotonin levels",
+"Increased prefrontal cortex activity in men"
+],
+"a": 1,
+"w": [
+"That isn't the factor Khan discusses.",
+"Why it's correct: Aggression has genetic components (animals can be bred for it), involves the amygdala (fear and threat responses) and relates to testosterone (a 70-year-old man is typically less aggressive than a 17-year-old). Low serotonin and alcohol also increase it. Situational factors include online anonymity and modeling.",
+"LOW serotonin is linked to aggression.",
+"Reduced prefrontal control is linked to aggression."
+],
+"h": [
+"Hormone.",
+"Age-related decline."
+]
+},
+{
+"t": "Aggression",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Why do people often behave more aggressively online?",
+"c": [
+"Anonymity and poor modeling reduce restraint",
+"Aggression online is always punished",
+"Online interactions increase empathy and restraint",
+"The internet raises testosterone"
+],
+"a": 0,
+"w": [
+"Why it's correct: Khan: anonymity (deindividuation) and seeing others model aggressive behavior make people more likely to act aggressively online. Psychologists don't claim any single factor CAUSES aggression; biological, psychological and social factors interact.",
+"A lack of consequences contributes to the problem.",
+"Reduced face-to-face cues tend to DECREASE empathy.",
+"There's no evidence for that."
+],
+"h": [
+"Deindividuation.",
+"Modeling."
+]
+},
+{
+"t": "Altruism",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Volunteers report higher life satisfaction and lower depression. Why does this raise a philosophical question about altruism?",
+"c": [
+"Volunteering harms the volunteer's health",
+"Only animals are truly altruistic",
+"Altruism has been proven impossible",
+"If helpers benefit, is any act purely selfless?"
+],
+"a": 3,
+"w": [
+"The opposite was found.",
+"That isn't the issue raised.",
+"It's debated, not disproven.",
+"Why it's correct: Altruism is usually defined as helping with no expected reward. If helping brings benefits (good feelings, health), some argue no act is purely altruistic: the egoism vs empathy-altruism debate (Batson). Kin selection and reciprocal altruism offer evolutionary explanations."
+],
+"h": [
+"Benefit to the helper.",
+"Egoism debate."
+]
+},
+{
+"t": "Social support",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "A friend drives you to the hospital and brings groceries while you're sick. This is which type of social support?",
+"c": [
+"Emotional support",
+"Informational support (advice)",
+"Tangible (instrumental) support",
+"Esteem support"
+],
+"a": 2,
+"w": [
+"Emotional support is empathy and listening.",
+"That's advice and information.",
+"Why it's correct: Types: emotional (empathy, caring), esteem (boosting self-worth), tangible/instrumental (practical help like rides and groceries), informational (advice) and network/companionship (belonging). Support can come from family, friends, partners, pets, co-workers and clinicians, and it protects health.",
+"That builds self-worth."
+],
+"h": [
+"Practical help.",
+"Rides and groceries."
+]
+},
+{
+"t": "Organizations",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Which pairing of organization type and example is correct?",
+"c": [
+"Coercive organization: a prison",
+"Utilitarian organization: a volunteer charity",
+"Coercive organization: a book club",
+"Normative organization: a paid workplace"
+],
+"a": 0,
+"w": [
+"Why it's correct: Etzioni's types: utilitarian (members are paid, e.g., a company job), normative (members join for shared goals or values, e.g., a volunteer group or church) and coercive (involuntary membership, e.g., prison, psychiatric hospital).",
+"Charities built on shared values are normative.",
+"Book clubs are voluntary (normative).",
+"A paid job is utilitarian."
+],
+"h": [
+"Involuntary membership.",
+"Three types."
+]
+},
+{
+"t": "Bureaucracy",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "According to conflict theory, the strict division of labor in Weber's ideal bureaucracy can cause:",
+"c": [
+"More personal, flexible relationships",
+"Increased creativity and autonomy",
+"Elimination of hierarchy",
+"Worker alienation"
+],
+"a": 3,
+"w": [
+"Bureaucracy is deliberately impersonal.",
+"Rigid roles typically reduce autonomy.",
+"Hierarchy is a defining feature of bureaucracy.",
+"Why it's correct: Weber's ideal bureaucracy: division of labor, hierarchy, written rules, impersonality and merit-based employment. It's efficient but can be rigid. Khan: by separating workers from the whole product, it can increase alienation, reduce satisfaction and dampen ambition. Michels' iron law of oligarchy: power concentrates in a few. McDonaldization stresses efficiency, calculability, predictability and control."
+],
+"h": [
+"Separated from the whole task.",
+"Marxist concept."
+]
+},
+{
+"t": "Discrimination",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Housing discrimination decades ago left some neighborhoods poorer, so their schools still receive less property-tax funding today, even without current intent to discriminate. This is:",
+"c": [
+"Individual discrimination",
+"Side-effect discrimination",
+"Past-in-present discrimination",
+"Prejudice"
+],
+"a": 2,
+"w": [
+"No individual currently acts with bias.",
+"That's spillover from one institution to another at the same time.",
+"Why it's correct: Past-in-present discrimination: past intentional discrimination causes ongoing disadvantage through current neutral practices. Side-effect discrimination: discrimination in one institution produces disadvantage in another (e.g., biased hiring → lower income → worse healthcare access). Both are institutional (structural), often unintentional.",
+"Prejudice is an attitude, not a structural outcome."
+],
+"h": [
+"History shapes today.",
+"No current intent."
+]
+},
+{
+"t": "Discrimination",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "In Pager's Milwaukee audit study, matched applicants applied to 350 entry-level jobs. What did it find?",
+"c": [
+"The study used only online surveys",
+"A criminal record cut callbacks by about half or more",
+"A criminal record made no difference",
+"Applicants with records received more callbacks"
+],
+"a": 1,
+"w": [
+"It was a field audit with real applications.",
+"Why it's correct: Applicants without a prison record were 2–3 times more likely to get a callback. Audit (field) experiments reveal real-world discrimination by sending matched applicants who differ on one characteristic. The study informed a $300 million federal reentry program (Khan's discrimination article).",
+"There was a large difference.",
+"This is reversed."
+],
+"h": [
+"2–3× fewer callbacks.",
+"Audit study."
+]
+},
+{
+"t": "Emotional expression",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Cultural rules about which emotions may be shown, and when, are called:",
+"c": [
+"Impression management",
+"Folkways",
+"Universal emotions",
+"Display rules"
+],
+"a": 3,
+"w": [
+"Related, but display rules are the cultural norms themselves.",
+"Folkways are general norms, not specifically about emotion.",
+"Universality concerns the expressions themselves, not when to show them.",
+"Why it's correct: Basic emotional expressions are universal (Ekman), but display rules (culturally learned norms for when and how to express emotion) differ, e.g., masking negative emotions in front of authority in some cultures. Khan also notes narrow masculinity norms can limit men's emotional expression."
+],
+"h": [
+"Culture-specific.",
+"When to show emotion."
+]
+},
+{
+"t": "Animal behavior",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "The harmless viceroy butterfly resembles the toxic monarch, so birds avoid both. This is an example of:",
+"c": [
+"Kin selection",
+"Altruism",
+"Mimicry",
+"Aposematism of the viceroy itself"
+],
+"a": 2,
+"w": [
+"That concerns helping relatives.",
+"No helping behavior is involved.",
+"Why it's correct: Batesian mimicry: a harmless species mimics a harmful one (Khan's viceroy/monarch example). Note: viceroys are now known to be somewhat distasteful too, so this pair is also cited as Müllerian mimicry (two unpalatable species converging). Aposematic coloration (bright warning colors, e.g., poison frogs) advertises toxicity.",
+"The point is that the viceroy resembles the monarch's warning pattern."
+],
+"h": [
+"Copying a warning pattern.",
+"Resemblance."
+]
+},
+{
+"t": "Animal behavior",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "A monkey gives an alarm call that puts itself at risk but warns its relatives. Which concept explains why this behavior persists?",
+"c": [
+"Inclusive fitness (kin selection)",
+"Inbreeding depression",
+"Assortative mating",
+"Group selection for the whole species only"
+],
+"a": 0,
+"w": [
+"Why it's correct: Inclusive fitness counts an individual's own reproduction PLUS effects on relatives' reproduction (shared genes). Evolutionary game theory models such strategies without assuming conscious intent (Khan): the alarm-caller's genes survive through the kin it saves. Hamilton's rule: rB > C.",
+"That's reduced fitness from mating with relatives.",
+"That's mate choice based on similarity.",
+"Kin selection, not species-wide selection, is the standard explanation."
+],
+"h": [
+"Shared genes in relatives.",
+"Hamilton."
+]
+},
+{
+"t": "Mating",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Individuals who choose mates similar to themselves in phenotype are engaging in assortative mating. Why can mating with close relatives harm a population?",
+"c": [
+"It increases genetic diversity",
+"It increases the expression of harmful recessive alleles",
+"It removes all harmful recessive alleles immediately",
+"It has no genetic consequences"
+],
+"a": 1,
+"w": [
+"Inbreeding DECREASES diversity.",
+"Why it's correct: Inbreeding increases homozygosity, so recessive deleterious alleles are expressed more often (inbreeding depression). Assortative mating by itself (choosing similar, unrelated mates) is common and generally not harmful (Khan).",
+"It exposes them; it doesn't remove them.",
+"Inbreeding has well-documented consequences."
+],
+"h": [
+"Homozygosity.",
+"Inbreeding depression."
 ]
 }
 ]

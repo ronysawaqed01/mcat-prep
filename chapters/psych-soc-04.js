@@ -2,7 +2,9 @@ window.CHAPTER_DATA=window.CHAPTER_DATA||{};
 window.CHAPTER_DATA["psych-soc-04"]={
 "P": {
 "P1": "An EEG is recorded overnight. Early in the night, the sleeper moves from alpha waves (relaxed, eyes closed) into theta waves, then into a stage with sleep spindles and K-complexes, then into a stage dominated by large delta waves. About 90 minutes after falling asleep, the EEG suddenly looks almost like waking (fast, low-amplitude), the eyes dart under the lids, and the body's skeletal muscles are nearly paralyzed. Later in the night, delta sleep shortens and this last stage lengthens.",
-"P2": "A 5-year-old watches juice poured from a short, wide glass into a tall, thin glass and insists the tall glass has more. His 9-year-old sister says the amount is the same because nothing was added or removed, but she struggles with hypothetical questions like 'What if gravity reversed?' Their 14-year-old cousin answers such hypotheticals easily."
+"P2": "A 5-year-old watches juice poured from a short, wide glass into a tall, thin glass and insists the tall glass has more. His 9-year-old sister says the amount is the same because nothing was added or removed, but she struggles with hypothetical questions like 'What if gravity reversed?' Their 14-year-old cousin answers such hypotheticals easily.",
+"K1": "A sleep lab records a healthy 25-year-old overnight. Early in the night the EEG shows high-amplitude waves under 4 Hz and the subject is very hard to wake. Near morning, the EEG resembles wakefulness, the eyes dart rapidly, and skeletal muscles are nearly paralyzed. Between these, the lab sees bursts of 12–14 Hz activity and sharp single high-amplitude waves.",
+"K2": "Participants are told a disease will kill 600 people. Group 1 chooses between Program A ('200 people will be saved') and Program B ('a 1/3 chance that 600 will be saved, a 2/3 chance that none will be saved'). Group 2 chooses between Program C ('400 people will die') and Program D ('a 1/3 chance nobody dies, a 2/3 chance 600 die'). Most of Group 1 choose A; most of Group 2 choose D."
 },
 "Q": [
 {
@@ -86,7 +88,7 @@ window.CHAPTER_DATA["psych-soc-04"]={
 "c": [
 "Narcolepsy: inability to fall asleep",
 "Night terrors: occur during REM sleep",
-"Sleep apnea: dreaming too much at night",
+"Sleep apnea: dreaming too much during the night",
 "Narcolepsy: sudden sleep attacks and cataplexy"
 ],
 "a": 3,
@@ -417,670 +419,578 @@ window.CHAPTER_DATA["psych-soc-04"]={
 "_fixed": 1
 },
 {
-"t": "Consciousness and Sleep",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The pineal gland secretes _____ (hormone).",
+"t": "EEG & consciousness",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which pairing of EEG rhythm and state is correct?",
 "c": [
-"normal",
-"socialization",
-"incubation",
-"melatonin"
-],
-"a": 3,
-"w": [
-"“normal” belongs to a different idea: Conduction aphasia is associated with the normal function of Broca's and Wernicke's area when acting independently of each other.",
-"“socialization” belongs to a different idea: Vygotsky believed in the idea that children develop language by interacting with adults who already know the language. This is called socialization.",
-"“incubation” belongs to a different idea: Insight about a problem can often be achieved through incubation.",
-"Correct. The pineal gland secretes melatonin. Located in the epithalamus, tucked into a groove between the two thalamus halves Made from amino acid W, so is serotonin YouTube Link"
-],
-"h": [
-"Topic: Consciousness and Sleep",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Consciousness and Sleep",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ secretes melatonin.",
-"c": [
-"arcuate fasciculus",
-"sleepiness",
-"pineal gland",
-"universal grammar"
+"Beta (12–30 Hz): deep slow-wave sleep",
+"Delta (<4 Hz): alert problem-solving",
+"Alpha (8–13 Hz): awake but relaxed, eyes closed",
+"Theta (4–7 Hz): fully alert concentration"
 ],
 "a": 2,
 "w": [
-"“arcuate fasciculus” belongs to a different idea: When the arcuate fasciculus is damaged, an individual has conduction aphasia.",
-"“sleepiness” belongs to a different idea: Melatonin triggers sleepiness.",
-"Correct. The pineal gland secretes melatonin. Located in the epithalamus, tucked into a groove between the two thalamus halves Made from amino acid W, so is serotonin YouTube Link",
-"“universal grammar” belongs to a different idea: The Nativist perspective is supported by the fact that all languages share universal grammar."
+"Beta is fast and alert; deep sleep is delta.",
+"Delta marks N3 deep sleep.",
+"Why it's correct: Beta (12–30 Hz): alert, concentrating, and also REM. Alpha (8–13 Hz): relaxed wakefulness. Theta (4–7 Hz): N1 and drowsiness. Delta (<4 Hz): N3 slow-wave sleep. Khan's 'States of consciousness' lists these four.",
+"Theta appears in drowsiness and N1/N2."
 ],
 "h": [
-"Topic: Consciousness and Sleep",
-"The answer has 2 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Relaxed, eyes closed.",
+"Beta = busy."
 ]
 },
 {
-"t": "Cognition",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ link concepts together based on similar meaning.",
+"t": "Sleep stages",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Passage: the bursts of 12–14 Hz activity and sharp single waves identify which stage?",
 "c": [
-"Semantics",
-"Semantic networks",
-"Word Salad",
-"Lexical access"
-],
-"a": 1,
-"w": [
-"“Semantics” belongs to a different idea: Semantics refers to the meaning of words.",
-"Correct. Semantic networks link concepts together based on similar meaning. Stores facts. Certain triggers will activate associated memories Khan Academy Link",
-"“Word Salad” belongs to a different idea: Word Salad is a term used for speech produced by individuals with Wernicke's aphasia that lacks meaning.",
-"“Lexical access” belongs to a different idea: Lexical access refers to identifying a word and connecting it to its meaning, which has been stored in long-term memory."
-],
-"h": [
-"Topic: Cognition",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Piaget's _____ stage is from 2 to 7 years old.",
-"c": [
-"preoperational",
-"concrete operational",
-"0 … 2",
-"sensorimotor"
-],
-"a": 0,
-"w": [
-"Correct. Piaget's preoperational stage is from 2 to 7 years old. Piaget's -Sensorimotor stage (0–2): Gain knowledge through senses and motor movements -Preoperational stage (2–7): Think symbolically -Concrete operational stage (7–11): Understand logical reasoning -Formal operational stage (11-adulthood): Think abstractly and can form hypothetical ideas Khan Academy Link",
-"“concrete operational” belongs to a different idea: Piaget's concrete operational stage is from 7 to 11 years old.",
-"“0 … 2” belongs to a different idea: Piaget's sensorimotor stage is from 0 to 2 years old.",
-"“sensorimotor” belongs to a different idea: Piaget's sensorimotor stage is from 0 to 2 years old."
-],
-"h": [
-"Topic: Development",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Piaget's _____ stage is from 7 to 11 years old.",
-"c": [
-"sensorimotor",
-"preoperational",
-"formal operational",
-"concrete operational"
-],
-"a": 3,
-"w": [
-"“sensorimotor” belongs to a different idea: Piaget's sensorimotor stage is from 0 to 2 years old.",
-"“preoperational” belongs to a different idea: Piaget's preoperational stage is from 2 to 7 years old.",
-"“formal operational” belongs to a different idea: Piaget's formal operational stage is from age 11 and older.",
-"Correct. Piaget's concrete operational stage is from 7 to 11 years old. Piaget's -Sensorimotor stage (0–2): Gain knowledge through senses and motor movements -Preoperational stage (2–7): Think symbolically -Concrete operational stage (7–11): Understand logical reasoning -Formal operational stage (11-adulthood): Think abstractly and can form hypothetical ideas Khan Academy Link"
-],
-"h": [
-"Topic: Development",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Piaget's formal operational stage is from age _____.",
-"c": [
-"concrete operational stage (7-11)",
-"abstract thought, problem solving, and moral reasoning",
-"11 and older",
-"formal operational stage (11-older)"
-],
-"a": 2,
-"w": [
-"“concrete operational stage (7-11)” belongs to a different idea: Piaget's concrete operational stage (7-11) is characterized by feelings for others, conservation, and math.",
-"“abstract thought, problem solving, and moral reasoning” belongs to a different idea: Piaget's formal operational stage (11-older) is characterized by abstract thought, problem solving, and moral reasoning.",
-"Correct. Piaget's formal operational stage is from age 11 and older. Piaget's -Sensorimotor stage (0–2): Gain knowledge through senses and motor movements -Preoperational stage (2–7): Think symbolically -Concrete operational stage (7–11): Understand logical reasoning -Formal operational stage (11-adulthood): Think abstractly and can form hypothetical ideas Khan Academy Link",
-"“formal operational stage (11-older)” belongs to a different idea: Piaget's formal operational stage (11-older) is characterized by abstract thought, problem solving, and moral reasoning."
-],
-"h": [
-"Topic: Development",
-"The answer has 3 word(s) and starts with “1”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Cognition",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: A/an _____ is a tendency to use a similar/past framework for thinking about new problems.",
-"c": [
-"schemata",
-"mental set",
-"Functional fixedness",
-"mental shortcuts"
-],
-"a": 1,
-"w": [
-"“schemata” belongs to a different idea: People use schemata to organize current knowledge and provide a framework for future understanding.",
-"Correct. A/an mental set is a tendency to use a similar/past framework for thinking about new problems. It can be shaped by habit or by desire. YouTube Link",
-"“Functional fixedness” belongs to a different idea: Functional fixedness is the tendency to use objects only in the way they are normally utilized.",
-"“mental shortcuts” belongs to a different idea: Heuristics are mental shortcuts that allow people to solve problems and make judgments quickly and efficiently."
-],
-"h": [
-"Topic: Cognition",
-"The answer has 2 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the tendency to focus on information that fits an individual’s beliefs, while rejecting information that goes against those beliefs.",
-"c": [
-"Confirmation bias",
-"Covert orienting",
-"Transformationalist grammar",
-"Cognitive biases"
-],
-"a": 0,
-"w": [
-"Correct. Confirmation bias is the tendency to focus on information that fits an individual’s beliefs, while rejecting information that goes against those beliefs. Khan Academy Link",
-"“Covert orienting” belongs to a different idea: Covert orienting is the act of mentally shifting one's focus without moving one's eyes or body.",
-"“Transformationalist grammar” belongs to a different idea: Transformationalist grammar: refers to the different ways that words can be arranged to convey the same information.",
-"“Cognitive biases” belongs to a different idea: Cognitive biases are mistakes in reasoning, evaluating, remembering, or other cognitive process, often occurring as a result of holding onto one's preferences and beliefs regardless of contrary information."
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Language",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ refers to the way language delivery changes depending on context.",
-"c": [
-"Piaget",
-"Vygotsky",
-"Pragmatics",
-"Semantics"
-],
-"a": 2,
-"w": [
-"“Piaget” belongs to a different idea: Piaget believed that once children could think a certain way, they developed language to describe those thoughts.",
-"“Vygotsky” belongs to a different idea: Vygotsky believed in the idea that children develop language by interacting with adults who already know the language. This is called socialization.",
-"Correct. Pragmatics refers to the way language delivery changes depending on context. YouTube Link",
-"“Semantics” belongs to a different idea: Semantics refers to the meaning of words."
-],
-"h": [
-"Topic: Language",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Language",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Linguistic relativity, also known as Whorfian hypothesis, states that the lens by which we view and interpret the world (thoughts) is _____ by language.",
-"c": [
-"nativist theory",
-"completely",
-"socialization",
-"influenced"
-],
-"a": 3,
-"w": [
-"“nativist theory” belongs to a different idea: The nativist theory of language states that language acquisition is innate.",
-"“completely” belongs to a different idea: Strong linguistic determinism states that language determines thought completely.",
-"“socialization” belongs to a different idea: Vygotsky believed in the idea that children develop language by interacting with adults who already know the language. This is called socialization.",
-"Correct. Linguistic relativity, also known as Whorfian hypothesis, states that the lens by which we view and interpret the world (thoughts) is influenced by language. Whorfian Hypothesis - “linguistic relativity”, states that the lens by which we view the world is created by language. Language is the way we think and interpret the world. Sapir-Whorf hypothesis - “strong linguistic determinism” states that language determines thought completely. Khan Academy Link"
-],
-"h": [
-"Topic: Language",
-"The answer has 1 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Attention",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the practice of quieting of the mind to provide mental clarity and emotional calmness.",
-"c": [
-"Post-acute",
-"Meditation",
-"THC",
-"Galton"
-],
-"a": 1,
-"w": [
-"“Post-acute” belongs to a different idea: Post-acute withdrawal has less physical symptoms and more emotional/psychological symptoms.",
-"Correct. Meditation is the practice of quieting of the mind to provide mental clarity and emotional calmness. Used for relief of anxiety. - Typically alters consciousness as shown by increase in alpha waves Khan Academy Link",
-"“THC” belongs to a different idea: The primary mind altering ingredient in marijuana is THC.",
-"“Galton” belongs to a different idea: Galton’s idea of hereditary genius is one that considers both mental and physical features to be inherited."
-],
-"h": [
-"Topic: Attention",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Consciousness",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Alcohol, barbiturates, and benzodiazepines are _____ (stimulants or depressants).",
-"c": [
-"depressants",
-"socialization",
-"normal",
-"tranquilizers"
-],
-"a": 0,
-"w": [
-"Correct. Alcohol, barbiturates, and benzodiazepines are depressants. They lower the body’s basic functions and neural activity. Lower heart rate and blood pressure. Stimulants: Nicotine mimics the Ach action. Sedatives: Benzodiazepines binds GABA receptor causing hyperpolarisation Khan Academy Link",
-"“socialization” belongs to a different idea: Vygotsky believed in the idea that children develop language by interacting with adults who already know the language. This is called socialization.",
-"“normal” belongs to a different idea: Conduction aphasia is associated with the normal function of Broca's and Wernicke's area when acting independently of each other.",
-"“tranquilizers” belongs to a different idea: Benzodiazepines are a type of medication known as tranquilizers. Familiar names include Valium and Xanax."
-],
-"h": [
-"Topic: Consciousness",
-"The answer has 1 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Consciousness",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: During sleep stage(s) _____, theta waves appear on electroencephalogram (EEG).",
-"c": [
-"delta",
 "N3",
-"rapid eye movement (REM)",
-"N1 and N2"
-],
-"a": 3,
-"w": [
-"“delta” belongs to a different idea: During sleep stage(s) N3, delta waves appear on EEG.",
-"“N3” belongs to a different idea: During sleep stage(s) N3, delta waves appear on EEG.",
-"“rapid eye movement (REM)” belongs to a different idea: During the rapid eye movement (REM) sleep stage, beta waves appear on EEG.",
-"Correct. During sleep stage(s) N1 and N2, theta waves appear on electroencephalogram (EEG). Stage N1 & N2: theta Stage 3 (N3) : delta Stage N3 was divided into stages 3 & 4 in previous classifications. Rapid Eye Movement: beta since the mind appears awake on EEG. .0 Khan Academy Link"
-],
-"h": [
-"Topic: Consciousness",
-"The answer has 3 word(s) and starts with “N”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Personality",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: In Freud’s theory of personality, a person's personality is formed through _____ among three fundamental structures of the human mind: the id, superego, and ego.",
-"c": [
-"exogenous",
-"endogenous",
-"conflicts",
-"marijuana"
-],
-"a": 2,
-"w": [
-"“exogenous” belongs to a different idea: An exogenous attention cue comes from outside the person and captures the person's attention automatically.",
-"“endogenous” belongs to a different idea: A/an endogenous attention cue comes from within the person and is a willful shift of attention.",
-"Correct. In Freud’s theory of personality, a person's personality is formed through conflicts among three fundamental structures of the human mind: the id, superego, and ego. Id: Base urges of survival and reproduction Superego: The idealist and perfectionist Ego: Mediator between the two and the conscious mind. The ego uses defense mechanisms to lower stress Khan Academy Link",
-"“marijuana” belongs to a different idea: The primary mind altering ingredient in marijuana is THC."
-],
-"h": [
-"Topic: Personality",
-"The answer has 1 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ are mistakes in reasoning, evaluating, remembering, or other cognitive process, often occurring as a result of holding onto one's preferences and beliefs regardless of contrary information.",
-"c": [
-"Confirmation bias",
-"Cognitive biases",
-"Availability heuristic",
-"Directed attention"
+"N2",
+"REM",
+"N1"
 ],
 "a": 1,
 "w": [
-"“Confirmation bias” belongs to a different idea: Confirmation bias is the tendency to focus on information that fits an individual’s beliefs, while rejecting information that goes against those beliefs.",
-"Correct. Cognitive biases are mistakes in reasoning, evaluating, remembering, or other cognitive process, often occurring as a result of holding onto one's preferences and beliefs regardless of contrary information. Being overly confident in one's own judgments, abilities, or memory - for example thinking \"I'm sure I'm right\" - Similar to confirmation bias and belief perseverance Khan Academy Link",
-"“Availability heuristic” belongs to a different idea: Availability heuristic is a mental shortcut that relies on immediate examples that come to a person's mind when evaluating a situation.",
-"“Directed attention” belongs to a different idea: Directed attention is the allocation of attention in a “directed” manner to specific information or cognitive processes."
+"N3 is dominated by slow, high-amplitude delta waves.",
+"Why it's correct: N2 is marked by sleep spindles (brief 12–14 Hz bursts) and K-complexes (large single waves); it makes up the largest share of total sleep. N1 shows theta. N3 shows delta (slow-wave sleep). REM shows beta-like activity with muscle atonia.",
+"REM looks like wakefulness, not spindles.",
+"N1 is the light transition with theta; no spindles yet."
 ],
 "h": [
-"Topic: Social Perception",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
+"Spindles + K-complexes.",
+"Most of the night."
+],
+"p": "K1"
 },
 {
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Cognitive biases are mistakes in reasoning, evaluating, remembering, or other cognitive process, often occurring as a result of holding onto one's preferences and beliefs regardless of _____.",
+"t": "Sleep stages",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Passage: why does the late-night stage look like wakefulness while the body is paralyzed?",
 "c": [
-"contrary information",
-"universal grammar",
-"arcuate fasciculus",
-"cognitive ability"
+"It is sleepwalking",
+"It is a hypnagogic hallucination while still partly awake",
+"It is N3, the deepest stage",
+"REM is 'paradoxical sleep': active brain, atonic muscles"
 ],
-"a": 0,
+"a": 3,
 "w": [
-"Correct. Cognitive biases are mistakes in reasoning, evaluating, remembering, or other cognitive process, often occurring as a result of holding onto one's preferences and beliefs regardless of contrary information. Being overly confident in one's own judgments, abilities, or memory - for example thinking \"I'm sure I'm right\" - Similar to confirmation bias and belief perseverance Khan Academy Link",
-"“universal grammar” belongs to a different idea: The Nativist perspective is supported by the fact that all languages share universal grammar.",
-"“arcuate fasciculus” belongs to a different idea: When the arcuate fasciculus is damaged, an individual has conduction aphasia.",
-"“cognitive ability” belongs to a different idea: The Stanford-Binet intelligence scales are designed to measure five factors of cognitive ability, including fluid reasoning, quantitative reasoning, knowledge, visual-spatial processing, and working memory."
+"Sleepwalking occurs in N3, without atonia.",
+"The subject is asleep, in a normal stage.",
+"N3 has slow delta waves and is concentrated early in the night.",
+"Why it's correct: REM sleep features beta-like EEG, rapid eye movements, vivid dreaming and muscle atonia, which prevents acting out dreams. REM periods lengthen toward morning, while N3 dominates the early night. Waking during REM increases dream recall (Khan suggests setting your alarm ~15 minutes early)."
 ],
 "h": [
-"Topic: Social Perception",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
+"Paradoxical sleep.",
+"Atonia prevents acting out dreams."
+],
+"p": "K1"
 },
 {
-"t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Piaget's _____ (... stage) is characterized by pretend play, symbolic thinking, egocentrism, and centration.",
+"t": "Sleep cycle",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which describes a typical sleep cycle sequence?",
 "c": [
-"concrete operational stage (7-11)",
-"sensorimotor stage (0-2)",
-"preoperational stage (2-7)",
-"11 and older"
+"N3 → N1 → REM with no N2",
+"N1 → REM → N3 → N2, repeating in one fixed 8-hour cycle",
+"N1 → N2 → N3 → N2 → REM, then typically back to N2",
+"REM → N3 → N2 → N1 → wake"
 ],
 "a": 2,
 "w": [
-"“concrete operational stage (7-11)” belongs to a different idea: Piaget's concrete operational stage (7-11) is characterized by feelings for others, conservation, and math.",
-"“sensorimotor stage (0-2)” belongs to a different idea: In Piaget's sensorimotor stage (0-2), the child manipulates the environment to meet physical needs through circular reactions.",
-"Correct. Piaget's preoperational stage (2-7) is characterized by pretend play, symbolic thinking, egocentrism, and centration. Stage Characterized by Sensori-motor (Birth - 2 years)Differentiates self from objects Recognizes self as agent of action and begins to act intentionally: e.g. pulls a string to set mobile in motion or shakes a rattle to make a noise Achieves object permanence: realizes that things continue to exist even when no longer present to the sense (place Bishop Berkely) Pre-operational (2 - 7 years) Learns to use language…",
-"“11 and older” belongs to a different idea: Piaget's formal operational stage is from age 11 and older."
+"N2 is the most abundant stage.",
+"Cycles are ~90 minutes and REM comes after N3/N2.",
+"Why it's correct: Cycles last ~90 minutes, with 4–5 per night. After REM, sleepers usually return to N2 (Khan's video says back to N1, which happens mainly after brief awakenings). Early cycles have more N3; later cycles have more REM.",
+"Sleep begins with N1, not REM."
 ],
 "h": [
-"Topic: Development",
-"The answer has 3 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"~90 min.",
+"Return to N2 after REM."
+]
+},
+{
+"t": "Circadian rhythm",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which brain structure is the master circadian clock, and which hormone does it regulate via the pineal gland?",
+"c": [
+"Pituitary gland; growth hormone",
+"Thalamus; serotonin",
+"Amygdala; cortisol",
+"Suprachiasmatic nucleus; melatonin"
+],
+"a": 3,
+"w": [
+"GH is released in N3, but the SCN is the clock.",
+"The thalamus relays sensory input.",
+"The amygdala handles emotion; cortisol is from the adrenal cortex.",
+"Why it's correct: The SCN of the hypothalamus receives light input from the retina and entrains the ~24-hour rhythm. In darkness, it signals the pineal gland to release melatonin, promoting sleepiness. Cortisol peaks in the early morning. Disruptions such as the spring DST shift raise accident rates (Khan's Canada traffic example)."
+],
+"h": [
+"Above the optic chiasm.",
+"Darkness hormone."
+]
+},
+{
+"t": "Dreams",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which theory says dreams are the cortex's attempt to make sense of random brainstem activity during REM?",
+"c": [
+"Problem-solving theory",
+"Activation-synthesis (Hobson & McCarley)",
+"Freudian wish fulfillment",
+"Information-processing (consolidation) theory"
+],
+"a": 1,
+"w": [
+"That proposes dreams work through real problems.",
+"Why it's correct: Activation-synthesis: random pons-generated REM activity is 'synthesized' into a story by the cortex. Freud: dreams express unconscious wishes, with manifest content disguising latent content. Other views: memory consolidation and problem-solving. Most dreams last ~5–20 minutes.",
+"Freud saw dreams as meaningful disguised wishes, not random activity.",
+"That emphasizes memory consolidation, not random signals."
+],
+"h": [
+"Random signals + interpretation.",
+"Pons → cortex."
+]
+},
+{
+"t": "Sleep disorders",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "A patient falls asleep suddenly during the day, sometimes going straight into REM, and collapses when laughing. Which disorder and mechanism fit?",
+"c": [
+"Narcolepsy; loss of orexin (hypocretin)",
+"Night terrors; N3 arousal",
+"Insomnia; excess melatonin",
+"Obstructive sleep apnea; airway collapse"
+],
+"a": 0,
+"w": [
+"Why it's correct: Narcolepsy (~1 in 2,000) causes sleep attacks, cataplexy (emotion-triggered loss of muscle tone), sleep paralysis and hypnagogic hallucinations, often due to loss of orexin-producing hypothalamic neurons. Sleep apnea (~1 in 20) causes breathing pauses and daytime sleepiness. Night terrors and sleepwalking are N3 parasomnias.",
+"Night terrors occur at night from N3, without cataplexy.",
+"Insomnia is difficulty falling or staying asleep.",
+"Apnea causes daytime sleepiness but not cataplexy or REM sleep onset."
+],
+"h": [
+"Cataplexy.",
+"Hypothalamic neuropeptide."
+]
+},
+{
+"t": "Sleep apnea",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "A sleep study diagnoses obstructive sleep apnea when it shows:",
+"c": [
+"≥15 obstructive events per hour",
+"Absence of REM sleep",
+"Total sleep under 6 hours",
+"Any snoring during the night"
+],
+"a": 0,
+"w": [
+"Why it's correct: Polysomnography counts apneas/hypopneas per hour (the AHI). Khan cites ≥15 per hour with evidence of airway obstruction. Obstructive apnea comes from airway collapse. Central apnea comes from the brain's respiratory centers failing to signal breathing. Chronic CO₂ retention can strain the right heart (cor pulmonale).",
+"REM can be reduced, but apnea is defined by breathing events.",
+"That reflects sleep duration, not apnea.",
+"Snoring alone isn't diagnostic."
+],
+"h": [
+"Events per hour.",
+"Airway collapse."
+]
+},
+{
+"t": "Hypnosis & meditation",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which statement about meditation is supported by the studies Khan describes?",
+"c": [
+"Hypnosis can make people recall memories perfectly",
+"Meditation has no measurable brain effects",
+"Long-term meditators show more prefrontal and insula activity",
+"Meditation shifts the EEG to delta waves like deep sleep"
+],
+"a": 2,
+"w": [
+"Hypnosis can INCREASE false memories.",
+"Imaging studies show measurable changes.",
+"Why it's correct: Regular deep meditators showed increased activity in the prefrontal cortex, right hippocampus and right anterior insula even when not meditating, which is consistent with better attentional control. Meditation EEG shows more alpha/theta. Hypnosis is explained by dissociation or by social-cognitive (role-playing) theories.",
+"Meditation increases alpha/theta while the person remains awake."
+],
+"h": [
+"Attention control.",
+"Prefrontal cortex."
+]
+},
+{
+"t": "Psychoactive drugs",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which drug is correctly classified with its main mechanism?",
+"c": [
+"Morphine: hallucinogen acting on serotonin receptors",
+"Cocaine: stimulant that blocks dopamine reuptake",
+"Benzodiazepines: stimulants that increase glutamate",
+"Alcohol: stimulant that blocks GABA"
+],
+"a": 1,
+"w": [
+"Morphine is an opioid acting on opioid receptors.",
+"Why it's correct: Cocaine blocks reuptake of DA, NE and 5-HT; amphetamines increase DA release. Alcohol, barbiturates and benzodiazepines are depressants enhancing GABA. Opioids (heroin, morphine) act on endorphin (opioid) receptors, a distinct class from depressants (Khan). Caffeine is an adenosine antagonist.",
+"Benzos are depressants that enhance GABA-A.",
+"Alcohol is a depressant that ENHANCES GABA."
+],
+"h": [
+"Reuptake blocker.",
+"Dopamine surge."
+]
+},
+{
+"t": "Psychoactive drugs",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "MDMA (ecstasy) is considered both a stimulant and a hallucinogen because it:",
+"c": [
+"Has no effect on heart rate",
+"Only slows CNS activity",
+"Only blocks pain via opioid receptors",
+"Raises arousal and alters perception"
+],
+"a": 3,
+"w": [
+"It raises heart rate and body temperature.",
+"That describes depressants.",
+"That describes opioids.",
+"Why it's correct: MDMA releases serotonin (and DA/NE): it increases heart rate, temperature and energy like a stimulant, while producing perceptual and emotional changes like a hallucinogen. Classic hallucinogens: LSD, psilocybin and mescaline. Marijuana (THC) has mixed depressant, stimulant and hallucinogenic effects."
+],
+"h": [
+"Two classes at once.",
+"Serotonin release."
+]
+},
+{
+"t": "Routes of entry",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Why are smoked or injected drugs more likely to lead to dependence than swallowed ones?",
+"c": [
+"Smoking destroys dopamine receptors immediately",
+"They are always taken in larger doses",
+"Oral drugs never reach the brain",
+"They reach the brain within seconds"
+],
+"a": 3,
+"w": [
+"That isn't the mechanism of higher addictiveness.",
+"Dose isn't the reason; speed of onset is.",
+"Oral drugs do reach the brain, just more slowly.",
+"Why it's correct: Inhalation and IV injection deliver drugs to the brain in ~7–10 seconds; oral routes take much longer. A faster onset strengthens the reinforcing link between taking the drug and its effect, raising addiction risk (Khan). IV use adds infection risks from shared equipment."
+],
+"h": [
+"Speed of onset.",
+"Reinforcement timing."
+]
+},
+{
+"t": "Addiction",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "A heroin user overdoses on his usual dose after taking it in an unfamiliar place. Which explanation does Khan give?",
+"c": [
+"The drug is chemically stronger in new places",
+"Conditioned compensatory responses didn't occur",
+"Tolerance always disappears after one day",
+"Withdrawal symptoms caused the overdose"
+],
+"a": 1,
+"w": [
+"The drug is the same; the body's preparation differs.",
+"Why it's correct: Through classical conditioning, cues associated with drug use (location, time, ritual) trigger anticipatory compensatory responses that counteract the drug (part of tolerance). In a new setting those cues are missing, so the body isn't 'pre-adjusted', and the usual dose has a stronger, possibly fatal effect (Siegel's work).",
+"Tolerance doesn't vanish that quickly.",
+"Withdrawal results from STOPPING use, not from taking the dose."
+],
+"h": [
+"Cues trigger preparation.",
+"Classical conditioning of tolerance."
+]
+},
+{
+"t": "Addiction treatment",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "A counselor helps a patient explore his own reasons for wanting to quit drinking, rather than lecturing him. This is:",
+"c": [
+"Aversion therapy (pairing alcohol with nausea)",
+"Psychoanalysis",
+"Motivational interviewing",
+"Detoxification"
+],
+"a": 2,
+"w": [
+"Aversion therapy pairs the drug with unpleasant stimuli.",
+"Psychoanalysis explores unconscious conflicts over a long period.",
+"Why it's correct: Motivational interviewing (motivational enhancement therapy) draws out intrinsic motivation to change. Other treatments: detoxification, CBT, contingency management, medications (methadone, buprenorphine, naltrexone) and 12-step mutual-help programs, which have good evidence for alcohol.",
+"Detox manages withdrawal medically."
+],
+"h": [
+"Intrinsic motivation.",
+"Patient-led."
 ]
 },
 {
 "t": "Attention",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: A/an _____ attention cue comes from within the person and is a willful shift of attention.",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "In the 'invisible gorilla' video, many viewers counting basketball passes fail to notice a gorilla walking through. This is:",
 "c": [
-"resource model of attention",
-"endogenous",
-"automatic",
-"exogenous"
-],
-"a": 1,
-"w": [
-"“resource model of attention” belongs to a different idea: The resource model of attention states that we have limited resources when it comes to attention and those resources are easily overtasked if we try to pay attention to multiple things at once.",
-"Correct. A/an endogenous attention cue comes from within the person and is a willful shift of attention. vs exogenous attention cue comes from outside the person and captures the person's attention automatically Khan Academy Link",
-"“automatic” belongs to a different idea: Divided attention uses automatic processing to pay attention to multiple activities at one time.",
-"“exogenous” belongs to a different idea: An exogenous attention cue comes from outside the person and captures the person's attention automatically."
-],
-"h": [
-"Topic: Attention",
-"The answer has 1 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Attention",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ (... theory) states that all sensory information enters a short-term sensory register, which temporarily holds information before unattended information is filtered out.",
-"c": [
-"Confirmation bias",
-"Treisman's attenuation theory",
-"Deutsch & Deutsch late selection theory",
-"Broadbent’s early selection theory"
-],
-"a": 3,
-"w": [
-"“Confirmation bias” belongs to a different idea: Confirmation bias is the tendency to focus on information that fits an individual’s beliefs, while rejecting information that goes against those beliefs.",
-"“Treisman's attenuation theory” belongs to a different idea: Treisman's attenuation theory proposes that attended information is fully processed, unattended information is still processed but weakly.",
-"“Deutsch & Deutsch late selection theory” belongs to a different idea: The Deutsch & Deutsch late selection theory states that all information, both attended and unattended, undergo analysis for meaning. After such analysis, selection of a sensory input takes place.",
-"Correct. Broadbent’s early selection theory states that all sensory information enters a short-term sensory register, which temporarily holds information before unattended information is filtered out. Information is filtered based on physical characteristics (e.g. pitch, tone, etc.) .Farr, CC BY-SA 3.0, via Wikimedia Commons Khan Academy Link"
-],
-"h": [
-"Topic: Attention",
-"The answer has 4 word(s) and starts with “B”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Cognition",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The _____ is the component of working memory responsible for handling visual and spatial information.",
-"c": [
-"phonological loop",
-"visuo-spatial sketchpad",
-"cognitive ability",
-"auditory"
-],
-"a": 1,
-"w": [
-"“phonological loop” belongs to a different idea: The phonological loop is a component of working memory model that deals with auditory information.",
-"Correct. The visuo-spatial sketchpad is the component of working memory responsible for handling visual and spatial information. Holds visual (what things look like) and spatial (relationship between things) information for a very short time. You use it when you are planning a spatial task i.e. going from your home to the college. Khan Academy Link",
-"“cognitive ability” belongs to a different idea: The Stanford-Binet intelligence scales are designed to measure five factors of cognitive ability, including fluid reasoning, quantitative reasoning, knowledge, visual-spatial processing, and working memory.",
-"“auditory” belongs to a different idea: The phonological loop is a component of working memory model that deals with auditory information."
-],
-"h": [
-"Topic: Cognition",
-"The answer has 2 word(s) and starts with “V”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Memory",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: People use _____ to organize current knowledge and provide a framework for future understanding.",
-"c": [
-"schemata",
-"mental set",
-"normal",
-"socialization"
+"Inattentional blindness",
+"Change blindness",
+"The cocktail party effect",
+"Habituation"
 ],
 "a": 0,
 "w": [
-"Correct. People use schemata to organize current knowledge and provide a framework for future understanding. Does not have a physical existence but may be related to the organization of neurons in the brain Khan Academy Link",
-"“mental set” belongs to a different idea: A/an mental set is a tendency to use a similar/past framework for thinking about new problems.",
-"“normal” belongs to a different idea: Conduction aphasia is associated with the normal function of Broca's and Wernicke's area when acting independently of each other.",
-"“socialization” belongs to a different idea: Vygotsky believed in the idea that children develop language by interacting with adults who already know the language. This is called socialization."
+"Why it's correct: Inattentional blindness = failing to notice an unexpected object in plain view while attention is elsewhere. Change blindness = failing to notice a CHANGE between a previous and current state (e.g., not noticing someone's haircut). Khan stresses the distinction is subtle but important.",
+"Nothing changed between scenes; the gorilla was simply unattended.",
+"That's noticing your name in an unattended stream.",
+"Habituation is reduced response to a repeated stimulus."
 ],
 "h": [
-"Topic: Memory",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Unexpected object in view.",
+"Attention elsewhere."
 ]
 },
 {
-"t": "Cognition",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ (... problems) have specific goals, clearly defined solution paths, and clear expected solutions.",
+"t": "Selective attention",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "In dichotic listening, people often notice their own name in the unattended ear. Which model handles this better than Broadbent's?",
 "c": [
-"Ill-defined problems",
-"Sleep disorders",
-"Crystallized intelligence",
-"Well-defined problems"
+"Broadbent's early-selection model",
+"Treisman's attenuation model",
+"Atkinson–Shiffrin modal model",
+"The spotlight model of visual attention"
+],
+"a": 1,
+"w": [
+"A complete early filter wouldn't let your name through.",
+"Why it's correct: Broadbent's early-selection filter fully blocks unattended input, so it can't explain the cocktail party effect. Treisman proposed that unattended information is attenuated (turned down) but still processed for highly relevant items like your name. Deutsch & Deutsch proposed late selection after meaning is processed.",
+"That's a memory model.",
+"That describes visual attention moving across space."
+],
+"h": [
+"Turned down, not off.",
+"Your name breaks through."
+]
+},
+{
+"t": "Cognitive development",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "A child knows that 8 + 4 = 12 implies 12 − 4 = 8 and that pouring water into a taller glass doesn't change the amount. Which Piaget stage is this?",
+"c": [
+"Preoperational (2–7)",
+"Sensorimotor (0–2)",
+"Formal operational (12 years and older)",
+"Concrete operational (~7–11 years)"
 ],
 "a": 3,
 "w": [
-"“Ill-defined problems” belongs to a different idea: Ill-defined problems are those that do not have clear goals, solution paths, or expected solution.",
-"“Sleep disorders” belongs to a different idea: Sleep disorders involve problems with the quality, timing and amount of sleep, which cause problems with functioning and distress during the daytime.",
-"“Crystallized intelligence” belongs to a different idea: Crystallized intelligence is defined as the ability to use learned knowledge and experience.",
-"Correct. Well-defined problems have specific goals, clearly defined solution paths, and clear expected solutions. vs Ill-defined problems which require research, analysis, creativity and judgment Khan Academy Link"
+"Preoperational children typically fail conservation.",
+"Infants are developing object permanence, not conservation.",
+"Formal operations involve abstract reasoning beyond these tasks.",
+"Why it's correct: Concrete operational children master conservation and reversibility, and reason logically about concrete objects (Khan's examples). Preoperational children (2–7) lack conservation and are egocentric. Formal operational (12+) brings abstract and hypothetical reasoning. Sensorimotor (0–2) develops object permanence."
 ],
 "h": [
-"Topic: Cognition",
-"The answer has 2 word(s) and starts with “W”",
-"Re-read the full card in the explanation after answering."
+"Conservation + reversibility.",
+"Concrete objects."
+]
+},
+{
+"t": "Schemas",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "A toddler calls a cat a 'doggy', then later creates a new category for cats. These are:",
+"c": [
+"Assimilation, then accommodation",
+"Accommodation, then assimilation",
+"Habituation, then sensitization",
+"Conservation, then egocentrism"
+],
+"a": 0,
+"w": [
+"Why it's correct: Assimilation fits new information into an existing schema ('four legs and fur = doggy'). Accommodation changes the schema or creates a new one when the information doesn't fit (cats ≠ dogs). Khan notes these are easy to mix up.",
+"The order is reversed.",
+"Those are non-associative learning.",
+"Those are Piagetian abilities and limitations."
+],
+"h": [
+"Fit in vs change the schema.",
+"New category for cats."
+]
+},
+{
+"t": "Problem solving",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Breaking a big goal into subgoals and reducing the difference between the current state and the goal at each step is:",
+"c": [
+"Insight",
+"Trial and error",
+"Means-end analysis",
+"An algorithm"
+],
+"a": 2,
+"w": [
+"Insight is a sudden realization of the solution.",
+"Trial and error lacks the systematic subgoals.",
+"Why it's correct: Means-end analysis is a heuristic that repeatedly reduces the gap between the current state and the goal through subgoals. Algorithms are step-by-step procedures that guarantee a solution. Trial and error tries options at random. Working backward starts from the goal. Problems may be well-defined or ill-defined.",
+"Algorithms guarantee a solution by exhaustive steps."
+],
+"h": [
+"Subgoals.",
+"Reduce the difference."
+]
+},
+{
+"t": "Decision making",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Many people fear shark attacks more than fireworks injuries, although fireworks deaths are about 10× more likely. Which heuristic explains this?",
+"c": [
+"Belief perseverance",
+"Anchoring",
+"Representativeness heuristic",
+"Availability heuristic"
+],
+"a": 3,
+"w": [
+"That's clinging to beliefs despite contrary evidence.",
+"Anchoring uses an initial number as a reference point.",
+"That's judging by resemblance to a stereotype or prototype.",
+"Why it's correct: We judge likelihood by how easily examples come to mind; vivid, heavily covered shark attacks feel common (Khan: ~1 in 3.7 million for sharks vs ~1 in 340,000 for fireworks). Representativeness judges by similarity to a prototype. Anchoring over-relies on initial information."
+],
+"h": [
+"How easily examples come to mind.",
+"Media coverage."
+]
+},
+{
+"t": "Framing",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Passage: why do Groups 1 and 2 make opposite choices even though A = C and B = D?",
+"c": [
+"Sunk cost fallacy",
+"Confirmation bias",
+"The framing effect",
+"The availability heuristic"
+],
+"a": 2,
+"w": [
+"No prior investment is involved.",
+"Nobody is seeking evidence for a prior belief.",
+"Why it's correct: Tversky & Kahneman's Asian disease problem: framed as gains ('saved'), people are risk-averse (choose sure A). Framed as losses ('die'), people are risk-seeking (choose gamble D). The outcomes are identical, so only the wording differs.",
+"Availability concerns how easily examples come to mind."
+],
+"h": [
+"Same outcomes, different wording.",
+"Gain vs loss frame."
+],
+"p": "K2"
+},
+{
+"t": "Intelligence",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Sternberg's triarchic theory proposes which three types of intelligence?",
+"c": [
+"Fluid, crystallized, general",
+"Analytical, creative, practical",
+"Verbal, mathematical, spatial",
+"Emotional, social, musical"
+],
+"a": 1,
+"w": [
+"Fluid and crystallized are Cattell's; g is Spearman's.",
+"Why it's correct: Sternberg: analytical (academic, well-defined problems), creative (adapting to novel situations), practical (ill-defined everyday problems, like getting a bookcase up a curving staircase in Khan's example). Spearman: general g. Thurstone: primary mental abilities. Gardner: multiple intelligences.",
+"These resemble Thurstone's or Gardner's abilities.",
+"These overlap with emotional and multiple intelligences."
+],
+"h": [
+"Triarchic = three.",
+"Street smarts = practical."
 ]
 },
 {
 "t": "Intelligence",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is a measure of an individual's mental attainment based on the age in which it takes an average individual to reach that same level of attainment.",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "IQ scores are standardized with a mean of 100. Which statement about fluid and crystallized intelligence is correct?",
 "c": [
-"Confirmation bias",
-"Proximal stimuli",
-"Mental age",
-"Representativeness heuristic"
+"Fluid declines with age; crystallized holds or rises",
+"Neither changes across the lifespan",
+"Crystallized declines with age; fluid rises or holds",
+"Both decline steadily after age 20"
 ],
-"a": 2,
+"a": 0,
 "w": [
-"“Confirmation bias” belongs to a different idea: Confirmation bias is the tendency to focus on information that fits an individual’s beliefs, while rejecting information that goes against those beliefs.",
-"“Proximal stimuli” belongs to a different idea: Proximal stimuli are the patterns of stimuli from external objects and events that actually reach your senses (eyes, ears, etc.).",
-"Correct. Mental age is a measure of an individual's mental attainment based on the age in which it takes an average individual to reach that same level of attainment. Measure of intelligence test performance - Chronological age that most typically corresponds to level of performance Example: child who does as well as the average 7 year old has a mental age of 7 YouTube Link",
-"“Representativeness heuristic” belongs to a different idea: Representativeness heuristic is a mental shortcut that helps us make a decision by comparing information to our mental prototypes."
+"Why it's correct: Fluid intelligence (novel reasoning, processing speed) peaks in early adulthood and declines. Crystallized intelligence (accumulated knowledge, vocabulary) is maintained or increases into late adulthood (Khan's intelligence videos).",
+"Fluid intelligence declines measurably.",
+"This is reversed.",
+"Crystallized intelligence is stable or increases."
 ],
 "h": [
-"Topic: Intelligence",
-"The answer has 2 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
+"Speed vs knowledge.",
+"Cattell."
 ]
 },
 {
 "t": "Language",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The linguistic universalism theory states that humans share a kind of “psychic unity”. _____ (explain this theory).",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which theory holds that children have an innate 'language acquisition device' and a universal grammar?",
 "c": [
-"Treisman's attenuation theory",
-"Broadbent’s early selection theory",
-"Freud's wish fulfillment",
-"Cognition determines language"
+"Learning (behaviorist) theory",
+"Linguistic relativity",
+"Interactionist theory",
+"Nativist theory (Chomsky)"
 ],
 "a": 3,
 "w": [
-"“Treisman's attenuation theory” belongs to a different idea: Treisman's attenuation theory proposes that attended information is fully processed, unattended information is still processed but weakly.",
-"“Broadbent’s early selection theory” belongs to a different idea: Broadbent’s early selection theory states that all sensory information enters a short-term sensory register, which temporarily holds information before unattended information is filtered out.",
-"“Freud's wish fulfillment” belongs to a different idea: In Freud's wish fulfillment theory of dreams, the manifest content is the literal subject matter of the dream while the latent content is the underlying meaning of these symbols.",
-"Correct. The linguistic universalism theory states that humans share a kind of “psychic unity”. Cognition determines language. Example: The New Guinea people only think about dark and light If they had other thoughts, they would develop words for them UniversalistRelativistUniversal vocab of thought + perceptionNO universal vocab of thought + perceptionLanguages constrained to universal vocabLanguages are free to vary arbitrarily Thought + perceptions cannot be altered by languageLinguistic differences can impact thought + perception…"
+"Skinner emphasized reinforcement and imitation.",
+"That's about language shaping thought.",
+"That emphasizes biology plus social interaction.",
+"Why it's correct: Chomsky's nativist theory: humans are born with a LAD and a universal grammar, with a critical period for acquisition. Learning theory (Skinner) says language is shaped by reinforcement. The interactionist view (Vygotsky; social interactionist) combines biology with social interaction. First words appear ~10–18 months and phrases before age 2 (Khan's article)."
 ],
 "h": [
-"Topic: Language",
-"The answer has 3 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
+"Innate grammar.",
+"LAD."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... disorders) involve problems with the quality, timing and amount of sleep, which cause problems with functioning and distress during the daytime.",
+"t": "Language & thought",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Whorf claimed the Hopi language had no words for past, present and future, so Hopi speakers think about time differently. What does later research show?",
 "c": [
-"Sleep disorders",
-"Sleep walking",
-"Ill-defined problems",
-"Fluid intelligence"
-],
-"a": 0,
-"w": [
-"Correct. Sleep disorders involve problems with the quality, timing and amount of sleep, which cause problems with functioning and distress during the daytime. Types of sleep wake disorders - Insomnia disorder - Hypersomnolence disorder - Narcolepsy - Breathing-related sleep disorders - Circadian rhythm sleep-wake disorders - Non-REM sleep arousal disorders - Parasomnias - Nightmare disorder - Restless legs syndrome - Substance/medication induced sleep disorder Khan Academy Link",
-"“Sleep walking” belongs to a different idea: Sleep walking occurs during slow-wave-sleep which is part of sleep stage N3.",
-"“Ill-defined problems” belongs to a different idea: Ill-defined problems are those that do not have clear goals, solution paths, or expected solution.",
-"“Fluid intelligence” belongs to a different idea: Fluid intelligence is the capacity to think logically and solve problems in novel situations, independent of acquired knowledge."
-],
-"h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is a potentially serious sleep disorder in which breathing repeatedly stops and starts.",
-"c": [
-"Sleep disorders",
-"Sleep apnea",
-"Sleep walking",
-"Cheyne-Stokes"
-],
-"a": 1,
-"w": [
-"“Sleep disorders” belongs to a different idea: Sleep disorders involve problems with the quality, timing and amount of sleep, which cause problems with functioning and distress during the daytime.",
-"Correct. Sleep apnea is a potentially serious sleep disorder in which breathing repeatedly stops and starts. Obstructive Sleep Apnea: soft tissue within throat collapses during sleep → airway blocked - Hypoventilation Disorder: unable to expel CO2. May lead to right sided heart failure (due to a chest wall issue not an upper airway obstruction or obesity hypoventilation syndrome) Central Sleep Apnea: brain fails to signal respiratory muscles - Cheyne–Stokes respiration is an abnormal pattern of breathing characterized by…",
-"“Sleep walking” belongs to a different idea: Sleep walking occurs during slow-wave-sleep which is part of sleep stage N3.",
-"“Cheyne-Stokes” belongs to a different idea: Cheyne-Stokes breathing is a crescendo then descrescendo of breathing followed by a stop in breathing."
-],
-"h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Consciousness",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ (This drug) causes the brain to release dopamine, serotonin, and norepinephrine.",
-"c": [
-"Substance-use disorders",
-"MDMA",
-"Cocaine",
-"Amphetamines/Methamphetamines"
+"Language has no influence at all on thought",
+"The strong Whorfian hypothesis is fully confirmed by Hopi data",
+"Hopi does express time; the strong version is not supported",
+"Hopi speakers cannot understand time concepts"
 ],
 "a": 2,
 "w": [
-"“Substance-use disorders” belongs to a different idea: Substance-use disorders occur when using a drug causes serious impairment of functioning in life, work, school, home, etc.",
-"“MDMA” belongs to a different idea: MDMA can damage neurons that produce serotonin.",
-"Correct. Cocaine causes the brain to release dopamine, serotonin, and norepinephrine.",
-"“Amphetamines/Methamphetamines” belongs to a different idea: Amphetamines/Methamphetamines effects: release dopamine, block dopamine reuptake, and cause feelings of euphoria."
+"The weak version has some support.",
+"The strong version isn't supported.",
+"Why it's correct: Later linguists (e.g., Malotki) showed Hopi expresses time in its own ways, undermining Whorf's evidence (Khan notes this). The STRONG linguistic relativity hypothesis (language determines thought) lacks support. A WEAK version (language influences perception and memory, e.g., color categories) has some support. Piaget held that thought precedes language.",
+"That claim was based on mistaken analysis."
 ],
 "h": [
-"Topic: Consciousness",
-"The answer has 1 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
+"Strong vs weak relativity.",
+"Malotki."
 ]
 },
 {
-"t": "Biology and Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is required for consciousness and is used to diffuse the projection of glutamate into the cerebral cortex.",
+"t": "Language & brain",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "A patient speaks fluently but produces meaningless 'word salad' and can't understand speech. Which area is damaged?",
 "c": [
-"Central sleep apnea",
-"Obstructive sleep apnea",
-"Broadbent’s early selection theory",
-"The Reticular Activating System"
-],
-"a": 3,
-"w": [
-"“Central sleep apnea” belongs to a different idea: Central sleep apnea is sleep apnea without obstruction but rather problems with the brains control system for breathing.",
-"“Obstructive sleep apnea” belongs to a different idea: Obstructive sleep apnea is when our airways are obstructed while sleeping to where our airflow gets blocked for a short period of time.",
-"“Broadbent’s early selection theory” belongs to a different idea: Broadbent’s early selection theory states that all sensory information enters a short-term sensory register, which temporarily holds information before unattended information is filtered out.",
-"Correct. The Reticular Activating System is required for consciousness and is used to diffuse the projection of glutamate into the cerebral cortex. Crucial for consciousness/wakefulness Damage may cause sleep/coma"
-],
-"h": [
-"Topic: Biology and Behavior",
-"The answer has 4 word(s) and starts with “T”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Problem Solving and Decision Making",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (bias) occurs when an event is perceived as being predictable, or inevitable, only after it occurs.",
-"c": [
-"Framing bias",
-"Hindsight bias",
-"REM",
-"Dreaming"
+"Broca's area",
+"Wernicke's area",
+"Corpus callosum",
+"Arcuate fasciculus"
 ],
 "a": 1,
 "w": [
-"“Framing bias” belongs to a different idea: Framing bias occurs when people make a decision based on the way the information is presented, as opposed to just on the facts themselves.",
-"Correct. Hindsight bias occurs when an event is perceived as being predictable, or inevitable, only after it occurs. Example: after running out of gas, declaring that one \"knew all along\" that they should have stopped at the last gas station.",
-"“REM” belongs to a different idea: Dreaming occurs mostly during REM.",
-"“Dreaming” belongs to a different idea: Dreaming occurs mostly during REM."
+"Broca's damage gives nonfluent, effortful speech.",
+"Why it's correct: Wernicke's (receptive/fluent) aphasia: fluent but nonsensical speech with poor comprehension. Broca's (expressive/nonfluent) aphasia: halting 'broken' speech (Khan's mnemonic) with mostly intact comprehension. Conduction aphasia (arcuate fasciculus) impairs repetition. ~90% of right-handers and ~70% of left-handers have left-hemisphere language.",
+"Callosal damage produces split-brain effects.",
+"Damage impairs repetition (conduction aphasia)."
 ],
 "h": [
-"Topic: Problem Solving and Decision Making",
-"The answer has 2 word(s) and starts with “H”",
-"Re-read the full card in the explanation after answering."
+"Fluent but meaningless.",
+"Comprehension lost."
 ]
 }
 ]

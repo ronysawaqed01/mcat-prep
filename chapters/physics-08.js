@@ -605,6 +605,50 @@ window.CHAPTER_DATA["physics-08"]={
 "Thickness and curvature.",
 "1/f = (n − 1)(...)."
 ]
+},
+{
+"t": "Interference",
+"s": "Khan Academy gap check",
+"q": "Compared with a double slit of the same spacing, a diffraction grating with thousands of slits produces bright fringes that are:",
+"c": [
+"Broader and dimmer",
+"Absent, because the slits cancel",
+"At completely different angles",
+"Same angles, but sharper and brighter"
+],
+"a": 3,
+"w": [
+"More slits make maxima NARROWER and brighter.",
+"Gratings produce strong, sharp maxima.",
+"The maxima condition d sin θ = mλ is the same.",
+"Why it's correct: Gratings obey the same condition for maxima, d sin θ = mλ, so fringes appear at the same angles. With many slits, constructive interference occurs only very precisely at those angles, giving narrow, bright lines that separate wavelengths cleanly. That's why gratings are used in spectroscopes."
+],
+"h": [
+"d sin θ = mλ.",
+"Spectroscopy."
+]
+},
+{
+"t": "Thin films",
+"s": "Khan Academy gap check",
+"q": "Why does a soap bubble show colors?",
+"c": [
+"Total internal reflection traps certain colors",
+"Soap molecules emit colored light",
+"Reflections from the film's two surfaces interfere",
+"The soap disperses light like a prism"
+],
+"a": 2,
+"w": [
+"TIR isn't responsible for thin-film colors.",
+"The film reflects and interferes; it doesn't emit light.",
+"Why it's correct: Light reflects from the front and back surfaces of a thin film; the extra path (~2nt) plus any 180° phase shift on reflection from a higher-index medium makes some wavelengths interfere constructively and others destructively. Since the thickness varies, different colors are reinforced in different spots. Anti-reflection lens coatings use the same principle.",
+"Dispersion isn't the main cause in thin films."
+],
+"h": [
+"Two reflected waves.",
+"Path difference ≈ 2nt."
+]
 }
 ]
 };

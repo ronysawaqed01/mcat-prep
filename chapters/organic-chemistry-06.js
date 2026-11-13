@@ -393,6 +393,28 @@ window.CHAPTER_DATA["organic-chemistry-06"]={
 "Solvent deprotonates."
 ],
 "_fixed": 1
+},
+{
+"t": "Imine derivatives",
+"s": "Khan Academy gap check",
+"q": "Reacting a ketone with hydroxylamine (NH₂OH) gives which product?",
+"c": [
+"A hemiacetal",
+"A hydrazone (C=N–NH₂)",
+"An enamine",
+"An oxime (C=N–OH)"
+],
+"a": 3,
+"w": [
+"Hemiacetals form from alcohols, not nitrogen nucleophiles.",
+"Hydrazones come from hydrazine (NH₂NH₂).",
+"Enamines form from SECONDARY amines.",
+"Why it's correct: Primary amines and their relatives condense with aldehydes and ketones (nucleophilic addition, then loss of water): RNH₂ → imine (C=NR); NH₂OH → oxime; NH₂NH₂ → hydrazone; semicarbazide → semicarbazone. Secondary amines give enamines. Hydrazones are used in the Wolff–Kishner reduction."
+],
+"h": [
+"N–OH group.",
+"Condensation (lose water)."
+]
 }
 ]
 };

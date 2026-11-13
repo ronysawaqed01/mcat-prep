@@ -2,7 +2,8 @@ window.CHAPTER_DATA=window.CHAPTER_DATA||{};
 window.CHAPTER_DATA["psych-soc-02"]={
 "P": {
 "P1": "In a signal detection experiment, a radiologist reviews 200 scans; 100 contain a small tumor. She reports a tumor in 90 of the tumor scans and in 30 of the normal scans. After being told that missing a tumor is very costly, she later reports a tumor more often in both kinds of scans.",
-"P2": "Participants judge weights. Starting from a 100 g weight, the just-noticeable difference (JND) is 5 g. In a separate test, light of 500 nm and 560 nm is shone on the fovea and on the peripheral retina in a dark room, and participants report what they see."
+"P2": "Participants judge weights. Starting from a 100 g weight, the just-noticeable difference (JND) is 5 g. In a separate test, light of 500 nm and 560 nm is shone on the fovea and on the peripheral retina in a dark room, and participants report what they see.",
+"K1": "An audiologist tests a patient's hearing. A tone is played at many intensities; at 20 dB the patient reports hearing it on 50% of trials. In a second task, the patient reports whether a faint tone was present in white noise. Over 100 trials with a tone, she says 'yes' 80 times; over 100 trials with no tone, she says 'yes' 30 times. Later the clinic tells her that missing a tone will lead to an expensive retest, and her 'yes' responses rise on both trial types."
 },
 "Q": [
 {
@@ -441,647 +442,534 @@ window.CHAPTER_DATA["psych-soc-02"]={
 "_fixed": 1
 },
 {
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ is the minimum stimulus energy that will activate a sensory system.",
+"t": "Thresholds",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Passage: the 20 dB value represents the patient's:",
 "c": [
-"difference threshold",
-"two-point threshold",
-"threshold of conscious perception",
-"absolute threshold"
+"Terminal threshold",
+"Subliminal threshold",
+"Difference threshold (JND)",
+"Absolute threshold"
 ],
 "a": 3,
 "w": [
-"“difference threshold” belongs to a different idea: The difference threshold is the minimum difference in magnitude between two stimuli before one can perceive the difference.",
-"“two-point threshold” belongs to a different idea: The two-point threshold is the minimum distance necessary between two points of stimulation on the skin such that the points will be felt as two distinct stimuli.",
-"“threshold of conscious perception” belongs to a different idea: The threshold of conscious perception is the minimum stimulus energy that will create a signal large enough in size and long enough in duration to be brought into awareness.",
-"Correct. The absolute threshold is the minimum stimulus energy that will activate a sensory system. Absolute threshold: weakest amount of a stimulus that a person is able to detect about 50% of the time YouTube Link"
+"That is the maximum intensity before sensation becomes pain or saturates.",
+"Subliminal stimuli fall BELOW the absolute threshold.",
+"The JND concerns detecting a change between two stimuli, not detecting a stimulus at all.",
+"Why it's correct: The absolute threshold is the minimum stimulus intensity detected 50% of the time (Khan stresses the 50% clause because detection is probabilistic, not all-or-none). The difference threshold (JND) is the smallest CHANGE detectable 50% of the time."
 ],
 "h": [
-"Topic: Sensation and Perception",
-"The answer has 2 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
-]
+"Detected half the time.",
+"Minimum to detect."
+],
+"p": "K1"
 },
 {
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ describes how receptors can increase or decrease their sensitivity to a stimulus.",
+"t": "Signal detection",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Passage: what are the patient's hit rate and false-alarm rate in the noise task?",
 "c": [
-"Bottom-up processing",
-"Sensory receptors",
-"Sensory adaptation",
-"Fast-adapting neuron"
+"Hits 20%; false alarms 30%",
+"Hits 30%; false alarms 80%",
+"Hits 80%; false alarms 30%",
+"Hits 80%; false alarms 70%"
 ],
 "a": 2,
 "w": [
-"“Bottom-up processing” belongs to a different idea: Bottom-up processing begins with the stimulus which influences our perception.",
-"“Sensory receptors” belongs to a different idea: Sensory receptors are the part of sensory nerves that respond to stimuli.",
-"Correct. Sensory adaptation describes how receptors can increase or decrease their sensitivity to a stimulus. Amplification = an increase in sensitivity. Note: different . - Kaplan defines sensory adaptation as being up-, or down-regulation in response to stimulus detection (2023-2024). - UWorld textbooks define sensory adaptation as being only the down-regulation of response to stimulus (2024). - Khan Academy varies in its treatment of the term in different videos. Khan Academy Link",
-"“Fast-adapting neuron” belongs to a different idea: Fast-adapting neuron fires as soon as a stimulus starts, then stops firing, then starts again when stimulus stops."
+"20% is the miss rate.",
+"These are swapped.",
+"Why it's correct: Hit = 'yes' when the signal is present (80/100). False alarm = 'yes' when it's absent (30/100). Misses = 20%, correct rejections = 70%. Signal detection theory separates sensitivity (d′) from response bias (criterion).",
+"70% is the correct-rejection rate."
 ],
 "h": [
-"Topic: Sensation and Perception",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
+"Yes + signal = hit.",
+"Yes + no signal = false alarm."
+],
+"p": "K1"
 },
 {
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (eye structure) gathers and filters incoming light.",
+"t": "Signal detection",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Passage: after learning that misses are costly, her 'yes' rate rises on both trial types. What changed?",
 "c": [
-"lens",
-"more",
-"back",
-"cornea"
+"Her absolute threshold decreased",
+"Her sensitivity (d′) increased",
+"Her criterion became more conservative",
+"Her response criterion became more liberal"
 ],
 "a": 3,
 "w": [
-"“lens” belongs to a different idea: The lens refracts incoming light to focus it on the retina.",
-"“more” belongs to a different idea: In the human eye, there are more rods than cones",
-"“back” belongs to a different idea: The retina is the sensory membrane that lines the back of the eye.",
-"Correct. The cornea gathers and filters incoming light. The eye's outermost layer .0, via Wikimedia Commons Khan Academy Link"
+"The tone's detectability didn't change; her willingness to say yes did.",
+"If d′ rose, hits would rise WITHOUT more false alarms.",
+"Conservative = fewer 'yes' answers, the opposite pattern.",
+"Why it's correct: Incentives shift the criterion (response bias), not sensitivity. A liberal criterion → more hits AND more false alarms. Sensitivity (d′, the distance between the noise and signal distributions, per Khan's part 2) depends on stimulus strength and the observer's ability, which didn't change."
 ],
 "h": [
-"Topic: Sensation and Perception",
-"The answer has 1 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
+"Both 'yes' rates went up.",
+"Bias vs sensitivity."
+],
+"p": "K1"
 },
 {
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (eye structure) refracts incoming light to focus it on the retina.",
+"t": "Weber's law",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Holding a 2.0 lb weight, you notice a change to 2.2 lb. According to Weber's law, which change could you just barely notice from a 5.0 lb weight?",
 "c": [
-"lens",
-"cornea",
-"back",
-"gathers and filters"
+"5.0 → 5.5 lb",
+"5.0 → 5.05 lb",
+"5.0 → 5.2 lb",
+"5.0 → 7.0 lb"
 ],
 "a": 0,
 "w": [
-"Correct. The lens refracts incoming light to focus it on the retina. .0, via Wikimedia Commons Khan Academy Link",
-"“cornea” belongs to a different idea: The cornea gathers and filters incoming light.",
-"“back” belongs to a different idea: The retina is the sensory membrane that lines the back of the eye.",
-"“gathers and filters” belongs to a different idea: The cornea gathers and filters incoming light."
+"Why it's correct: Weber's law: the JND is a constant PROPORTION of the original stimulus (ΔI/I = k). 0.2/2.0 = 10%, so for 5.0 lb you need ~0.5 lb. Khan's example: 5.0 → 5.2 lb goes unnoticed even though 2.0 → 2.2 is noticed.",
+"Only 1%, well below the JND.",
+"A fixed 0.2 lb change is only 4% of 5 lb, below the 10% Weber fraction.",
+"Detectable, but far more than the just-noticeable 10%."
 ],
 "h": [
-"Topic: Sensation and Perception",
-"The answer has 1 word(s) and starts with “L”",
-"Re-read the full card in the explanation after answering."
+"Constant ratio, not constant amount.",
+"10% of 5 lb."
 ]
 },
 {
-"t": "Sensation and Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the clear, watery fluid that fills the space between the cornea and lens of the eye. It provides pressure to maintain the shape of the eyeball.",
+"t": "Sensory adaptation",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which is an example of sensory adaptation rather than habituation?",
 "c": [
-"Object constancy",
+"Learning to ignore a ticking clock over days",
+"Receptors firing less to a constant stimulus",
+"Becoming more jumpy after a scare",
+"Associating a sound with food"
+],
+"a": 1,
+"w": [
+"That is habituation, a form of non-associative learning.",
+"Why it's correct: Sensory adaptation happens at the RECEPTOR level: receptors desensitize to a constant stimulus (e.g., no longer feeling your watch, pupils adjusting to light, ear muscles damping loud sound). Habituation is a learned, central decrease in response to a repeated, harmless stimulus. Khan notes that adaptation also protects cells from overexcitation (e.g., too much capsaicin can kill pain receptors).",
+"That is sensitization.",
+"That is classical conditioning."
+],
+"h": [
+"Receptor level.",
+"Constant stimulus."
+]
+},
+{
+"t": "Perception",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Looking at an aircraft cockpit for the first time, a novice examines each gauge separately to build up an understanding. This illustrates:",
+"c": [
+"Perceptual constancy",
+"Top-down processing",
+"Bottom-up (data-driven) processing",
+"Feature-blind (gestalt-first) processing"
+],
+"a": 2,
+"w": [
+"Constancy keeps perceived properties stable despite changing input.",
+"Top-down relies on prior knowledge, which the novice lacks.",
+"Why it's correct: Bottom-up processing builds perception from individual stimulus features up to the whole, especially with novel stimuli (Khan's cockpit example). Top-down processing uses expectations and prior knowledge to interpret stimuli (theory-driven), e.g., a pilot recognizing the instrument panel at a glance.",
+"Not a standard term; the novice is attending to features."
+],
+"h": [
+"Novel stimulus.",
+"Parts to whole."
+]
+},
+{
+"t": "Gestalt",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "We tend to see a set of dots arranged in rows as several rows rather than columns when the dots within each row are closer together. Which Gestalt principle is this?",
+"c": [
+"Proximity",
+"Closure",
+"Similarity",
+"Prägnanz"
+],
+"a": 0,
+"w": [
+"Why it's correct: Proximity: elements close together are grouped. Similarity: alike elements are grouped. Prägnanz (simplicity): we perceive the simplest possible form. Closure fills gaps. Continuity follows smooth lines. Common region groups elements sharing an enclosed area.",
+"Closure fills in missing parts of a figure.",
+"Similarity groups by shared features (color, shape), not distance.",
+"Prägnanz favors the simplest interpretation overall."
+],
+"h": [
+"Distance between elements.",
+"Near = grouped."
+]
+},
+{
+"t": "Depth perception",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which depth cue is BINOCULAR?",
+"c": [
+"Interposition",
 "Retinal disparity",
-"Aqueous humor",
-"Monocular cues"
-],
-"a": 2,
-"w": [
-"“Object constancy” belongs to a different idea: Object constancy is the tendency of animals and humans to see familiar objects as having standard shape, size, color, or location regardless of changes in the angle of perspective, distance, or lighting.",
-"“Retinal disparity” belongs to a different idea: Retinal disparity provides a binocular cue that facilitates depth perception.",
-"Correct. Aqueous humor is the clear, watery fluid that fills the space between the cornea and lens of the eye. It provides pressure to maintain the shape of the eyeball. Produced by the ciliary body Drains through the canal of Schlemm . And Jmarchn., CC BY-SA 3.0, via Wikimedia Commons Khan Academy Link",
-"“Monocular cues” belongs to a different idea: Monocular cues provide depth information when viewing a scene with one eye."
-],
-"h": [
-"Topic: Sensation and Perception",
-"The answer has 2 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (eye structure) is the sensory membrane that lines the back of the eye.",
-"c": [
-"conjunctiva",
-"retina",
-"more",
-"cornea"
+"Motion parallax",
+"Linear perspective"
 ],
 "a": 1,
 "w": [
-"“conjunctiva” belongs to a different idea: The conjunctiva is the thin transparent layer of tissue that lines the inner surface of the eyelid and covers the white part of the eye.",
-"Correct. The retina is the sensory membrane that lines the back of the eye. Contains rods and cones .0, via Wikimedia Commons Khan Academy Link",
-"“more” belongs to a different idea: In the human eye, there are more rods than cones",
-"“cornea” belongs to a different idea: Light first hits the eye at the cornea."
+"Overlap is a monocular cue.",
+"Why it's correct: The eyes are ~2.5 inches apart, so each retina receives a slightly different image; the brain uses that difference (retinal disparity) and the eyes' convergence to judge depth. Monocular cues work with one eye: relative size, interposition, linear perspective, texture gradient, shading and motion parallax.",
+"This works with one eye as you move.",
+"Converging parallel lines work with one eye."
 ],
 "h": [
-"Topic: Sensation and Perception",
-"The answer has 1 word(s) and starts with “R”",
-"Re-read the full card in the explanation after answering."
+"Requires two eyes.",
+"Two slightly different images."
 ]
 },
 {
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Parvocellular cells process _____.",
+"t": "Constancy",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "A red cup looks the same red in sunlight and in shade even though different wavelengths reach the eye. This is:",
 "c": [
-"Magnocellular",
-"shape",
-"motion",
-"bottom-up"
-],
-"a": 1,
-"w": [
-"“Magnocellular” belongs to a different idea: Magnocellular cells process motion.",
-"Correct. Parvocellular cells process shape. Gives us the \"what\" of an object Parvocellular: \"what\" pathway (form and color) Magnocellular: \"where\" pathway (depth and motion) .haslwanter, CC BY-SA 3.0, via Wikimedia Commons Khan Academy Link",
-"“motion” belongs to a different idea: Magnocellular cells process motion.",
-"“bottom-up” belongs to a different idea: Using bottom-up processing, one will process details first, then the whole object."
-],
-"h": [
-"Topic: Sensation and Perception",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The malleus is one of three ossicles in the middle ear and is also called the _____.",
-"c": [
-"stirrup",
-"incus",
-"hammer",
-"stapes"
+"Opponent-process afterimage",
+"Size constancy",
+"Color constancy",
+"Sensory adaptation"
 ],
 "a": 2,
 "w": [
-"“stirrup” belongs to a different idea: The stapes is one of three ossicles in the middle ear and is also called the stirrup.",
-"“incus” belongs to a different idea: The incus is one of three ossicles in the middle ear and is also called the anvil.",
-"Correct. The malleus is one of three ossicles in the middle ear and is also called the hammer. .5, via Wikimedia Commons Khan Academy Link",
-"“stapes” belongs to a different idea: The stapes is one of three ossicles in the middle ear and is also called the stirrup."
+"Afterimages appear after prolonged viewing; they don't stabilize color.",
+"Size constancy concerns distance, not lighting.",
+"Why it's correct: Perceptual constancy keeps object properties stable despite changing sensory input: size constancy (a person walking away doesn't seem to shrink), shape constancy (a door opening still looks rectangular), and color constancy (Khan's red cup).",
+"Adaptation reduces responsiveness; it doesn't stabilize perceived color."
 ],
 "h": [
-"Topic: Sensation and Perception",
-"The answer has 1 word(s) and starts with “H”",
-"Re-read the full card in the explanation after answering."
+"Changing light, same perceived color.",
+"Constancy."
 ]
 },
 {
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ is one of three ossicles in the middle ear and is also called the stirrup.",
+"t": "Somatosensation",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which mechanoreceptor detects deep pressure and vibration and adapts rapidly?",
 "c": [
-"stapes",
-"incus",
-"anvil",
-"malleus"
-],
-"a": 0,
-"w": [
-"Correct. The stapes is one of three ossicles in the middle ear and is also called the stirrup. .0 Khan Academy Link",
-"“incus” belongs to a different idea: The incus is one of three ossicles in the middle ear and is also called the anvil.",
-"“anvil” belongs to a different idea: The incus is one of three ossicles in the middle ear and is also called the anvil.",
-"“malleus” belongs to a different idea: The malleus is one of three ossicles in the middle ear and is also called the hammer."
-],
-"h": [
-"Topic: Sensation and Perception",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ are responsible for balance.",
-"c": [
-"vestibular system",
-"Relative Size",
-"inferior colliculus",
-"Semicircular canals"
+"Ruffini ending",
+"Merkel disc",
+"Meissner's corpuscle",
+"Pacinian corpuscle"
 ],
 "a": 3,
 "w": [
-"“vestibular system” belongs to a different idea: The vestibular system is a sensory system responsible for providing our brain with information about motion, head position, and spatial orientation; it also is involved with motor functions that allow us to keep our balance.",
-"“Relative Size” belongs to a different idea: Relative Size is a monocular cue where an object's size differs in the frame based on distance.",
-"“inferior colliculus” belongs to a different idea: The inferior colliculus is responsible for the startle reflex and vestibulo-ocular reflex.",
-"Correct. Semicircular canals are responsible for balance. When your head moves around, the endolymph (liquid) inside the semicircular canals sloshes around and moves the tiny hairs that line each canal. .com staff (2014). \"Medical gallery of Blausen Medical 2014\". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436., CC BY 3.0, via Wikimedia Commons"
+"Ruffini endings sense stretch and are slowly adapting.",
+"Merkel discs are slowly adapting, for sustained light touch.",
+"Meissner's detects light touch and texture, not deep vibration.",
+"Why it's correct: Pacinian corpuscles (layered 'onion' lamellae, deep dermis) detect vibration and deep pressure, rapidly adapting. Meissner's corpuscles detect light touch and texture (rapidly adapting, glabrous skin). Merkel discs detect sustained light touch and pressure (slowly adapting, near the stratum basale). Ruffini endings detect skin stretch (slow)."
 ],
 "h": [
-"Topic: Sensation and Perception",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Lamellae.",
+"Deep and vibration."
 ]
 },
 {
-"t": "Sensation and Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The _____ (brain structure) is responsible for the startle reflex and vestibulo-ocular reflex.",
+"t": "Somatosensation",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "On the somatosensory homunculus, why are the lips and fingertips drawn so large?",
 "c": [
-"optic chiasm",
-"inferior colliculus",
-"middle ear",
-"acoustic reflex"
+"They are processed in the occipital lobe",
+"The most cortex is devoted to their input",
+"They have very few sensory receptors overall",
+"They are the largest body parts by area"
 ],
 "a": 1,
 "w": [
-"“optic chiasm” belongs to a different idea: The optic chiasm is a/an X-shaped structure formed by the crossing of the optic nerves in the brain.",
-"Correct. The inferior colliculus is responsible for the startle reflex and vestibulo-ocular reflex. The vestibulo-ocular reflex (VOR) is a gaze stabilizing reflex: the sensory signals encoding head movements are transformed into motor commands that generate compensatory eye movements in the opposite direction of the head movement, thus ensuring stable vision. The startle reflex is a brainstem reflectory reaction (reflex) that serves to protect vulnerable parts, such as the back of the neck (whole-body startle) and…",
-"“middle ear” belongs to a different idea: The acoustic reflex involves contracting muscles in our middle ear to dampen vibrations and protect the inner ear.",
-"“acoustic reflex” belongs to a different idea: The acoustic reflex involves contracting muscles in our middle ear to dampen vibrations and protect the inner ear."
+"Somatosensation is in the parietal lobe.",
+"Why it's correct: The homunculus maps the postcentral gyrus (primary somatosensory cortex, parietal lobe). Body parts are drawn in proportion to the cortical area that processes their input, which reflects receptor density and sensitivity, not physical size. Hands and lips get disproportionate cortex.",
+"They're especially rich in receptors.",
+"Physical size doesn't determine cortical area."
 ],
 "h": [
-"Topic: Sensation and Perception",
-"The answer has 2 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
+"Cortical magnification.",
+"Receptor density."
 ]
 },
 {
-"t": "Sensation and Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is a temperature that is felt by the skin as neither warm nor cold.",
+"t": "Proprioception",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "How does proprioception differ from kinesthesia?",
 "c": [
-"Physiological zero",
-"Tympanic membrane",
-"Somatosensation",
-"Thermoreception"
+"Proprioception senses position; kinesthesia senses movement",
+"Both refer only to the vestibular system",
+"Kinesthesia is the sense of temperature",
+"Proprioception senses movement; kinesthesia senses position"
 ],
 "a": 0,
 "w": [
-"Correct. Physiological zero is a temperature that is felt by the skin as neither warm nor cold. Under ordinary conditions usually falls at about 85° to 90°F.",
-"“Tympanic membrane” belongs to a different idea: Tympanic membrane is a thin flap of skin that is stretched tight like a drum and vibrates when sound hits it.",
-"“Somatosensation” belongs to a different idea: Somatosensation refers to the four touch modalities: pressure, vibration, pain, and temperature.",
-"“Thermoreception” belongs to a different idea: Thermoreception is the sense by which an organism perceives temperature, or more accurately, temperature differences are inferred."
+"Why it's correct: Khan: proprioception = awareness of body position in space (e.g., knowing where your arm is with eyes closed). Kinesthesia = sense of body MOVEMENT. Both rely on muscle spindles, Golgi tendon organs and joint receptors. The vestibular system adds balance and head orientation.",
+"They rely mostly on muscle and joint receptors.",
+"Temperature sense is thermoception.",
+"These are reversed."
 ],
 "h": [
-"Topic: Sensation and Perception",
-"The answer has 2 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Where vs moving.",
+"Muscle spindles."
+]
+},
+{
+"t": "Pain & temperature",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Capsaicin in chili peppers feels hot because it:",
+"c": [
+"Raises the actual temperature of the tongue",
+"Binds TRPM8, the cold receptor",
+"Binds TRPV1, the receptor activated by heat",
+"Activates Pacinian corpuscles"
+],
+"a": 2,
+"w": [
+"It doesn't change tissue temperature; it triggers heat receptors.",
+"TRPM8 responds to cold and menthol.",
+"Why it's correct: TRPV1 channels open in response to noxious heat (>~43 °C) and capsaicin, causing the same conformational change and a burning sensation. Clarification: Khan presents TRPV1 as THE temperature receptor; cold is sensed by other channels (e.g., TRPM8, activated by menthol). Pain fibers: A-delta (fast, sharp) and C (slow, dull); A-beta fibers carry touch.",
+"Those are vibration mechanoreceptors."
+],
+"h": [
+"Same receptor as heat.",
+"Menthol is the cold analog."
+]
+},
+{
+"t": "Vestibular",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which vestibular structure detects LINEAR acceleration and head tilt relative to gravity?",
+"c": [
+"The semicircular canals",
+"The tympanic membrane",
+"The cochlea",
+"The otolith organs"
+],
+"a": 3,
+"w": [
+"The canals sense rotation (angular acceleration).",
+"The eardrum vibrates with sound.",
+"The cochlea transduces sound.",
+"Why it's correct: Otolith organs contain calcium carbonate crystals (otoconia) on a gel layer; because the crystals are heavier than the gel, linear acceleration or tilting shifts them and bends the hair cells. The three semicircular canals, set orthogonally (at right angles), detect ROTATIONAL acceleration via endolymph flow. Mismatched signals cause vertigo and dizziness."
+],
+"h": [
+"Crystals heavier than gel.",
+"Linear vs rotational."
 ]
 },
 {
 "t": "Vision",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Light is a _____ (... wave).",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Arrange the photoreceptor events of phototransduction in order.",
 "c": [
-"cornea",
-"chromophore retinal",
-"gathers and filters",
-"transverse wave"
+"cGMP rises → Na⁺ channels close → retinal isomerizes",
+"Light opens Na⁺ channels → rod depolarizes → more glutamate is released",
+"All-trans → 11-cis retinal → transducin → K⁺ channels open",
+"Retinal isomerizes → transducin → PDE breaks cGMP → Na⁺ channels close"
 ],
 "a": 3,
 "w": [
-"“cornea” belongs to a different idea: Light first hits the eye at the cornea.",
-"“chromophore retinal” belongs to a different idea: Opsins are a group of proteins, made light-sensitive, via the chromophore retinal found in photoreceptor cells of the retina.",
-"“gathers and filters” belongs to a different idea: The cornea gathers and filters incoming light.",
-"Correct. Light is a transverse wave. Light is a transverse wave because its components vibrate perpendicular to the direction of propagation Khan Academy Link"
+"cGMP FALLS, and isomerization comes first.",
+"Light CLOSES Na⁺ channels and hyperpolarizes photoreceptors.",
+"Light converts 11-cis → all-trans, not the reverse.",
+"Why it's correct: Light converts 11-cis retinal to all-trans retinal in rhodopsin, which activates transducin (a G protein), which activates phosphodiesterase. PDE lowers cGMP, so cGMP-gated Na⁺ channels CLOSE. The rod hyperpolarizes and releases LESS glutamate onto bipolar cells. In the dark, the channels stay open (the 'dark current')."
 ],
 "h": [
-"Topic: Vision",
-"The answer has 2 word(s) and starts with “T”",
-"Re-read the full card in the explanation after answering."
+"Light hyperpolarizes rods.",
+"cGMP falls."
 ]
 },
 {
 "t": "Vision",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Electromagnetic waves are _____ waves that consist of an oscillating electric field and an oscillating magnetic field.",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which statement about rods and cones is correct?",
 "c": [
-"closer",
-"gustatory",
-"transverse",
-"pitches"
+"Rods are ~1,000× more light-sensitive; cones give color",
+"Rods are concentrated in the fovea",
+"The optic disc has the most cones",
+"Cones outnumber rods ~20:1 and dominate the retinal periphery"
+],
+"a": 0,
+"w": [
+"Why it's correct: ~120 million rods, mostly peripheral, contain rhodopsin and handle dim-light and night vision. ~6 million cones are concentrated in the fovea for color and high acuity. Khan gives cone proportions of ~60% L (red), 30% M (green), 10% S (blue). S-cones are actually only ~2–7%. The optic disc (blind spot) has no photoreceptors.",
+"The fovea is packed with cones.",
+"The optic disc has NO photoreceptors (blind spot).",
+"Rods outnumber cones ~20:1 and dominate the periphery."
+],
+"h": [
+"Night vision.",
+"Fovea = cones."
+]
+},
+{
+"t": "Vision",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "A tumor compresses the optic chiasm. Which visual-field loss is most likely?",
+"c": [
+"Loss of the entire left visual field",
+"Complete blindness in one eye",
+"Loss of both temporal (outer) visual fields",
+"Loss of both nasal (inner) visual fields"
 ],
 "a": 2,
 "w": [
-"“closer” belongs to a different idea: Interposition is a monocular cue describing when an object that partially blocks another object is perceived as being closer.",
-"“gustatory” belongs to a different idea: Taste buds are barrel-shaped structures that consist of many gustatory cells.",
-"Correct. Electromagnetic waves are transverse waves that consist of an oscillating electric field and an oscillating magnetic field. The two fields are perpendicular to each other and to the direction of propagation of the wave. Khan Academy Link",
-"“pitches” belongs to a different idea: Place theory posits that one is able to hear different pitches because different sound waves trigger activity at different places along the cochlea’s basilar membrane."
+"That results from damage to the right optic tract or cortex.",
+"That would result from damage to one optic nerve before the chiasm.",
+"Why it's correct: At the chiasm, fibers from the NASAL half of each retina cross. The nasal retina sees the TEMPORAL visual field, so chiasm compression (e.g., a pituitary tumor) causes bitemporal hemianopia ('tunnel vision'). Temporal-retina fibers stay ipsilateral.",
+"Nasal-field fibers (temporal retina) don't cross at the chiasm."
 ],
 "h": [
-"Topic: Vision",
-"The answer has 1 word(s) and starts with “T”",
-"Re-read the full card in the explanation after answering."
+"Crossing fibers.",
+"Nasal retina sees the temporal field."
 ]
 },
 {
 "t": "Vision",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: In the visible spectrum, red has the _____ wavelength.",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Hubel and Wiesel's discovery of neurons that respond to edges at particular orientations supports:",
 "c": [
-"smallest",
-"closer",
-"violet",
-"longest"
-],
-"a": 3,
-"w": [
-"“smallest” belongs to a different idea: In the visible spectrum, violet has the smallest wavelength.",
-"“closer” belongs to a different idea: Interposition is a monocular cue describing when an object that partially blocks another object is perceived as being closer.",
-"“violet” belongs to a different idea: In the visible spectrum, violet has the smallest wavelength.",
-"Correct. In the visible spectrum, red has the longest wavelength. Mnemonic: ROY G BIV Wave length of Red = 700nm Violet = 400nm Khan Academy Link"
-],
-"h": [
-"Topic: Vision",
-"The answer has 1 word(s) and starts with “L”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Vision",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: In the visible spectrum, _____ (color) has the smallest wavelength.",
-"c": [
-"iris",
-"longest",
-"violet",
-"red"
-],
-"a": 2,
-"w": [
-"“iris” belongs to a different idea: The iris gives the eye color and is the muscle used to modulate the size of the pupil.",
-"“longest” belongs to a different idea: In the visible spectrum, red has the longest wavelength.",
-"Correct. In the visible spectrum, violet has the smallest wavelength. Mnemonic: ROY G BIV .0, via Wikimedia Commons Red = 700 nm Violet = 400 nm",
-"“red” belongs to a different idea: In the visible spectrum, red has the longest wavelength."
-],
-"h": [
-"Topic: Vision",
-"The answer has 1 word(s) and starts with “V”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Vision",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: In the visible spectrum, violet has the _____ wavelength.",
-"c": [
-"closer",
-"smallest",
-"longest",
-"red"
+"Opponent-process theory",
+"Feature detection",
+"Trichromatic theory",
+"Top-down processing"
 ],
 "a": 1,
 "w": [
-"“closer” belongs to a different idea: Interposition is a monocular cue describing when an object that partially blocks another object is perceived as being closer.",
-"Correct. In the visible spectrum, violet has the smallest wavelength. Mnemonic: ROY G BIV .0, via Wikimedia Commons Red = 700 nm Violet = 400 nm",
-"“longest” belongs to a different idea: In the visible spectrum, red has the longest wavelength.",
-"“red” belongs to a different idea: In the visible spectrum, red has the longest wavelength."
+"That explains color afterimages via paired opponent cells.",
+"Why it's correct: Feature detectors in the visual cortex respond to specific features (lines, angles, motion). Parallel processing handles color, form, motion and depth simultaneously in separate pathways. Khan's example: spinning wheels are hard to see in detail because the motion pathway dominates.",
+"That explains color via three cone types.",
+"Edge-detecting cells are a bottom-up mechanism."
 ],
 "h": [
-"Topic: Vision",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Orientation-specific cells.",
+"Nobel Prize, cat cortex."
 ]
 },
 {
-"t": "Principles of Sensation",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... & ...) are mechanoreceptors essential for light touch sensation.",
+"t": "Hearing",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "In what order does sound pass through the ear?",
 "c": [
-"Merkel cells and Meissner's corpuscles",
-"ON CENTER retinal ganglion cells",
-"Shading and contour",
-"pressure, vibration, pain, and temperature"
+"Pinna → cochlea → eardrum → ossicles",
+"Eardrum → stapes → incus → malleus → round window → cochlea",
+"Cochlea → oval window → ossicles → eardrum",
+"Eardrum → malleus → incus → stapes → oval window → cochlea"
 ],
-"a": 0,
+"a": 3,
 "w": [
-"Correct. Merkel cells and Meissner's corpuscles are mechanoreceptors essential for light touch sensation. . When using this .com staff (2014). \"Medical gallery of Blausen Medical 2014\". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436., CC BY 3.0, via Wikimedia Commons",
-"“ON CENTER retinal ganglion cells” belongs to a different idea: When ON CENTER bipolar cells are turned on, this activates ON CENTER retinal ganglion cells, which send signals to the optic nerve.",
-"“Shading and contour” belongs to a different idea: Shading and contour is a monocular cue that uses light and shadows to perceive form/depth/contours.",
-"“pressure, vibration, pain, and temperature” belongs to a different idea: Somatosensation refers to the four touch modalities: pressure, vibration, pain, and temperature."
+"The cochlea is the innermost structure.",
+"The ossicle order is reversed, and the stapes contacts the OVAL window.",
+"This is backwards.",
+"Why it's correct: The ossicles amplify vibrations from the tympanic membrane and the stapes pushes on the OVAL window (Khan's transcript says 'elliptical window'; the standard name is oval window), creating fluid waves in the cochlea that bend hair cells on the basilar membrane (organ of Corti). The round window relieves the pressure."
 ],
 "h": [
-"Topic: Principles of Sensation",
-"The answer has 5 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
+"Hammer, anvil, stirrup.",
+"The stapes meets the oval window."
 ]
 },
 {
-"t": "Principles of Sensation",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Merkel cells and Meissner's corpuscles are mechanoreceptors essential for _____.",
+"t": "Hearing",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Hair cells at the BASE of the basilar membrane (near the oval window) respond best to which frequencies?",
 "c": [
-"accessory olfactory bulbs",
-"potentially harmful stimuli",
-"light touch sensation",
-"your body's movements"
+"Low frequencies (~20 Hz, the lower limit of hearing)",
+"All frequencies equally",
+"High frequencies (up to ~20,000 Hz)",
+"About 1,600 Hz only"
 ],
 "a": 2,
 "w": [
-"“accessory olfactory bulbs” belongs to a different idea: The accessory olfactory bulbs are not present in humans but allows animals to rely more heavily on pheromones.",
-"“potentially harmful stimuli” belongs to a different idea: Nociceptive pain is caused by potentially harmful stimuli.",
-"Correct. Merkel cells and Meissner's corpuscles are mechanoreceptors essential for light touch sensation. . When using this .com staff (2014). \"Medical gallery of Blausen Medical 2014\". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436., CC BY 3.0, via Wikimedia Commons",
-"“your body's movements” belongs to a different idea: Kinaesthesia is the sense that tells you information about your body's movements."
+"Low frequencies peak near the apex.",
+"Different regions are tuned to different frequencies (tonotopy).",
+"Why it's correct: Place theory: the stiff, narrow base resonates to high frequencies; the wide, floppy apex to low ones. Humans hear ~20–20,000 Hz. Correction: Khan's auditory-processing video labels the basal hair cells '1,600 Hz'. The base actually codes the highest frequencies (~20 kHz). Low frequencies are also coded by firing rate (frequency/volley theory).",
+"That figure in the video is an error; the base codes the highest frequencies."
 ],
 "h": [
-"Topic: Principles of Sensation",
-"The answer has 3 word(s) and starts with “L”",
-"Re-read the full card in the explanation after answering."
+"Stiff, narrow base.",
+"Place theory."
 ]
 },
 {
-"t": "Principles of Sensation",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Merkel cells and Meissner's corpuscles are _____ essential for light touch sensation.",
+"t": "Hearing",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "A patient has sensorineural ('nerve') deafness from damaged cochlear hair cells. Which treatment directly bypasses the damaged cells?",
 "c": [
-"shape",
-"cornea",
-"motion",
-"mechanoreceptors"
-],
-"a": 3,
-"w": [
-"“shape” belongs to a different idea: Parvocellular cells process shape.",
-"“cornea” belongs to a different idea: Light first hits the eye at the cornea.",
-"“motion” belongs to a different idea: Magnocellular cells process motion.",
-"Correct. Merkel cells and Meissner's corpuscles are mechanoreceptors essential for light touch sensation. . When using this .com staff (2014). \"Medical gallery of Blausen Medical 2014\". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436., CC BY 3.0, via Wikimedia Commons"
-],
-"h": [
-"Topic: Principles of Sensation",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Sensation and Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Subliminal stimuli are stimuli that _____ a person's threshold for perception.",
-"c": [
-"absolute threshold",
-"fall below",
-"difference threshold",
-"two-point threshold"
-],
-"a": 1,
-"w": [
-"“absolute threshold” belongs to a different idea: The absolute threshold is the minimum stimulus energy that will activate a sensory system.",
-"Correct. Subliminal stimuli are stimuli that fall below a person's threshold for perception. It can't be seen by the naked eye or consciously heard Example: visual stimuli that is flashed so quickly on a screen that a person can't process it so therefore they are unaware they have seen anything Khan Academy Link",
-"“difference threshold” belongs to a different idea: The difference threshold is the minimum difference in magnitude between two stimuli before one can perceive the difference.",
-"“two-point threshold” belongs to a different idea: The two-point threshold is the minimum distance necessary between two points of stimulation on the skin such that the points will be felt as two distinct stimuli."
-],
-"h": [
-"Topic: Sensation and Perception",
-"The answer has 2 word(s) and starts with “F”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the process by which light is converted into electrical signals in the rods, cones and photosensitive ganglion cells of the retina of the eye.",
-"c": [
-"Visual phototransduction",
-"Parvocellular",
-"more",
-"Opsins"
+"A cochlear implant",
+"Tympanic membrane repair",
+"Removing the ossicles",
+"A conventional hearing aid"
 ],
 "a": 0,
 "w": [
-"Correct. Visual phototransduction is the process by which light is converted into electrical signals in the rods, cones and photosensitive ganglion cells of the retina of the eye. .0, via Wikimedia Commons Khan Academy Link",
-"“Parvocellular” belongs to a different idea: Parvocellular cells process shape.",
-"“more” belongs to a different idea: In the human eye, there are more rods than cones",
-"“Opsins” belongs to a different idea: Opsins are a group of proteins, made light-sensitive, via the chromophore retinal found in photoreceptor cells of the retina."
+"Why it's correct: Cochlear implants pick up sound with a microphone and processor, transmit it to an internal receiver, and stimulate the auditory nerve directly through an electrode array in the cochlea, bypassing the hair cells. Hearing aids just amplify sound and help conductive or mild loss.",
+"That treats conductive loss from eardrum damage.",
+"The ossicles conduct sound; removing them would worsen hearing.",
+"Amplification doesn't help if hair cells can't transduce the sound."
 ],
 "h": [
-"Topic: Sensation and Perception",
-"The answer has 2 word(s) and starts with “V”",
-"Re-read the full card in the explanation after answering."
+"Bypass the hair cells.",
+"Electrodes on the auditory nerve."
 ]
 },
 {
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Taste buds are concentrated at the _____ (front, back, or sides) of the tongue.",
+"t": "Smell",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which feature of olfaction is unique among the senses?",
 "c": [
-"Papillae",
-"Filiform",
-"front",
-"gustatory"
+"It has only five receptor types",
+"It bypasses the thalamus",
+"It projects first to the occipital lobe",
+"It uses ionotropic receptors only"
+],
+"a": 1,
+"w": [
+"That's taste (5 tastes); smell has hundreds of receptor types.",
+"Why it's correct: Olfactory receptor neurons (GPCRs; ~400 types, each neuron expressing one) pass through the cribriform plate and synapse in olfactory-bulb glomeruli. Mitral/tufted cells project to olfactory cortex, amygdala and entorhinal cortex, bypassing the thalamus. That direct limbic link helps explain smell's strong tie to emotion and memory.",
+"The occipital lobe handles vision.",
+"Odorant receptors are G-protein-coupled (metabotropic)."
+],
+"h": [
+"Relay station exception.",
+"Emotion and memory link."
+]
+},
+{
+"t": "Pheromones",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "In many animals, pheromones are detected by which system and influence which brain structure?",
+"c": [
+"Vomeronasal system → amygdala",
+"Retina → visual cortex",
+"Taste buds → gustatory cortex",
+"Cochlea → auditory cortex"
+],
+"a": 0,
+"w": [
+"Why it's correct: Khan: pheromones bind receptors in the vomeronasal organ (accessory olfactory system), which projects to the accessory olfactory bulb and then the amygdala/hypothalamus to trigger behavioral responses (mating, aggression). They're especially important in insects; their role in humans is debated.",
+"That's vision.",
+"Taste is a separate chemical sense.",
+"That's hearing."
+],
+"h": [
+"Accessory olfactory system.",
+"Behavioral responses."
+]
+},
+{
+"t": "Taste",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which list contains the five basic tastes?",
+"c": [
+"Sweet, sour, salty, savory, minty",
+"Sweet, sour, salty, bitter, spicy",
+"Sweet, sour, salty, bitter, umami",
+"Sweet, bitter, metallic, fatty, salty"
 ],
 "a": 2,
 "w": [
-"“Papillae” belongs to a different idea: Papillae are small protrusions on the surface of the tongue which contain taste buds.",
-"“Filiform” belongs to a different idea: Filiform papillae do not contain taste buds.",
-"Correct. Taste buds are concentrated at the front of the tongue. .0, via Wikimedia Commons Khan Academy Link",
-"“gustatory” belongs to a different idea: Taste buds are barrel-shaped structures that consist of many gustatory cells."
+"'Minty' is a cold sensation (TRPM8).",
+"'Spicy' is pain/heat (TRPV1), not a taste.",
+"Why it's correct: Each taste cell in a bud is specialized for one of the five tastes; signals travel via cranial nerves (VII, IX, X) to the brainstem and thalamus, then to the gustatory cortex (insula/frontal operculum). Much of 'flavor' actually comes from smell. Note: Khan's transcript mentions '3 different types of taste buds'. The key fact is five taste QUALITIES.",
+"Umami and sour are standard; 'metallic' and 'fatty' aren't among the classic five."
 ],
 "h": [
-"Topic: Sensation and Perception",
-"The answer has 1 word(s) and starts with “F”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Sensation and Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the neural transformation of multiple neural signals into a perception.",
-"c": [
-"Sensation",
-"Processing",
-"Photoreceptors",
-"Sensory ganglia"
-],
-"a": 1,
-"w": [
-"“Sensation” belongs to a different idea: Sensation requires a physical stimulus to be converted into a neural impulse.",
-"Correct. Processing is the neural transformation of multiple neural signals into a perception. For example, neural signals from thousands of individual .",
-"“Photoreceptors” belongs to a different idea: Photoreceptors convert light to neural impulses.",
-"“Sensory ganglia” belongs to a different idea: Sensory ganglia are enlargements along peripheral nerves that transmit signals to the CNS."
-],
-"h": [
-"Topic: Sensation and Perception",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Sensation requires a physical stimulus to be converted into a _____.",
-"c": [
-"somatosensory cortex",
-"sensory homunculus",
-"absolute threshold",
-"neural impulse"
-],
-"a": 3,
-"w": [
-"“somatosensory cortex” belongs to a different idea: This is an example of a/an sensory homunculus. It is a physical representation of the somatosensory cortex.",
-"“sensory homunculus” belongs to a different idea: This is an example of a/an sensory homunculus. It is a physical representation of the somatosensory cortex.",
-"“absolute threshold” belongs to a different idea: The absolute threshold is the minimum stimulus energy that will activate a sensory system.",
-"Correct. Sensation requires a physical stimulus to be converted into a neural impulse."
-],
-"h": [
-"Topic: Sensation and Perception",
-"The answer has 2 word(s) and starts with “N”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: There is higher resolution in the fovea because there are no _____ in the way of light entering the cell.",
-"c": [
-"axons",
-"cornea",
-"photopic",
-"lens"
-],
-"a": 0,
-"w": [
-"Correct. There is higher resolution in the fovea because there are no axons in the way of light entering the cell. . And Jmarchn., CC BY-SA 3.0, via Wikimedia Commons Khan Academy Link",
-"“cornea” belongs to a different idea: Light first hits the eye at the cornea.",
-"“photopic” belongs to a different idea: The photopic system of vision is associated with cones and occurs at high levels of light.",
-"“lens” belongs to a different idea: The lens refracts incoming light to focus it on the retina."
-],
-"h": [
-"Topic: Sensation and Perception",
-"The answer has 1 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Sensation and Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ (Type of nerve fiber) are intermediate in diameter with less myelin.",
-"c": [
-"A-delta fibers",
-"Relative Size",
-"A-beta fibers",
-"C fibers"
-],
-"a": 0,
-"w": [
-"Correct. A-delta fibers are intermediate in diameter with less myelin. Nerve fibers are classified according to diameter, degree of myelination, and speed of conduction - A: A-beta fiber, Large diameter, myelinated somatic sensory and motor fibers - B: A-delta fiber, Intermediate diameter, lightly myelinated ANS fibers - C: C fiber, Smallest diameter, unmyelinated ANS fibers",
-"“Relative Size” belongs to a different idea: Relative Size is a monocular cue where an object's size differs in the frame based on distance.",
-"“A-beta fibers” belongs to a different idea: A-beta fibers are fast, thick, and covered in myelin.",
-"“C fibers” belongs to a different idea: C fibers are unmyelinated and very small in diameter."
-],
-"h": [
-"Topic: Sensation and Perception",
-"The answer has 2 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Sensation and Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Visual cues allow us to _____ visual information.",
-"c": [
-"lateral geniculate nucleus (LGN)",
-"optic disc",
-"optic nerve",
-"perceptually organize"
-],
-"a": 3,
-"w": [
-"“lateral geniculate nucleus (LGN)” belongs to a different idea: The item missing from the visual pathway: Eye → optic nerves → optic chiasm → optic tracts → lateral geniculate nucleus (LGN) → visual radiations → visual cortex",
-"“optic disc” belongs to a different idea: The optic disc is the region of the retina where axons converge to form the optic nerve, which carries visual information to the brain.",
-"“optic nerve” belongs to a different idea: The optic disc is the region of the retina where axons converge to form the optic nerve, which carries visual information to the brain.",
-"Correct. Visual cues allow us to perceptually organize visual information. A.K.A. organize by grouping visual elements to determine meaning of the visual as a whole"
-],
-"h": [
-"Topic: Sensation and Perception",
-"The answer has 2 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Savory = umami.",
+"Capsaicin isn't a taste."
 ]
 }
 ]

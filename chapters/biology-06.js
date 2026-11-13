@@ -1009,6 +1009,28 @@ window.CHAPTER_DATA["biology-06"]={
 "Right = Released more easily."
 ],
 "_fixed": 1
+},
+{
+"t": "Gas transport",
+"s": "Khan Academy gap check",
+"q": "Why does deoxygenated blood in systemic capillaries carry MORE CO₂ than oxygenated blood at the same PCO₂?",
+"c": [
+"Carbonic anhydrase is absent from venous red cells",
+"The Bohr effect: CO₂ increases hemoglobin's O₂ affinity",
+"The Haldane effect",
+"Henry's law: CO₂ is less soluble in venous plasma"
+],
+"a": 2,
+"w": [
+"Carbonic anhydrase is present in all RBCs.",
+"Bohr: CO₂/H⁺ DECREASE O₂ affinity; it concerns O₂ unloading, not CO₂ carriage.",
+"Why it's correct: Haldane effect: when Hb releases O₂, it binds more CO₂ (as carbaminohemoglobin) and buffers more H⁺, which pulls the bicarbonate reaction forward. In the lungs, oxygenation of Hb drives CO₂ off. Contrast with the Bohr effect: high CO₂/H⁺ lowers Hb's O₂ affinity (right shift), unloading O₂ in tissues. The two are complementary.",
+"Solubility doesn't explain the extra CO₂ carried by deoxygenated blood."
+],
+"h": [
+"Deoxy-Hb.",
+"Complement of the Bohr effect."
+]
 }
 ]
 };

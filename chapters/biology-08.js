@@ -1069,6 +1069,28 @@ window.CHAPTER_DATA["biology-08"]={
 "PCR = DNA; Western = proteins by size."
 ],
 "_fixed": 1
+},
+{
+"t": "Adaptive immunity",
+"s": "Khan Academy gap check",
+"q": "Why does an antigen trigger expansion of only a few lymphocyte clones out of millions?",
+"c": [
+"Antigens instruct lymphocytes to build a matching receptor",
+"Innate cells make antibodies that select clones",
+"All lymphocytes respond equally to every antigen",
+"Clonal selection of matching cells"
+],
+"a": 3,
+"w": [
+"This 'instructive' model was disproven; receptors exist before exposure.",
+"Only plasma cells (from B cells) make antibodies.",
+"Each clone has one specificity.",
+"Why it's correct: Each B or T cell expresses a single receptor specificity, generated randomly by V(D)J recombination before any antigen exposure. An antigen 'selects' the matching cells, which proliferate into effector cells (plasma cells, CTLs) and memory cells. Self-reactive clones are deleted during development (clonal deletion → self-tolerance)."
+],
+"h": [
+"Pre-existing receptors.",
+"Selection, not instruction."
+]
 }
 ]
 };

@@ -647,6 +647,28 @@ window.CHAPTER_DATA["physics-04"]={
 "≈10⁵ Pa.",
 "760 mmHg."
 ]
+},
+{
+"t": "Fluid dynamics",
+"s": "Khan Academy gap check",
+"q": "A Pitot tube on an airplane measures airspeed by comparing:",
+"c": [
+"Buoyant force on the wings",
+"Stagnation pressure with static pressure",
+"The Doppler shift of engine noise",
+"Air temperature at two altitudes"
+],
+"a": 1,
+"w": [
+"Buoyancy is negligible for an airplane.",
+"Why it's correct: Air brought to rest at the tube's opening has stagnation pressure P + ½ρv². A side port reads static pressure P. By Bernoulli, the difference equals ½ρv², so v = √(2ΔP/ρ). It's an application of Bernoulli's equation, like the Venturi meter.",
+"The Pitot tube is a pressure-based device.",
+"Temperature doesn't give airspeed directly."
+],
+"h": [
+"½ρv².",
+"Bernoulli application."
+]
 }
 ]
 };

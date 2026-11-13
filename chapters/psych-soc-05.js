@@ -2,7 +2,8 @@ window.CHAPTER_DATA=window.CHAPTER_DATA||{};
 window.CHAPTER_DATA["psych-soc-05"]={
 "P": {
 "P1": "Participants receive an injection of epinephrine. Some are told to expect a racing heart and shaky hands; others are told nothing. Each then waits with a confederate who acts either euphoric or angry. Uninformed participants report feeling whichever emotion the confederate displays, while informed participants report little emotional change.",
-"P2": "A medical student facing exams first judges whether the exams threaten her and then whether she has the resources to cope. Weeks of high stress are followed by frequent colds. In a lab study, rats exposed to a stressor show an initial spike in cortisol and epinephrine, a period of sustained high hormone levels, and eventually physical breakdown if the stressor never ends."
+"P2": "A medical student facing exams first judges whether the exams threaten her and then whether she has the resources to cope. Weeks of high stress are followed by frequent colds. In a lab study, rats exposed to a stressor show an initial spike in cortisol and epinephrine, a period of sustained high hormone levels, and eventually physical breakdown if the stressor never ends.",
+"K1": "Two medical students learn they failed a practice exam. Student A thinks, 'This is a disaster I can't handle,' and her heart races. Student B thinks, 'This shows me exactly what to study; I have time and a tutor,' and feels energized. Weeks later, Student A has had a cold twice and a small cut on her hand is healing slowly."
 },
 "Q": [
 {
@@ -58,7 +59,7 @@ window.CHAPTER_DATA["psych-soc-05"]={
 "s": "Khan Academy notes + Anki deck",
 "q": "Which statement about Maslow's hierarchy and self-determination theory is correct?",
 "c": [
-"Self-actualization forms the base of the pyramid",
+"Self-actualization forms the base of Maslow's pyramid of needs",
 "Safety needs sit above esteem needs",
 "Self-determination stresses money and grades",
 "Autonomy, competence, relatedness drive intrinsic motivation"
@@ -107,7 +108,7 @@ window.CHAPTER_DATA["psych-soc-05"]={
 "q": "What are the three components of emotion, and which emotions are universal?",
 "c": [
 "Cognitive only; no universal expressions",
-"Behavioral only; twenty universal emotions",
+"Behavioral only; twenty universal emotional expressions",
 "Physiological, behavioral, cognitive; six universal faces",
 "Emotions are entirely culture-specific"
 ],
@@ -180,7 +181,7 @@ window.CHAPTER_DATA["psych-soc-05"]={
 "q": "Which brain structures are involved in emotion?",
 "c": [
 "Cerebellum, medulla, pons, and spinal cord",
-"Occipital lobe, parietal lobe, and retina only",
+"Occipital lobe, parietal lobe, and the retina only",
 "Amygdala, hypothalamus, hippocampus, prefrontal cortex",
 "Pons, cerebellum, and basal ganglia alone"
 ],
@@ -204,7 +205,7 @@ window.CHAPTER_DATA["psych-soc-05"]={
 "p": "P2",
 "q": "What is the student doing, according to Lazarus?",
 "c": [
-"Experiencing Selye's alarm phase",
+"Experiencing the alarm phase of Selye's GAS",
 "Using a defense mechanism",
 "Primary and secondary cognitive appraisal",
 "Displaying learned helplessness"
@@ -369,716 +370,468 @@ window.CHAPTER_DATA["psych-soc-05"]={
 "_fixed": 1
 },
 {
-"t": "Motivation",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the purpose, or driving force, behind our actions.",
+"t": "Motivation theories",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "Your trainer says you must do 50 more lunges before you can drink water. You push through to relieve your thirst. Which theory best explains this motivation?",
 "c": [
-"Meaning-focused",
-"Coping",
-"Adaptive",
-"Motivation"
-],
-"a": 3,
-"w": [
-"“Meaning-focused” belongs to a different idea: Meaning-focused coping involves searching for meaning in adversity and drawing on values, beliefs, and goals to modify the meaning given to a personal response to a stressful situation.",
-"“Coping” belongs to a different idea: Coping refers to efforts to manage stress.",
-"“Adaptive” belongs to a different idea: Adaptive coping strategies generally involve confronting problems directly, making reasonably realistic appraisals of problems, recognizing and changing unhealthy emotional reactions, and trying to prevent adverse effects on the body.",
-"Correct. Motivation is the purpose, or driving force, behind our actions. Can be extrinsic or intrinsic Extrinsic Motivation: Performing an activity to avoid Punishment or earn a reward Intrinsic Motivation: Performing an activity for its own sake Khan Academy Link"
-],
-"h": [
-"Topic: Motivation",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Motivation",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... theory) states that optimal performance requires optimal arousal.",
-"c": [
-"Optimum arousal theory",
-"Yerkes-Dodson law",
 "Optimal arousal theory",
-"Drive reduction theory"
-],
-"a": 2,
-"w": [
-"“Optimum arousal theory” belongs to a different idea: Optimum arousal theory states that people are motivated to reach a full arousal/alertness.",
-"“Yerkes-Dodson law” belongs to a different idea: The Yerkes-Dodson law suggests that there is a relationship between performance and arousal. Increased arousal can help improve performance, but only up to a certain point.",
-"Correct. Optimal arousal theory states that optimal performance requires optimal arousal. Same thing as Yerkes-Dodson law Arousal levels that are too high or too low will impede performance . Authored by: OpenStax College ,License: CC BY: Attribution. Khan Academy Link",
-"“Drive reduction theory” belongs to a different idea: Drive reduction theory states that people are motivated to take certain actions to reduce the internal tension caused by unmet needs."
-],
-"h": [
-"Topic: Motivation",
-"The answer has 3 word(s) and starts with “O”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Motivation",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Optimal arousal theory states that _____.",
-"c": [
-"optimal performance requires optimal arousal",
-"people are motivated to reach a full arousal/alertness",
-"that people perform certain behaviors",
-"Optimum arousal theory"
-],
-"a": 0,
-"w": [
-"Correct. Optimal arousal theory states that optimal performance requires optimal arousal. Same thing as Yerkes-Dodson law Arousal levels that are too high or too low will impede performance . Authored by: OpenStax College ,License: CC BY: Attribution. Khan Academy Link",
-"“people are motivated to reach a full arousal/alertness” belongs to a different idea: Optimum arousal theory states that people are motivated to reach a full arousal/alertness.",
-"“that people perform certain behaviors” belongs to a different idea: Instinct theory states that people perform certain behaviors because of their evolutionarily programmed instincts.",
-"“Optimum arousal theory” belongs to a different idea: Optimum arousal theory states that people are motivated to reach a full arousal/alertness."
-],
-"h": [
-"Topic: Motivation",
-"The answer has 5 word(s) and starts with “O”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Motivation",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ are internal states of tension that beget particular behaviors focused on goals.",
-"c": [
-"Drive reduction theory",
-"Drives",
 "Instinct theory",
-"Meaning-focused"
-],
-"a": 1,
-"w": [
-"“Drive reduction theory” belongs to a different idea: Drive reduction theory states that people are motivated to take certain actions to reduce the internal tension caused by unmet needs.",
-"Correct. Drives are internal states of tension that beget particular behaviors focused on goals. Drives reduce needs Primary drives → Innate-like thirst Secondary drives → Skill learned by conditioning Khan Academy Link",
-"“Instinct theory” belongs to a different idea: Instinct theory states that people perform certain behaviors because of their evolutionarily programmed instincts.",
-"“Meaning-focused” belongs to a different idea: Meaning-focused coping involves searching for meaning in adversity and drawing on values, beliefs, and goals to modify the meaning given to a personal response to a stressful situation."
-],
-"h": [
-"Topic: Motivation",
-"The answer has 1 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Motivation",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The _____ states that after a prior gain, people become more open to assuming risk since the new money is not treated as one's own.",
-"c": [
-"tend and befriend",
-"reinforcement or incentives",
-"anterior cingulate cortex",
-"house money effect"
+"Incentive theory",
+"Drive-reduction theory"
 ],
 "a": 3,
 "w": [
-"“tend and befriend” belongs to a different idea: The tend and befriend response is the idea that humans respond better to stress when they have a(n) support system.",
-"“reinforcement or incentives” belongs to a different idea: Incentive theory states that behavior is motivated by a desire for reinforcement or incentives.",
-"“anterior cingulate cortex” belongs to a different idea: In stressed individuals, the anterior cingulate cortex stops responding to serotonin.",
-"Correct. The house money effect states that after a prior gain, people become more open to assuming risk since the new money is not treated as one's own. It's the tendency of individual investors to take on greater risks when investing with profits attained."
+"That explains seeking stimulation, like roller coasters, not reducing thirst.",
+"Instincts are fixed, evolved patterns, not homeostatic drives.",
+"Incentive theory emphasizes external rewards pulling behavior.",
+"Why it's correct: Drive-reduction: a physiological need (water) creates an aversive drive (thirst) that motivates behavior to restore homeostasis (Khan's lunges example). Optimal arousal: we seek a moderate arousal level (thrill rides). Incentive theory: we're pulled by external rewards. Instinct theory: innate, evolved patterns."
 ],
 "h": [
-"Topic: Motivation",
-"The answer has 3 word(s) and starts with “H”",
-"Re-read the full card in the explanation after answering."
+"Need → drive → behavior.",
+"Homeostasis."
 ]
 },
 {
-"t": "Motivation",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The _____ states that if something happens more frequently than normal, it will happen less frequently in the future, or vice versa.",
+"t": "Motivation theories",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "Why do people pay to ride a terrifying 30-second roller coaster?",
 "c": [
-"support system",
-"daily hassles",
-"social support",
-"gambler’s fallacy"
-],
-"a": 3,
-"w": [
-"“support system” belongs to a different idea: The tend and befriend response is the idea that humans respond better to stress when they have a(n) support system.",
-"“daily hassles” belongs to a different idea: Many consider daily hassles to be the most important form of stress.",
-"“social support” belongs to a different idea: One of the best coping mechanisms for stress is social support.",
-"Correct. The gambler’s fallacy states that if something happens more frequently than normal, it will happen less frequently in the future, or vice versa. Khan Academy Link"
-],
-"h": [
-"Topic: Motivation",
-"The answer has 2 word(s) and starts with “G”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Motivation",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The _____ is when two people act out of their own self-interest, but if they had cooperated, the result would have been even better.",
-"c": [
-"dimensional approach",
-"prisoner’s dilemma",
-"support system",
-"tend and befriend"
-],
-"a": 1,
-"w": [
-"“dimensional approach” belongs to a different idea: The dimensional approach to emotion refers to how people experience their emotions. Emotions are measured in terms of dimensions such as arousal (high/low) and valence (positive/negative).",
-"Correct. The prisoner’s dilemma is when two people act out of their own self-interest, but if they had cooperated, the result would have been even better. Khan Academy Link",
-"“support system” belongs to a different idea: The tend and befriend response is the idea that humans respond better to stress when they have a(n) support system.",
-"“tend and befriend” belongs to a different idea: The tend and befriend response is the idea that humans respond better to stress when they have a(n) support system."
-],
-"h": [
-"Topic: Motivation",
-"The answer has 2 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Emotion",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is a state of mind, or feeling, that is subjectively experienced based on circumstances, mood, and relationships.",
-"c": [
-"Meaning-focused",
-"Arousal",
-"Emotion",
-"Amotivation"
+"They are reducing a physiological drive",
+"They are avoiding cognitive dissonance",
+"They seek an optimal level of arousal",
+"They are fulfilling an esteem need from Maslow"
 ],
 "a": 2,
 "w": [
-"“Meaning-focused” belongs to a different idea: Meaning-focused coping involves searching for meaning in adversity and drawing on values, beliefs, and goals to modify the meaning given to a personal response to a stressful situation.",
-"“Arousal” belongs to a different idea: Arousal is the state of being awake and reactive to stimuli.",
-"Correct. Emotion is a state of mind, or feeling, that is subjectively experienced based on circumstances, mood, and relationships. Khan Academy Link",
-"“Amotivation” belongs to a different idea: Amotivation is a state of lacking any motivation to engage in an activity."
+"Thrill-seeking increases arousal; it doesn't reduce a need.",
+"Dissonance concerns conflicting beliefs.",
+"Why it's correct: Optimal arousal theory: when under-stimulated, people seek arousal; when over-stimulated, they reduce it. The Yerkes–Dodson law adds that performance peaks at moderate arousal (lower optimum for complex tasks). Drive-reduction can't explain seeking MORE arousal.",
+"Esteem involves recognition and respect."
 ],
 "h": [
-"Topic: Emotion",
-"The answer has 1 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
+"Seek stimulation.",
+"Yerkes–Dodson."
 ]
 },
 {
-"t": "Emotion",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (theory of emotion) states that emotional and physiological responses to a stimulus occur simultaneously.",
+"t": "Incentive theory",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "Khan attributes incentive theory to B.F. Skinner. Which statement is most accurate?",
 "c": [
-"Cannon-Bard theory of emotion",
-"Schacter-Singer theory of emotion",
-"James-Lange theory of emotion",
-"Lazarus theory of emotion"
+"Incentive theory says all behavior reduces internal drives",
+"Incentive theory says external rewards pull behavior",
+"Skinner proposed Maslow's hierarchy",
+"Incentive theory rejects any role of reinforcement"
+],
+"a": 1,
+"w": [
+"That's drive-reduction theory.",
+"Why it's correct: Incentive theory says behavior is motivated by the desire for external rewards (incentives) rather than to reduce internal drives, so stimuli 'pull' us toward them. It draws on operant (Skinnerian) reinforcement principles. Skinner himself is best known for operant conditioning, not for proposing 'incentive theory'.",
+"Maslow proposed the hierarchy of needs.",
+"It's closely tied to reinforcement."
+],
+"h": [
+"Pull vs push.",
+"Rewards."
+]
+},
+{
+"t": "Maslow",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "In what order does Maslow's hierarchy run, from the base of the pyramid up?",
+"c": [
+"Physiological, safety, love/belonging, esteem, self-actualization",
+"Safety, physiological, esteem, love, self-actualization",
+"Physiological, love/belonging, safety, esteem, self-actualization",
+"Self-actualization, esteem, love, safety, physiological"
 ],
 "a": 0,
 "w": [
-"Correct. The Cannon-Bard theory of emotion states that emotional and physiological responses to a stimulus occur simultaneously. Getting shot out of a CANNON, you immediately feel fear and your heart rate immediately spikes. They arise from separate and independent areas of the brain. .0, via Wikimedia Commons Khan Academy Link",
-"“Schacter-Singer theory of emotion” belongs to a different idea: The Schacter-Singer theory of emotion states that physiological arousal and then interpretation of context or “cognitive label” lead to emotion.",
-"“James-Lange theory of emotion” belongs to a different idea: The James-Lange theory of emotion states that behavioral and physiological actions lead to emotions.",
-"“Lazarus theory of emotion” belongs to a different idea: The Lazarus theory of emotion states that our experience of emotion starts with how the situation is cognitively appraised (labeled), which then leads to physiological response and then emotion."
+"Why it's correct: Lower needs must generally be met before higher ones motivate behavior. Khan's video calls the fourth level 'respect' (esteem). Maslow estimated that only about 1% of people reach self-actualization (fulfilling one's full potential).",
+"Physiological needs form the base, and love precedes esteem.",
+"Safety comes before love/belonging.",
+"This is top-down, reversed."
 ],
 "h": [
-"Topic: Emotion",
-"The answer has 4 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
+"Food and water first.",
+"Self-actualization at the top."
 ]
 },
 {
-"t": "Emotion",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (theory of emotion) states that physiological arousal and then interpretation of context or “cognitive label” lead to emotion.",
+"t": "Cognitive dissonance",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "A smoker who knows smoking causes cancer says, 'I don't smoke that much, and my grandfather smoked until he was 95.' He is:",
 "c": [
-"Cannon-Bard theory of emotion",
-"Lazarus theory of emotion",
-"James-Lange theory of emotion",
-"Schacter-Singer theory of emotion"
+"Showing the foot-in-the-door effect",
+"Displaying learned helplessness",
+"Exhibiting the just-world hypothesis",
+"Reducing cognitive dissonance"
 ],
 "a": 3,
 "w": [
-"“Cannon-Bard theory of emotion” belongs to a different idea: The Cannon-Bard theory of emotion states that emotional and physiological responses to a stimulus occur simultaneously.",
-"“Lazarus theory of emotion” belongs to a different idea: The Lazarus theory of emotion states that our experience of emotion starts with how the situation is cognitively appraised (labeled), which then leads to physiological response and then emotion.",
-"“James-Lange theory of emotion” belongs to a different idea: The James-Lange theory of emotion states that behavioral and physiological actions lead to emotions.",
-"Correct. The Schacter-Singer theory of emotion states that physiological arousal and then interpretation of context or “cognitive label” lead to emotion. mnemonic/example: A SINGER who thinks she sucks performs at a concert. When it is over everyone claps. The singer's heart beat increases and at the same time she recognizes the clapping as people thinking she is a good singer. This makes her label the emotion as happiness. Two-factor theory of emotion. \\(\\text{Physicial Reaction} + \\text{Cognitions}\\rightarrow \\text{Emotion} \\) Khan Academy Link"
+"That's compliance after a small initial request.",
+"Learned helplessness is passivity after uncontrollable outcomes.",
+"That's believing people get what they deserve.",
+"Why it's correct: Dissonance arises from inconsistent cognitions ('I smoke' vs 'smoking causes cancer'). Khan's ways of reducing it: modify a cognition ('I don't smoke much'), trivialize ('cancer risk is overblown'), add new cognitions ('Grandpa lived to 95'), or change the behavior (quit)."
 ],
 "h": [
-"Topic: Emotion",
-"The answer has 4 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Conflicting cognitions.",
+"Justifying the behavior."
 ]
 },
 {
-"t": "Stress",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the physiological and cognitive response to challenges.",
+"t": "Sexual motivation",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "Masters and Johnson's 1960s laboratory studies described the human sexual response cycle as:",
 "c": [
-"Instincts",
-"Adaptive",
-"Stress",
-"Amotivation"
+"Plateau, excitement, resolution, orgasm",
+"Desire, attraction, attachment, commitment",
+"Arousal, climax, refractory, desire",
+"Excitement, plateau, orgasm, resolution"
 ],
-"a": 2,
+"a": 3,
 "w": [
-"“Instincts” belongs to a different idea: Instincts are innate, fixed patterns of behavior in response to stimuli.",
-"“Adaptive” belongs to a different idea: Adaptive coping strategies generally involve confronting problems directly, making reasonably realistic appraisals of problems, recognizing and changing unhealthy emotional reactions, and trying to prevent adverse effects on the body.",
-"Correct. Stress is the physiological and cognitive response to challenges. Khan Academy Link",
-"“Amotivation” belongs to a different idea: Amotivation is a state of lacking any motivation to engage in an activity."
+"The order is scrambled.",
+"These are relationship stages, not physiological phases.",
+"The order and terms don't match Masters & Johnson.",
+"Why it's correct: Masters & Johnson observed hundreds of volunteers: excitement (increased heart rate, blood pressure, muscle tension), plateau, orgasm, resolution (return to baseline). Testosterone raises sex drive in both sexes, and sexual activity can raise testosterone (Khan). Sociocultural norms also shape sexual behavior."
 ],
 "h": [
-"Topic: Stress",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Four phases.",
+"Ends in resolution."
 ]
 },
 {
-"t": "Stress",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Stress is the physiological and cognitive response to _____.",
+"t": "Emotion theories",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "You see a bear, your heart pounds, and THEN you feel afraid because you notice your heart pounding. Which theory is this?",
 "c": [
-"challenges",
-"depression",
-"stressor",
-"stress reaction"
+"James–Lange theory",
+"Cannon–Bard theory",
+"Lazarus cognitive appraisal theory",
+"Schachter–Singer two-factor theory"
 ],
 "a": 0,
 "w": [
-"Correct. Stress is the physiological and cognitive response to challenges. Khan Academy Link",
-"“depression” belongs to a different idea: One major emotional response to stress is depression.",
-"“stressor” belongs to a different idea: A/an stressor is anything that leads to a stress response.",
-"“stress reaction” belongs to a different idea: The stress reaction is the physical and emotional response to stress."
+"Why it's correct: James–Lange (proposed independently by both in the 1800s): stimulus → physiological arousal → emotion (we're afraid because we tremble). Cannon–Bard: arousal and emotion occur simultaneously and independently (via the thalamus). Schachter–Singer: arousal + a cognitive label → emotion. Lazarus: cognitive appraisal comes first.",
+"Cannon–Bard says arousal and emotion happen at the same time.",
+"Lazarus puts appraisal BEFORE arousal and emotion.",
+"Two-factor requires a cognitive label for the arousal."
 ],
 "h": [
-"Topic: Stress",
-"The answer has 1 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
+"Body first, emotion second.",
+"'Afraid because we tremble.'"
 ]
 },
 {
-"t": "Stress",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ explains how stressors do not have specific responses, they all generate the same general physical stress response.",
+"t": "Emotion theories",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "Two people pet the same cat. One feels joy, the other anxiety, because one sees it as friendly and the other as a possible allergen. Which theory emphasizes this?",
 "c": [
-"Secondary stress appraisal",
-"General adaptation syndrome",
-"Dependent stressors",
-"Primary stress appraisal"
+"The Cannon–Bard theory",
+"Cognitive appraisal theory",
+"Yerkes–Dodson law",
+"James–Lange theory"
 ],
 "a": 1,
 "w": [
-"“Secondary stress appraisal” belongs to a different idea: Secondary stress appraisal is the evaluation of an individual's ability to cope with a stressor based on level of harm, threat, and challenge.",
-"Correct. General adaptation syndrome explains how stressors do not have specific responses, they all generate the same general physical stress response. 3 stages of stress: Alarm, resistance, exhaustion. 1) The stressor upsets homeostasis or cellular balance, leading to the three stages of stress: alarm stage, resistance stage, and exhaustion stage. 2) The body fights back by adjusting to the stress, which allows for enhanced adaptation. 3) Rest is crucial during the resistance stage to prevent negative consequences such as overtraining, injury, or lack of…",
-"“Dependent stressors” belongs to a different idea: Dependent stressors are stressors that are, at least in part, due to an individuals characteristics or behaviors.",
-"“Primary stress appraisal” belongs to a different idea: Primary stress appraisal is when you assess stress in your present situation."
+"Cannon–Bard emphasizes simultaneity via the thalamus.",
+"Why it's correct: Lazarus: emotion depends on how we APPRAISE an event. The same stimulus can produce different emotions in different people depending on their interpretation (Khan's example). Appraisal comes first, then emotion and physiological response.",
+"That relates arousal to performance.",
+"James–Lange ties emotion to the bodily response, not to interpretation."
 ],
 "h": [
-"Topic: Stress",
-"The answer has 3 word(s) and starts with “G”",
-"Re-read the full card in the explanation after answering."
+"Same event, different emotions.",
+"Interpretation first."
 ]
 },
 {
-"t": "Attitudes",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ are tendencies toward expression of positive or negative feelings or evaluations of something.",
+"t": "Emotion physiology",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "Bilateral damage to the amygdala and temporal lobes in monkeys produces docility, hypersexuality and putting objects in the mouth. This is:",
 "c": [
-"Attitudes",
-"Amotivation",
-"Display rules",
-"experience"
+"Wernicke–Korsakoff syndrome",
+"Phineas Gage syndrome",
+"Klüver–Bucy syndrome",
+"Capgras syndrome"
+],
+"a": 2,
+"w": [
+"That involves thiamine deficiency and amnesia.",
+"Gage had frontal-lobe damage with personality change.",
+"Why it's correct: Klüver–Bucy syndrome results from bilateral amygdala/anterior temporal lesions: loss of fear (docility), hyperorality, hypersexuality and visual agnosia. Stimulating the amygdala produces fear and anxiety (Khan's mnemonic). The amygdala is key for fear conditioning and emotional memory.",
+"That's the delusion that a familiar person is an impostor."
+],
+"h": [
+"Amygdala lesion.",
+"Loss of fear."
+]
+},
+{
+"t": "Emotion physiology",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "In EEG studies where participants watched pleasant vs disgusting films, how did hemispheric activity differ?",
+"c": [
+"Pleasant → more left; disgusting → more right prefrontal",
+"Pleasant → more right; disgusting → more left prefrontal",
+"No hemispheric differences were found",
+"Both films increased only occipital activity"
 ],
 "a": 0,
 "w": [
-"Correct. Attitudes are tendencies toward expression of positive or negative feelings or evaluations of something. Attitude has 3 components: Affective, Behavioral, and Cognitive ComponentDescriptionAffectiveEmotional aspect of attitudeBehavioralObservable actions associated with attitudeCognitiveBeliefs and thoughts linked to attitude Khan Academy Link",
-"“Amotivation” belongs to a different idea: Amotivation is a state of lacking any motivation to engage in an activity.",
-"“Display rules” belongs to a different idea: Display rules are unspoken rules that govern the expression of emotions.",
-"“experience” belongs to a different idea: The dimensional approach to emotion refers to how people experience their emotions. Emotions are measured in terms of dimensions such as arousal (high/low) and valence (positive/negative)."
+"Why it's correct: Davidson's work (cited by Khan): positive, approach-related emotions are linked to greater LEFT prefrontal activity; negative, withdrawal-related emotions (fear, disgust) to greater RIGHT prefrontal activity. The prefrontal cortex also regulates emotion (Phineas Gage, 1848, age 25).",
+"This is reversed.",
+"There were consistent asymmetries.",
+"Prefrontal asymmetry was the key finding."
 ],
 "h": [
-"Topic: Attitudes",
-"The answer has 1 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
+"Approach vs withdrawal.",
+"Left = positive."
 ]
 },
 {
-"t": "Social Interaction",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The basic model of expressing emotions states that there are _____ emotions and expressions.",
+"t": "Universal emotions",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "Paul Ekman's 'universal emotions' are called universal because:",
 "c": [
-"experience",
-"Moods",
-"dimensional approach",
-"universal"
-],
-"a": 3,
-"w": [
-"“experience” belongs to a different idea: The dimensional approach to emotion refers to how people experience their emotions. Emotions are measured in terms of dimensions such as arousal (high/low) and valence (positive/negative).",
-"“Moods” belongs to a different idea: Moods typically last longer than emotions.",
-"“dimensional approach” belongs to a different idea: The dimensional approach to emotion refers to how people experience their emotions. Emotions are measured in terms of dimensions such as arousal (high/low) and valence (positive/negative).",
-"Correct. The basic model of expressing emotions states that there are universal emotions and expressions. They can be understood across cultures .0, via Wikimedia Commons Khan Academy Link"
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 1 word(s) and starts with “U”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ are unspoken rules that govern the expression of emotions.",
-"c": [
-"Attitudes",
-"Display rules",
-"Moods",
-"Complex emotions"
-],
-"a": 1,
-"w": [
-"“Attitudes” belongs to a different idea: Attitudes are tendencies toward expression of positive or negative feelings or evaluations of something.",
-"Correct. Display rules are unspoken rules that govern the expression of emotions. The emotions are universal, so the way in which they are displayed accounts for emotional differences across cultures 1. The original display rule study: - Explored how cultures shape emotional expression. - Found different emotional display rules across cultures. 2. Cultural display rules: - Guidelines for expressing emotions in a culture. - Vary across societies and impact communication. - Reflect cultural values…",
-"“Moods” belongs to a different idea: Moods typically last longer than emotions.",
-"“Complex emotions” belongs to a different idea: Complex emotions, such as grief, regret and jealousy, have highly variable appearances and compositions."
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 2 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Emotion",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ (... emotions), such as grief, regret and jealousy, have highly variable appearances and compositions.",
-"c": [
-"Moods",
-"Independent stressors",
-"Complex emotions",
-"Display rules"
+"They occur only in primates",
+"Everyone feels them internally in exactly the same way",
+"Their facial expressions are recognized across cultures",
+"They are learned through Western media"
 ],
 "a": 2,
 "w": [
-"“Moods” belongs to a different idea: Moods typically last longer than emotions.",
-"“Independent stressors” belongs to a different idea: Independent stressors are stressors that occur without the person's influence.",
-"Correct. Complex emotions, such as grief, regret and jealousy, have highly variable appearances and compositions. Basic emotions: happiness, sadness, disgust, interest, distress, anger, fear Complex emotions: grief, regret, jealousy, pride, guilt, shame, embarrassment, shyness",
-"“Display rules” belongs to a different idea: Display rules are unspoken rules that govern the expression of emotions."
+"The claim concerns human facial expressions across cultures.",
+"Khan explicitly says that's NOT what universal means.",
+"Why it's correct: Ekman found six emotions (happiness, sadness, fear, anger, surprise, disgust; contempt is sometimes added) with facial expressions recognized even in isolated cultures. Khan stresses they're universal in EXPRESSION, not because everyone feels them identically. Display rules (culture-specific norms about showing emotions) still vary.",
+"Isolated cultures recognized them without media exposure."
 ],
 "h": [
-"Topic: Emotion",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
+"Facial expressions.",
+"Isolated cultures."
 ]
 },
 {
-"t": "Emotion",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Basic emotions, which include sadness, anger, fear, disgust, contempt, joy, and surprise, are so-called because they are associated with _____",
+"t": "Stress appraisal",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "Passage: Student A's thought 'This is a disaster I can't handle' reflects which appraisals?",
 "c": [
-"sustain necessary biological processes",
-"cognitive approach towards motivation",
-"universally recognizable facial expressions",
-"opponent-process theory of emotion"
-],
-"a": 2,
-"w": [
-"“sustain necessary biological processes” belongs to a different idea: Primary drives are those that motivate us to sustain necessary biological processes.",
-"“cognitive approach towards motivation” belongs to a different idea: The cognitive approach towards motivation states that thought processes dictate motivation and thus drive our behavior.",
-"Correct. Basic emotions, which include sadness, anger, fear, disgust, contempt, joy, and surprise, are so-called because they are associated with universally recognizable facial expressions Basic emotions: happiness, interest, surprise, disgust, sadness, distress, anger, fear Complex emotions: pride, shyness, jealousy, guilt, shame, embarrassment, self-consciousness .0, via Wikimedia Commons Khan Academy Link",
-"“opponent-process theory of emotion” belongs to a different idea: The opponent-process theory of emotion views emotions as pairs of opposites. For example, fear/relief or pleasure/pain."
-],
-"h": [
-"Topic: Emotion",
-"The answer has 4 word(s) and starts with “U”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Emotion",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The dimensional approach to emotion refers to how people _____ their emotions. Emotions are measured in terms of dimensions such as arousal (high/low) and valence (positive/negative).",
-"c": [
-"attention",
-"stress",
-"universal",
-"experience"
+"Primary: benign-positive; secondary: adequate",
+"She is in the resistance stage of the GAS",
+"Primary: irrelevant; secondary: challenge",
+"Primary: threat; secondary: can't cope"
 ],
 "a": 3,
 "w": [
-"“attention” belongs to a different idea: People who regularly meditate have more control over their attention.",
-"“stress” belongs to a different idea: Coping refers to efforts to manage stress.",
-"“universal” belongs to a different idea: The basic model of expressing emotions states that there are universal emotions and expressions.",
-"Correct. The dimensional approach to emotion refers to how people experience their emotions. Emotions are measured in terms of dimensions such as arousal (high/low) and valence (positive/negative). Valence refers to the pleasantness or unpleasantness of an emotional stimulus. Affect (dimensional) - Valence: positive or negative - Arousal/intensity: agitated or calm - Action-orientation: approach or avoid As opposed to discrete emotion theory which is the claim that there is a small number of core emotions Emotions (discrete) - Primary (basic): happy, sad, angry, scared, disgusted, surprised, contemptuous -…"
+"That describes neither student.",
+"GAS stages describe physiological responses over time, not appraisal.",
+"She clearly sees it as relevant and threatening.",
+"Why it's correct: Primary appraisal asks whether a stressor is irrelevant, benign-positive or stressful. Secondary appraisal evaluates the ability to cope, framing it as harm/loss, threat or challenge (Khan). Student A judges it harmful AND her resources inadequate, which creates stress."
 ],
 "h": [
-"Topic: Emotion",
-"The answer has 1 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
+"Two appraisal steps.",
+"Can I cope?"
+],
+"p": "K1"
 },
 {
-"t": "Emotion",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Moods typically last longer than _____.",
+"t": "Stress appraisal",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "Passage: Student B appraises the same event as a:",
 "c": [
-"serotonin",
-"emotions",
-"depression",
-"need"
+"Threat, with inadequate resources",
+"Challenge, with adequate coping resources",
+"Harm/loss that has already occurred",
+"Irrelevant event"
 ],
 "a": 1,
 "w": [
-"“serotonin” belongs to a different idea: In stressed individuals, the anterior cingulate cortex stops responding to serotonin.",
-"Correct. Moods typically last longer than emotions. Moods are more generalized than emotions - Classified as positive or negative - Sum of various emotions - Last longer relative to emotions - No specific cause Emotions: discrete, relatively short lived, have a specific known cause YouTube Link",
-"“depression” belongs to a different idea: One major emotional response to stress is depression.",
-"“need” belongs to a different idea: A/an need is a lack or deprivation that will energize a drive (aroused state)."
+"That describes Student A.",
+"Why it's correct: Seeing a stressor as a challenge (an opportunity for growth) with sufficient resources ('time and a tutor') produces energized, adaptive responses. The same event can be appraised differently, which is the essence of Lazarus's transactional model.",
+"Student B frames it forward-looking, as a challenge.",
+"She considers it relevant (it guides her studying)."
 ],
 "h": [
-"Topic: Emotion",
-"The answer has 1 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
+"Opportunity.",
+"Resources available."
+],
+"p": "K1"
 },
 {
-"t": "Stress",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ coping strategies generally involve confronting problems directly, making reasonably realistic appraisals of problems, recognizing and changing unhealthy emotional reactions, and trying to prevent adverse effects on the body.",
+"t": "Stress effects",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "Passage: Student A's repeated colds and slow wound healing are best explained by:",
 "c": [
-"Adaptive",
-"Amotivation",
-"Meaning-focused",
-"Secondary"
+"Stress boosting immune function",
+"A coincidence unrelated to stress",
+"The parasympathetic nervous system dominating",
+"Chronic stress suppressing the immune system"
+],
+"a": 3,
+"w": [
+"Chronic stress SUPPRESSES immunity (acute stress can briefly enhance some responses).",
+"Controlled studies link stress to slower healing and more infections.",
+"Chronic stress keeps sympathetic/HPA activity high.",
+"Why it's correct: Chronic cortisol elevation (HPA axis) suppresses immunity. Kiecolt-Glaser found ~40% slower healing of small wounds in students before exams vs during vacation, and Cohen found chronic stressors increased colds by ~20% after virus exposure (both cited by Khan)."
+],
+"h": [
+"Cortisol.",
+"Wound-healing study."
+],
+"p": "K1"
+},
+{
+"t": "Stressors",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "The Holmes and Rahe Social Readjustment Rating Scale measures stress from:",
+"c": [
+"Major life changes (e.g., divorce)",
+"Natural disasters only",
+"Personality traits such as Type A",
+"Daily hassles such as traffic jams"
 ],
 "a": 0,
 "w": [
-"Correct. Adaptive coping strategies generally involve confronting problems directly, making reasonably realistic appraisals of problems, recognizing and changing unhealthy emotional reactions, and trying to prevent adverse effects on the body. Adaptive coping strategies: active coping, instrumental support, planning, acceptance, emotional support, humor, positive reframing, religion Maladaptive coping strategies: behavioral disengagement, denial, self-distraction, self-blame, substance use, venting",
-"“Amotivation” belongs to a different idea: Amotivation is a state of lacking any motivation to engage in an activity.",
-"“Meaning-focused” belongs to a different idea: Meaning-focused coping involves searching for meaning in adversity and drawing on values, beliefs, and goals to modify the meaning given to a personal response to a stressful situation.",
-"“Secondary” belongs to a different idea: Secondary drives are those that motivate us to fulfill nonbiological, emotional, or “learned\" desires."
+"Why it's correct: The SRRS lists 43 life events (death of a spouse scores highest), and higher totals predict a higher risk of stress-related illness. Stressor categories: cataclysmic events (disasters), personal stressors (major life changes, even positive ones like marriage), daily hassles (traffic) and ambient stressors (noise).",
+"Cataclysmic events are a different category.",
+"Personality is a different influence.",
+"Hassles are minor annoyances, measured separately."
 ],
 "h": [
-"Topic: Stress",
-"The answer has 1 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
+"43 life events.",
+"Positive changes count too."
 ]
 },
 {
-"t": "Consciousness",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: People who regularly meditate have more control over their _____ (effect of regular meditation).",
+"t": "Stress response",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "In Selye's general adaptation syndrome, what happens during the exhaustion stage?",
 "c": [
-"attention",
-"need",
-"serotonin",
-"experience"
-],
-"a": 0,
-"w": [
-"Correct. People who regularly meditate have more control over their attention.",
-"“need” belongs to a different idea: A/an need is a lack or deprivation that will energize a drive (aroused state).",
-"“serotonin” belongs to a different idea: In stressed individuals, the anterior cingulate cortex stops responding to serotonin.",
-"“experience” belongs to a different idea: The dimensional approach to emotion refers to how people experience their emotions. Emotions are measured in terms of dimensions such as arousal (high/low) and valence (positive/negative)."
-],
-"h": [
-"Topic: Consciousness",
-"The answer has 1 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Stress",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The _____ is the physical and emotional response to stress.",
-"c": [
-"stressor",
-"depression",
-"stress reaction",
-"challenges"
+"Stress hormones fall to zero and health improves",
+"Epinephrine first surges and heart rate spikes",
+"Resources are depleted and illness becomes more likely",
+"The body adapts and maintains elevated resistance"
 ],
 "a": 2,
 "w": [
-"“stressor” belongs to a different idea: A/an stressor is anything that leads to a stress response.",
-"“depression” belongs to a different idea: One major emotional response to stress is depression.",
-"Correct. The stress reaction is the physical and emotional response to stress.",
-"“challenges” belongs to a different idea: Stress is the physiological and cognitive response to challenges."
+"Exhaustion means breakdown, not recovery.",
+"That's the alarm stage.",
+"Why it's correct: GAS: alarm (sympathetic surge, fight-or-flight, which Cannon described), resistance (sustained cortisol, coping) and exhaustion (resources depleted, so vulnerability to disease rises). The response is nonspecific: similar regardless of the stressor.",
+"That's the resistance stage."
 ],
 "h": [
-"Topic: Stress",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Third stage.",
+"Resources run out."
 ]
 },
 {
-"t": "Stress",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is when you assess stress in your present situation.",
+"t": "Stress response",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "Walter Cannon's main contribution to stress research was describing:",
 "c": [
-"Social coping",
-"Primary stress appraisal",
-"General adaptation syndrome",
-"Secondary stress appraisal"
+"The general adaptation syndrome",
+"Homeostasis and the fight-or-flight response",
+"The Social Readjustment Rating Scale of life events",
+"Primary and secondary appraisal"
 ],
 "a": 1,
 "w": [
-"“Social coping” belongs to a different idea: Social coping is when one deals with stress by seeking social support.",
-"Correct. Primary stress appraisal is when you assess stress in your present situation. three types of appraisal are irrelevant, positive, or negative .0, via Wikimedia Commons Khan Academy Link",
-"“General adaptation syndrome” belongs to a different idea: General adaptation syndrome explains how stressors do not have specific responses, they all generate the same general physical stress response.",
-"“Secondary stress appraisal” belongs to a different idea: Secondary stress appraisal is the evaluation of an individual's ability to cope with a stressor based on level of harm, threat, and challenge."
+"That's Hans Selye.",
+"Why it's correct: Cannon (early 1900s) coined 'homeostasis' and described fight-or-flight: sympathetic activation raises heart rate and glucose while shutting down less urgent functions (digestion, immunity, ovulation). He also co-authored the Cannon–Bard theory of emotion. Selye later described the GAS.",
+"That's Holmes and Rahe.",
+"That's Richard Lazarus."
 ],
 "h": [
-"Topic: Stress",
-"The answer has 3 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Coined homeostasis.",
+"Fight or flight."
 ]
 },
 {
-"t": "Stress",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The tend and befriend response involves the hormone _____",
+"t": "Stress & health",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "A study categorizing people as Type A or Type B found that Type A individuals had higher rates of:",
 "c": [
-"challenges",
-"stressor",
-"support system",
-"oxytocin"
-],
-"a": 3,
-"w": [
-"“challenges” belongs to a different idea: Stress is the physiological and cognitive response to challenges.",
-"“stressor” belongs to a different idea: A/an stressor is anything that leads to a stress response.",
-"“support system” belongs to a different idea: The tend and befriend response is the idea that humans respond better to stress when they have a(n) support system.",
-"Correct. The tend and befriend response involves the hormone oxytocin Oxytocin helps moderate peer bonding and the stress response. Oxytocin is strongly linked to estrogen (a major sex hormone in women), so why this response is stronger in women."
-],
-"h": [
-"Topic: Stress",
-"The answer has 1 word(s) and starts with “O”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Stress",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: One major emotional response to stress is _____.",
-"c": [
-"stress reaction",
-"depression",
-"physical and emotional response to stress",
-"stressor"
-],
-"a": 1,
-"w": [
-"“stress reaction” belongs to a different idea: The stress reaction is the physical and emotional response to stress.",
-"Correct. One major emotional response to stress is depression.",
-"“physical and emotional response to stress” belongs to a different idea: The stress reaction is the physical and emotional response to stress.",
-"“stressor” belongs to a different idea: A/an stressor is anything that leads to a stress response."
-],
-"h": [
-"Topic: Stress",
-"The answer has 1 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Stress",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: In stressed individuals, the anterior cingulate cortex stops responding to _____.",
-"c": [
-"oxytocin",
-"need",
-"depression",
-"serotonin"
-],
-"a": 3,
-"w": [
-"“oxytocin” belongs to a different idea: The tend and befriend response involves the hormone oxytocin",
-"“need” belongs to a different idea: A/an need is a lack or deprivation that will energize a drive (aroused state).",
-"“depression” belongs to a different idea: One major emotional response to stress is depression.",
-"Correct. In stressed individuals, the anterior cingulate cortex stops responding to serotonin. leads to inability to experience pleasure . Creative Commons Attribution-Share Alike 4.0 via wikimedia commons"
-],
-"h": [
-"Topic: Stress",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Stress",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the belief that an individual has control over a stressor.",
-"c": [
-"Perceived control",
-"Intrinsic motivation",
-"Independent stressors",
-"Secondary stress appraisal"
+"Coronary heart disease",
+"Improved immune function",
+"Better sleep quality",
+"Lower blood pressure"
 ],
 "a": 0,
 "w": [
-"Correct. Perceived control is the belief that an individual has control over a stressor.",
-"“Intrinsic motivation” belongs to a different idea: Intrinsic motivation is motivation based on internal motivation.",
-"“Independent stressors” belongs to a different idea: Independent stressors are stressors that occur without the person's influence.",
-"“Secondary stress appraisal” belongs to a different idea: Secondary stress appraisal is the evaluation of an individual's ability to cope with a stressor based on level of harm, threat, and challenge."
+"Why it's correct: Type A (competitive, impatient, hostile) was linked to more heart disease; later work identified hostility/anger as the key toxic component. Stress also raises blood pressure (and can cause erectile dysfunction via vasoconstriction) and is associated with hippocampal neuron atrophy in animal studies.",
+"Type A was linked to worse cardiovascular outcomes.",
+"Not a finding of these studies.",
+"Stress-prone Type A tends toward higher BP."
 ],
 "h": [
-"Topic: Stress",
-"The answer has 2 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Hostility.",
+"Cardiovascular."
 ]
 },
 {
-"t": "Motivation",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The _____ states that thought processes dictate motivation and thus drive our behavior.",
+"t": "Stress management",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "Which stress-management approach is supported by the evidence Khan cites?",
 "c": [
-"sustain necessary biological processes",
-"motivation based on internal motivation",
-"cognitive approach towards motivation",
-"their evolutionarily programmed instincts"
-],
-"a": 2,
-"w": [
-"“sustain necessary biological processes” belongs to a different idea: Primary drives are those that motivate us to sustain necessary biological processes.",
-"“motivation based on internal motivation” belongs to a different idea: Intrinsic motivation is motivation based on internal motivation.",
-"Correct. The cognitive approach towards motivation states that thought processes dictate motivation and thus drive our behavior.",
-"“their evolutionarily programmed instincts” belongs to a different idea: Instinct theory states that people perform certain behaviors because of their evolutionarily programmed instincts."
-],
-"h": [
-"Topic: Motivation",
-"The answer has 4 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Motivation",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is motivation to do something based on an external reward or to avoid punishment.",
-"c": [
-"Expectancy-value theory",
-"motivation based on internal motivation",
-"Extrinsic motivation",
-"Intrinsic motivation"
-],
-"a": 2,
-"w": [
-"“Expectancy-value theory” belongs to a different idea: Expectancy-value theory states that the amount of motivation for a task is based on the expectation and the value of that success.",
-"“motivation based on internal motivation” belongs to a different idea: Intrinsic motivation is motivation based on internal motivation.",
-"Correct. Extrinsic motivation is motivation to do something based on an external reward or to avoid punishment. .0",
-"“Intrinsic motivation” belongs to a different idea: Intrinsic motivation is motivation based on internal motivation."
-],
-"h": [
-"Topic: Motivation",
-"The answer has 2 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Motivation",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is motivation based on internal motivation.",
-"c": [
-"Extrinsic motivation",
-"Expectancy-value theory",
-"Self-determination theory",
-"Intrinsic motivation"
+"Avoiding all social contact",
+"Increasing alcohol use to relax",
+"Ruminating on the stressor",
+"Exercise ~20–30 minutes daily"
 ],
 "a": 3,
 "w": [
-"“Extrinsic motivation” belongs to a different idea: Extrinsic motivation is motivation to do something based on an external reward or to avoid punishment.",
-"“Expectancy-value theory” belongs to a different idea: Expectancy-value theory states that the amount of motivation for a task is based on the expectation and the value of that success.",
-"“Self-determination theory” belongs to a different idea: Self-determination theory is a theory of human motivation and personality and emphasizes 3 universal needs: autonomy, competence, and relatedness.",
-"Correct. Intrinsic motivation is motivation based on internal motivation. doing something because you enjoy doing it .0"
+"Social support is protective.",
+"Substance use is a maladaptive coping strategy.",
+"Rumination prolongs stress.",
+"Why it's correct: Effective strategies: regular exercise (20–30 minutes daily for cardiovascular benefit), perceived control, optimism and humor, relaxation and meditation, social support and spirituality. Avoidant strategies (substance use, denial) worsen long-term outcomes."
 ],
 "h": [
-"Topic: Motivation",
-"The answer has 2 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
+"Cardiovascular benefit.",
+"Planning required."
+]
+},
+{
+"t": "Hunger",
+"s": "Kaplan + Anki deck + Khan Academy (MCAT Foundations 6–7)",
+"q": "Which signal increases hunger?",
+"c": [
+"Cholecystokinin after a meal",
+"Activation of the ventromedial hypothalamus",
+"Ghrelin released from the empty stomach",
+"Leptin released from fat cells"
+],
+"a": 2,
+"w": [
+"CCK promotes satiety.",
+"The VMH is a satiety center.",
+"Why it's correct: Ghrelin (stomach) stimulates the lateral hypothalamus → hunger. Leptin (fat cells) and CCK/insulin signal satiety via the ventromedial hypothalamus. Lesioning the lateral hypothalamus causes aphagia; lesioning the ventromedial hypothalamus causes overeating. Sociocultural factors (holidays, events) also drive eating (Khan).",
+"Leptin signals satiety."
+],
+"h": [
+"Ghrelin = grumble.",
+"Lateral = 'lack of food'."
+]
+},
+{
+"t": "Reward",
+"s": "Khan Academy (MCAT Foundations 6–7)",
+"q": "Which pathway is most central to the pleasurable 'reward' of food, sex and drugs?",
+"c": [
+"Raphe nuclei serotonin projecting to the cerebellum",
+"VTA dopamine neurons projecting to the nucleus accumbens",
+"Substantia nigra dopamine projecting to the motor cortex",
+"Locus coeruleus norepinephrine projecting to the spinal cord"
+],
+"a": 1,
+"w": [
+"That's not the core reward circuit.",
+"Why it's correct: The mesolimbic pathway (ventral tegmental area → nucleus accumbens, plus prefrontal cortex) releases dopamine during rewarding experiences. The amygdala and hippocampus link reward to emotion and context (Khan's cake example). Drugs of abuse hijack this pathway.",
+"The nigrostriatal pathway is mainly motor.",
+"That's arousal and the descending pathways."
+],
+"h": [
+"Mesolimbic.",
+"Dopamine."
 ]
 }
 ]

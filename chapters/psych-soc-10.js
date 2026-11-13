@@ -2,7 +2,8 @@ window.CHAPTER_DATA=window.CHAPTER_DATA||{};
 window.CHAPTER_DATA["psych-soc-10"]={
 "P": {
 "P1": "Participants read about Sam, who tripped on stage during a talk. Group 1 was told Sam had been nervous all week; Group 2 was told the stage floor was wet. When asked why Sam tripped, Group 1 participants mostly blamed Sam's clumsiness, and participants who themselves tripped in a later session mostly blamed the floor. Participants who saw a lottery winner's photo rated her as more intelligent if she was attractive.",
-"P2": "A town's residents believe immigrants from Country X are lazy (a belief), feel resentment toward them, and landlords refuse to rent to them. Children from Country X in the town's schools, aware of the stereotype, score lower on a test described as measuring 'intelligence' than on the same test described as a 'puzzle'."
+"P2": "A town's residents believe immigrants from Country X are lazy (a belief), feel resentment toward them, and landlords refuse to rent to them. Children from Country X in the town's schools, aware of the stereotype, score lower on a test described as measuring 'intelligence' than on the same test described as a 'puzzle'.",
+"K1": "A manager notices that Jordan arrived late to Monday's meeting. She learns that Jordan is late to almost every meeting (consistency), is also late to lunches and social events (low distinctiveness), and that almost no one else was late Monday (low consensus). A week later, the entire team, all 20 people, arrives late because a snowstorm closed the main road."
 },
 "Q": [
 {
@@ -14,7 +15,7 @@ window.CHAPTER_DATA["psych-soc-10"]={
 "Self-serving bias alone explains both",
 "Fundamental attribution error plus actor–observer bias",
 "Halo effect plus just-world hypothesis",
-"Just-world hypothesis plus optimism bias"
+"Just-world hypothesis plus an optimism bias"
 ],
 "a": 1,
 "w": [
@@ -35,7 +36,7 @@ window.CHAPTER_DATA["psych-soc-10"]={
 "s": "Khan Academy notes + Anki deck",
 "q": "Which statement about Kelley's covariation model is correct?",
 "c": [
-"High consensus suggests an internal attribution",
+"High consensus suggests an internal (dispositional) attribution",
 "Consistency doesn't affect attributions",
 "High consensus, distinctiveness, consistency → external",
 "Distinctiveness refers to how others behave"
@@ -183,7 +184,7 @@ window.CHAPTER_DATA["psych-soc-10"]={
 "q": "How do power, prestige and class relate to prejudice?",
 "c": [
 "They're completely unrelated",
-"Higher class always reduces prejudice",
+"Higher social class always reduces prejudice",
 "Prejudice comes only from personality",
 "Prejudice can justify unequal power and prestige"
 ],
@@ -209,7 +210,7 @@ window.CHAPTER_DATA["psych-soc-10"]={
 "Implicit attitudes are always endorsed",
 "Implicit attitudes can differ from explicit ones",
 "Situations never affect perception",
-"The IAT measures explicit attitudes"
+"The IAT measures explicit, self-reported attitudes"
 ],
 "a": 1,
 "w": [
@@ -278,7 +279,7 @@ window.CHAPTER_DATA["psych-soc-10"]={
 "s": "Khan Academy notes + Anki deck",
 "q": "Which statement best describes the contrast effect in social perception?",
 "c": [
-"It applies only to physical objects",
+"It applies only to judging physical objects",
 "First impressions never matter",
 "Judging something relative to what came before",
 "Judgments are made in isolation"
@@ -351,7 +352,7 @@ window.CHAPTER_DATA["psych-soc-10"]={
 "q": "Which statement about the just-world hypothesis is correct?",
 "c": [
 "It reduces victim blaming",
-"Misfortune is assumed to be random",
+"Misfortune is assumed to be random bad luck",
 "People get what they deserve → victim blaming",
 "It applies only to the self"
 ],
@@ -370,716 +371,357 @@ window.CHAPTER_DATA["psych-soc-10"]={
 "_fixed": 1
 },
 {
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the extreme disapproval or dislike of a person or group based on perceived differences from the rest of society.",
+"t": "Attribution",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Passage: using Kelley's covariation model, how should the manager explain Jordan's lateness?",
 "c": [
-"Stigma",
-"Discrimination",
-"Prejudice",
-"Stereotypes"
+"Dispositional: something about Jordan",
+"Situational: the meeting time is unreasonable",
+"No attribution is possible",
+"Situational: a one-time traffic problem"
 ],
 "a": 0,
 "w": [
-"Correct. Stigma is the extreme disapproval or dislike of a person or group based on perceived differences from the rest of society. .0, via Wikimedia Commons Khan Academy Link",
-"“Discrimination” belongs to a different idea: Discrimination is when prejudicial attitudes cause individuals of a particular group to be treated differently from others.",
-"“Prejudice” belongs to a different idea: Prejudice is an irrational positive or negative attitude toward a person, group, or thing prior to an actual experience.",
-"“Stereotypes” belongs to a different idea: Stereotypes are attitudes and impressions that are made based on limited and superficial information."
+"Why it's correct: High consistency + low distinctiveness + low consensus → an internal (dispositional) attribution. When consensus and distinctiveness are high (everyone is late, only in this situation), we make a situational attribution.",
+"Low consensus means others managed to arrive on time.",
+"The three cues clearly point inward.",
+"High consistency means it happens repeatedly."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
+"Consistency, distinctiveness, consensus.",
+"Low consensus → person."
+],
+"p": "K1"
 },
 {
-"t": "Social Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the way by which we generate impressions about people in our social environment; components are receiver, target, and situation.",
+"t": "Attribution",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Passage: when all 20 team members are late during the snowstorm, what attribution fits?",
 "c": [
-"Social class",
-"Social stigma",
-"Social perception",
-"Stereotype threat"
+"Situational, because consensus is high",
+"Dispositional, because consistency is high",
+"Fundamental attribution error is correct here",
+"Dispositional, because lateness is a trait"
 ],
-"a": 2,
+"a": 0,
 "w": [
-"“Social class” belongs to a different idea: Social class is a category of people with shared socioeconomic characteristics.",
-"“Social stigma” belongs to a different idea: Social stigma is the disapproval of, or discrimination against, a person based on perceivable social characteristics that distinguish them from other members of a society.",
-"Correct. Social perception is the way by which we generate impressions about people in our social environment; components are receiver, target, and situation. It contains a receiver, target, and situation → perception. .0, via Wikimedia Commons YouTube Link",
-"“Stereotype threat” belongs to a different idea: Stereotype threat is when people feel at risk of conforming to negative stereotypes that exist about their social group."
+"Why it's correct: Khan's example: if you're late along with 20 others, there's high consensus, so we attribute the behavior to the situation (weather, parking, a stuck elevator) rather than to individuals.",
+"Consistency isn't the issue for a one-time event.",
+"The FAE is a bias, not a correct inference.",
+"Everyone was late, which points to the situation."
 ],
 "h": [
-"Topic: Social Perception",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
+"Everyone did it.",
+"High consensus."
+],
+"p": "K1"
 },
 {
-"t": "Social Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Implicit personality theory states that when we look at somebody for the first time, we pick up on _____. We then take that characteristic and assume other traits about the person based off of that one characteristic we first picked up on.",
+"t": "Attribution bias",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Which statement about culture and attribution is correct?",
 "c": [
-"conforming to negative stereotypes",
-"treated differently from others",
-"devil effect",
-"one of their characteristics"
+"Collectivist cultures show a stronger fundamental attribution error",
+"Individualistic cultures make more situational attributions",
+"All cultures show identical attribution patterns",
+"Collectivist cultures make more situational attributions"
 ],
 "a": 3,
 "w": [
-"“conforming to negative stereotypes” belongs to a different idea: Stereotype threat is when people feel at risk of conforming to negative stereotypes that exist about their social group.",
-"“treated differently from others” belongs to a different idea: Discrimination is when prejudicial attitudes cause individuals of a particular group to be treated differently from others.",
-"“devil effect” belongs to a different idea: The devil effect is the tendency to assume that, if a person has one negative trait or makes a poor first impression, they are likely to have other negative traits as well.",
-"Correct. Implicit personality theory states that when we look at somebody for the first time, we pick up on one of their characteristics. We then take that characteristic and assume other traits about the person based off of that one characteristic we first picked up on. It assumes certian things are related for example: - Rich people are happy - Attractive people are nicer - Quiet people are shy Athletic people aren't intellectual"
+"This is reversed.",
+"Individualistic cultures show MORE dispositional bias.",
+"Cultural differences are well documented.",
+"Why it's correct: People in individualistic cultures (North America, Western Europe) show a stronger fundamental attribution error, overestimating dispositional causes. Collectivist cultures (many in Asia and Africa) attend more to situational and contextual causes (Khan). These are generalizations."
 ],
 "h": [
-"Topic: Social Perception",
-"The answer has 4 word(s) and starts with “O”",
-"Re-read the full card in the explanation after answering."
+"Context vs individual.",
+"Generalizations."
 ]
 },
 {
-"t": "Social Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Implicit personality theory states that when we look at somebody for the first time, we pick up on one of their characteristics. We then take that characteristic and _____ about the person based off of that one characteristic we first picked up on.",
+"t": "Attribution bias",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Seeing a poor person and concluding 'they must be lazy' while overlooking structural pressures reflects:",
 "c": [
-"situational factors",
-"assume other traits",
-"halo effect",
-"false consensus effect"
+"The actor-observer bias favoring situations",
+"The just-world hypothesis",
+"The halo effect",
+"Cultural relativism"
 ],
 "a": 1,
 "w": [
-"“situational factors” belongs to a different idea: Situational (external) attribution is the assumption that a person's behavior is due to situational factors.",
-"Correct. Implicit personality theory states that when we look at somebody for the first time, we pick up on one of their characteristics. We then take that characteristic and assume other traits about the person based off of that one characteristic we first picked up on. It assumes certian things are related for example: - Rich people are happy - Attractive people are nicer - Quiet people are shy Athletic people aren't intellectual",
-"“halo effect” belongs to a different idea: The halo effect is a type of cognitive bias in which our overall impression of a person influences how we feel and think about his or her character.",
-"“false consensus effect” belongs to a different idea: The false consensus effect occurs when we overestimate the number of other people (or extent to which other people) share our opinions, beliefs, and behaviors."
+"Observers make dispositional, not situational, attributions.",
+"Why it's correct: The just-world hypothesis: belief that people get what they deserve, which leads to victim-blaming. Khan's example: attributing poverty to personal failings rather than complex social, situational and environmental pressures. It's also related to the fundamental attribution error.",
+"The halo effect generalizes one positive trait to others.",
+"Cultural relativism involves understanding other cultures on their own terms."
 ],
 "h": [
-"Topic: Social Perception",
-"The answer has 3 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
+"People get what they deserve.",
+"Victim-blaming."
 ]
 },
 {
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... theory) focuses on the tendency for individuals to infer the causes of other people’s behavior.",
+"t": "Social perception",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "You form a lasting positive view of a new colleague from a great first meeting, even after later mixed performance. This is:",
 "c": [
-"Attribution theory",
-"Actor-observer bias",
-"Social class",
-"Attribution substitution"
-],
-"a": 0,
-"w": [
-"Correct. Attribution theory focuses on the tendency for individuals to infer the causes of other people’s behavior. It suggests how we explain the causes of behavior and events (Jack didn't have a good family to raise him) - We credit the behavior either to the situation or to the person's internal disposition (Jack is just a jerk) Khan Academy Link",
-"“Actor-observer bias” belongs to a different idea: Actor-observer bias is the tendency to attribute your own actions to external causes and other people's actions to dispositional causes.",
-"“Social class” belongs to a different idea: Social class is a category of people with shared socioeconomic characteristics.",
-"“Attribution substitution” belongs to a different idea: Attribution substitution is when individuals must make judgments that are complex but instead substitute a simpler solution or heuristic."
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 2 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the assumption that a person's behavior reflects his or her internal dispositions like personality, beliefs, attitude, etc.",
-"c": [
-"situational factors",
-"Dispositional (internal) attribution",
-"Correspondent inference theory",
-"Situational (external) attribution"
-],
-"a": 1,
-"w": [
-"“situational factors” belongs to a different idea: Situational (external) attribution is the assumption that a person's behavior is due to situational factors.",
-"Correct. Dispositional (internal) attribution is the assumption that a person's behavior reflects his or her internal dispositions like personality, beliefs, attitude, etc. Imagine a kid submitting their assignment late: the teacher may blame the kid's laziness - this is dispositional attribution or the teacher may think there could have been a family issue - this is situational attribution Khan Academy Link",
-"“Correspondent inference theory” belongs to a different idea: Correspondent inference theory refers to when an observer assumes that a person’s behavior matches or corresponds with the person's personality traits.",
-"“Situational (external) attribution” belongs to a different idea: Situational (external) attribution is the assumption that a person's behavior is due to situational factors."
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 3 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the bias toward making dispositional attributions rather than situational attributions in regard to the actions of others.",
-"c": [
-"Fundamental attribution error",
-"Dispositional (internal) attribution",
-"Situational (external) attribution",
-"Actor-observer bias"
-],
-"a": 0,
-"w": [
-"Correct. Fundamental attribution error is the bias toward making dispositional attributions rather than situational attributions in regard to the actions of others. Sameem Arif, CC BY-SA 4.0, via Wikimedia Commons Khan Academy Link",
-"“Dispositional (internal) attribution” belongs to a different idea: Dispositional (internal) attribution is the assumption that a person's behavior reflects his or her internal dispositions like personality, beliefs, attitude, etc.",
-"“Situational (external) attribution” belongs to a different idea: Situational (external) attribution is the assumption that a person's behavior is due to situational factors.",
-"“Actor-observer bias” belongs to a different idea: Actor-observer bias is the tendency to attribute your own actions to external causes and other people's actions to dispositional causes."
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 3 word(s) and starts with “F”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the tendency to attribute your own actions to external causes and other people's actions to dispositional causes.",
-"c": [
-"Self-serving bias",
-"Attribution theory",
-"Fundamental attribution error",
-"Actor-observer bias"
-],
-"a": 3,
-"w": [
-"“Self-serving bias” belongs to a different idea: Self-serving bias is when we attribute our own success to internal factors but attribute failures to external factors outside our control.",
-"“Attribution theory” belongs to a different idea: Attribution theory focuses on the tendency for individuals to infer the causes of other people’s behavior.",
-"“Fundamental attribution error” belongs to a different idea: Fundamental attribution error is the bias toward making dispositional attributions rather than situational attributions in regard to the actions of others.",
-"Correct. Actor-observer bias is the tendency to attribute your own actions to external causes and other people's actions to dispositional causes. Example: When others litter, they blame them for poor morals, but when they themselves litter, they blame the unavailability of a disposal method Khan Academy Link"
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 2 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ are attitudes and impressions that are made based on limited and superficial information.",
-"c": [
-"Social perception",
-"Discrimination",
-"Stereotypes",
-"Ethnocentrism"
+"The mere-exposure effect",
+"The recency effect",
+"The primacy effect",
+"The devil effect"
 ],
 "a": 2,
 "w": [
-"“Social perception” belongs to a different idea: Social perception is the way by which we generate impressions about people in our social environment; components are receiver, target, and situation.",
-"“Discrimination” belongs to a different idea: Discrimination is when prejudicial attitudes cause individuals of a particular group to be treated differently from others.",
-"Correct. Stereotypes are attitudes and impressions that are made based on limited and superficial information. Cognitive .0, via Wikimedia Commons Khan Academy Link",
-"“Ethnocentrism” belongs to a different idea: Ethnocentrism refers to the practice of making judgments about other cultures based on the values and beliefs of one’s own culture."
+"That's liking from repeated exposure.",
+"Recency gives more weight to the latest information.",
+"Why it's correct: Primacy: early information disproportionately shapes impressions (first impressions). Recency: the most recent information dominates, which is more likely when time passes or later information is especially salient. Khan graphs the importance of information by its order.",
+"That's a negative halo, inferring bad traits from one bad trait."
 ],
 "h": [
-"Topic: Social Perception",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"First impressions.",
+"Order effects."
 ]
 },
 {
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: A/an _____ is when stereotypes lead to expectations and those expectations create conditions that lead to confirmation of the stereotype.",
+"t": "Halo effect",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "A student who made a strong impression on day one keeps getting rated highly on everything, while a student who started badly is seen as doing nothing right. These are:",
 "c": [
-"devil effect",
-"conforming to negative stereotypes",
-"self-fulfilling prophecy",
-"neutral judge"
+"Primacy and recency effects",
+"Stereotype threat and self-fulfilling prophecy",
+"The halo effect and the reverse halo (devil) effect",
+"Self-serving and actor-observer biases"
 ],
 "a": 2,
 "w": [
-"“devil effect” belongs to a different idea: The devil effect is the tendency to assume that, if a person has one negative trait or makes a poor first impression, they are likely to have other negative traits as well.",
-"“conforming to negative stereotypes” belongs to a different idea: Stereotype threat is when people feel at risk of conforming to negative stereotypes that exist about their social group.",
-"Correct. A/an self-fulfilling prophecy is when stereotypes lead to expectations and those expectations create conditions that lead to confirmation of the stereotype. Example: A student who believes that he will fail his examination is likely to fail .0, via Wikimedia Commons Khan Academy Link",
-"“neutral judge” belongs to a different idea: When you are looking at an individuals behavior from both an internal and external POV, then you are considered a neutral judge."
+"These concern information order, not trait generalization.",
+"These involve group stereotypes.",
+"Why it's correct: Halo effect: one positive trait or impression spreads to other judgments (e.g., attractive people seen as smarter). The reverse halo / devil (horn) effect: one negative trait leads to globally negative judgments (Khan's 'kid who could do no right').",
+"These concern explaining causes of behavior."
 ],
 "h": [
-"Topic: Social Perception",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"One trait colors everything.",
+"Positive vs negative."
 ]
 },
 {
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Stereotype threat is when people feel at risk of _____ that exist about their social group.",
+"t": "Prejudice",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Which correctly maps stereotype, prejudice and discrimination onto the ABC components?",
 "c": [
-"conforming to negative stereotypes",
-"false consensus effect",
-"one of their characteristics",
-"treated differently from others"
-],
-"a": 0,
-"w": [
-"Correct. Stereotype threat is when people feel at risk of conforming to negative stereotypes that exist about their social group. Example of stereotype threat: Female students, aware of the stereotype that girls are bad at math, may experience anxiety and doubt, impacting their performance on challenging math tests. Khan Academy Link",
-"“false consensus effect” belongs to a different idea: The false consensus effect occurs when we overestimate the number of other people (or extent to which other people) share our opinions, beliefs, and behaviors.",
-"“one of their characteristics” belongs to a different idea: Implicit personality theory states that when we look at somebody for the first time, we pick up on one of their characteristics. We then take that characteristic and assume other traits about the person based off of that one characteristic we first picked up on.",
-"“treated differently from others” belongs to a different idea: Discrimination is when prejudicial attitudes cause individuals of a particular group to be treated differently from others."
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 4 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is an irrational positive or negative attitude toward a person, group, or thing prior to an actual experience.",
-"c": [
-"Discrimination",
-"Prejudice",
-"Stigma",
-"Stereotype threat"
+"Cognitive, behavioral, affective",
+"Cognitive, affective, behavioral",
+"Behavioral, affective, cognitive",
+"Affective, cognitive, behavioral"
 ],
 "a": 1,
 "w": [
-"“Discrimination” belongs to a different idea: Discrimination is when prejudicial attitudes cause individuals of a particular group to be treated differently from others.",
-"Correct. Prejudice is an irrational positive or negative attitude toward a person, group, or thing prior to an actual experience. Affective .0, via Wikimedia Commons Khan Academy Link",
-"“Stigma” belongs to a different idea: Stigma is the extreme disapproval or dislike of a person or group based on perceived differences from the rest of society.",
-"“Stereotype threat” belongs to a different idea: Stereotype threat is when people feel at risk of conforming to negative stereotypes that exist about their social group."
+"Prejudice is the feeling.",
+"Why it's correct: Stereotype = cognition (an overgeneralized belief about a group). Prejudice = affect (a negative feeling or attitude). Discrimination = behavior (unjust treatment). Khan: 'the difference between stereotyping, prejudice and discrimination is one of cognition, affect and behavior.'",
+"Discrimination is the behavior.",
+"Stereotypes are beliefs (cognitive), not feelings."
 ],
 "h": [
-"Topic: Social Perception",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Belief, feeling, action.",
+"ABC."
 ]
 },
 {
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is when prejudicial attitudes cause individuals of a particular group to be treated differently from others.",
+"t": "Prejudice",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Apartheid-era signs reading 'For use by white persons only' represent:",
 "c": [
-"Stigma",
-"Stereotypes",
-"Prejudice",
-"Discrimination"
-],
-"a": 3,
-"w": [
-"“Stigma” belongs to a different idea: Stigma is the extreme disapproval or dislike of a person or group based on perceived differences from the rest of society.",
-"“Stereotypes” belongs to a different idea: Stereotypes are attitudes and impressions that are made based on limited and superficial information.",
-"“Prejudice” belongs to a different idea: Prejudice is an irrational positive or negative attitude toward a person, group, or thing prior to an actual experience.",
-"Correct. Discrimination is when prejudicial attitudes cause individuals of a particular group to be treated differently from others. Behavioral .0, via Wikimedia Commons Khan Academy Link"
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 1 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Discrimination is when prejudicial attitudes cause individuals of a particular group to be _____.",
-"c": [
-"conforming to negative stereotypes",
-"treated differently from others",
-"one of their characteristics",
-"false consensus effect"
-],
-"a": 1,
-"w": [
-"“conforming to negative stereotypes” belongs to a different idea: Stereotype threat is when people feel at risk of conforming to negative stereotypes that exist about their social group.",
-"Correct. Discrimination is when prejudicial attitudes cause individuals of a particular group to be treated differently from others. Behavioral .0, via Wikimedia Commons Khan Academy Link",
-"“one of their characteristics” belongs to a different idea: Implicit personality theory states that when we look at somebody for the first time, we pick up on one of their characteristics. We then take that characteristic and assume other traits about the person based off of that one characteristic we first picked up on.",
-"“false consensus effect” belongs to a different idea: The false consensus effect occurs when we overestimate the number of other people (or extent to which other people) share our opinions, beliefs, and behaviors."
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 4 word(s) and starts with “T”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ refers to the practice of making judgments about other cultures based on the values and beliefs of one’s own culture.",
-"c": [
-"Ethnocentrism",
-"Cultural imperialism",
+"Discrimination rooted in prejudice",
+"A stereotype with no behavior",
 "Cultural relativism",
-"Xenocentrism"
+"Prejudice without any discrimination"
 ],
 "a": 0,
 "w": [
-"Correct. Ethnocentrism refers to the practice of making judgments about other cultures based on the values and beliefs of one’s own culture. Example: A chef's belief that their cuisine is the best Khan Academy Link",
-"“Cultural imperialism” belongs to a different idea: Cultural imperialism is the deliberate imposition of one’s own cultural values on another culture.",
-"“Cultural relativism” belongs to a different idea: Cultural relativism is the idea that a person's beliefs, values, and practices should be understood based on that person's own culture, rather than be judged against the criteria of a different culture.",
-"“Xenocentrism” belongs to a different idea: Xenocentrism is the preference for the products, styles, or ideas of someone else's culture rather than of one's own."
+"Why it's correct: Apartheid (South Africa, 1948–1994) involved both prejudice (negative attitudes toward non-white people) and discrimination (actions and laws enforcing segregation). Khan uses it to separate the attitude from the action. Brown v. Board (1954) ended legal school segregation in the US.",
+"Signs enforced unequal treatment.",
+"Relativism is understanding cultures on their own terms.",
+"Segregation laws are discriminatory actions."
 ],
 "h": [
-"Topic: Social Perception",
-"The answer has 1 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
+"Attitude + action.",
+"1948–1994."
 ]
 },
 {
-"t": "Social Stratification",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is a category of people with shared socioeconomic characteristics.",
+"t": "Prejudice",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Which theory proposes that blocked goals produce frustration that's redirected onto a scapegoat group?",
 "c": [
-"Social stigma",
-"Past-in-present discrimination",
-"Social class",
-"Attribution theory"
-],
-"a": 2,
-"w": [
-"“Social stigma” belongs to a different idea: Social stigma is the disapproval of, or discrimination against, a person based on perceivable social characteristics that distinguish them from other members of a society.",
-"“Past-in-present discrimination” belongs to a different idea: Past-in-present discrimination is discrimination from the past that still affects people today.",
-"Correct. Social class is a category of people with shared socioeconomic characteristics. Khan Academy Link",
-"“Attribution theory” belongs to a different idea: Attribution theory focuses on the tendency for individuals to infer the causes of other people’s behavior."
-],
-"h": [
-"Topic: Social Stratification",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Stratification",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Social class is a category of people with shared _____ characteristics.",
-"c": [
-"assume other traits",
-"influence",
-"just-world",
-"socioeconomic"
+"Social facilitation",
+"The contact hypothesis",
+"Belief perseverance",
+"Frustration–aggression"
 ],
 "a": 3,
 "w": [
-"“assume other traits” belongs to a different idea: Implicit personality theory states that when we look at somebody for the first time, we pick up on one of their characteristics. We then take that characteristic and assume other traits about the person based off of that one characteristic we first picked up on.",
-"“influence” belongs to a different idea: Power is the capacity to influence people.",
-"“just-world” belongs to a different idea: The just-world phenomenon is the tendency to believe that the world is just and that people get what they deserve",
-"Correct. Social class is a category of people with shared socioeconomic characteristics. Khan Academy Link"
+"That's performance in the presence of others.",
+"Contact theory says equal-status contact REDUCES prejudice.",
+"That's holding beliefs despite contrary evidence.",
+"Why it's correct: Frustration from blocked goals (e.g., falling living standards in an economic downturn, per Khan) leads to aggression, often displaced onto vulnerable outgroups (scapegoating). The authoritarian personality (rigid, obedient to authority) is another proposed predisposition to prejudice."
 ],
 "h": [
-"Topic: Social Stratification",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Displaced aggression.",
+"Economic hardship."
 ]
 },
 {
-"t": "Social Stratification",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is a term that describes the respect and importance tied to specific occupations or associations.",
+"t": "Stereotype threat",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "Women told that a math test shows gender differences score lower than women told it doesn't. This is:",
 "c": [
-"Self-stigma",
-"Prestige",
-"Xenocentrism",
-"Power"
+"Social loafing",
+"Stereotype threat",
+"The self-serving bias",
+"The halo effect"
 ],
 "a": 1,
 "w": [
-"“Self-stigma” belongs to a different idea: Self-stigma is when individuals internalize all negative stereotypes, prejudices, and discriminatory experiences they've had and may begin to feel rejected by society and avoid interacting with society.",
-"Correct. Prestige is a term that describes the respect and importance tied to specific occupations or associations. Wealth, Power and Prestige determine social class YouTube Link",
-"“Xenocentrism” belongs to a different idea: Xenocentrism is the preference for the products, styles, or ideas of someone else's culture rather than of one's own.",
-"“Power” belongs to a different idea: Power is the capacity to influence people."
+"That's reduced effort in groups.",
+"Why it's correct: Stereotype threat (Steele & Aronson): anxiety about confirming a negative stereotype about one's group impairs performance on the related task. Removing the threat (framing the test as gender-neutral) reduces the gap. Self-fulfilling prophecy: expectations cause behavior that confirms them.",
+"That's crediting success to oneself and blaming failure on situations.",
+"That's generalizing one positive trait."
 ],
 "h": [
-"Topic: Social Stratification",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Fear of confirming a stereotype.",
+"Performance drops."
 ]
 },
 {
-"t": "Social Stratification",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the capacity to influence people.",
+"t": "Self-fulfilling prophecy",
+"s": "Kaplan + Anki deck + Khan Academy (MCAT Foundation 8)",
+"q": "Teachers told certain (randomly chosen) students were 'bloomers' gave them more attention, and those students' IQ scores rose. This illustrates:",
 "c": [
-"Xenocentrism",
-"Prestige",
-"Power",
-"Self-stigma"
-],
-"a": 2,
-"w": [
-"“Xenocentrism” belongs to a different idea: Xenocentrism is the preference for the products, styles, or ideas of someone else's culture rather than of one's own.",
-"“Prestige” belongs to a different idea: Prestige is a term that describes the respect and importance tied to specific occupations or associations.",
-"Correct. Power is the capacity to influence people. Efforts by the U.S. government to wield power in other countries have included joining with other nations to form the Allied forces during World War II, entering Iraq in 2002, and imposing sanctions on the government of North Korea.",
-"“Self-stigma” belongs to a different idea: Self-stigma is when individuals internalize all negative stereotypes, prejudices, and discriminatory experiences they've had and may begin to feel rejected by society and avoid interacting with society."
-],
-"h": [
-"Topic: Social Stratification",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Stratification",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Power is the capacity to _____ people.",
-"c": [
-"influence",
-"socioeconomic",
-"false consensus effect",
-"just-world"
-],
-"a": 0,
-"w": [
-"Correct. Power is the capacity to influence people. Efforts by the U.S. government to wield power in other countries have included joining with other nations to form the Allied forces during World War II, entering Iraq in 2002, and imposing sanctions on the government of North Korea.",
-"“socioeconomic” belongs to a different idea: Social class is a category of people with shared socioeconomic characteristics.",
-"“false consensus effect” belongs to a different idea: The false consensus effect occurs when we overestimate the number of other people (or extent to which other people) share our opinions, beliefs, and behaviors.",
-"“just-world” belongs to a different idea: The just-world phenomenon is the tendency to believe that the world is just and that people get what they deserve"
-],
-"h": [
-"Topic: Social Stratification",
-"The answer has 1 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The _____ states that there are three types of causal information which influence our judgements: consensus, distinctiveness, and consistency.",
-"c": [
-"neutral judge",
-"false consensus effect",
-"devil effect",
-"covariation model"
+"Stereotype threat",
+"The just-world hypothesis",
+"Belief perseverance",
+"A self-fulfilling prophecy"
 ],
 "a": 3,
 "w": [
-"“neutral judge” belongs to a different idea: When you are looking at an individuals behavior from both an internal and external POV, then you are considered a neutral judge.",
-"“false consensus effect” belongs to a different idea: The false consensus effect occurs when we overestimate the number of other people (or extent to which other people) share our opinions, beliefs, and behaviors.",
-"“devil effect” belongs to a different idea: The devil effect is the tendency to assume that, if a person has one negative trait or makes a poor first impression, they are likely to have other negative traits as well.",
-"Correct. The covariation model states that there are three types of causal information which influence our judgements: consensus, distinctiveness, and consistency. Kelley's Covariation Model: - Consensus: extent to which other people behave in the same way in similar situations - Distinctiveness: extent to which a person behaves in the same way in similar situations - Consistency: extent to which person behaves the same way every time the same situation occurs Someone slaps a guy. You need to decide if this is dispositional or situational attribution. Would other people slap…"
+"Stereotype threat works through the target's anxiety about a group stereotype.",
+"That's a belief that people get what they deserve.",
+"That's resisting contrary evidence.",
+"Why it's correct: Rosenthal & Jacobson: expectations changed teachers' behavior (more warmth, feedback, opportunities), which produced the expected outcome. It's distinct from stereotype threat (which acts through the target's own anxiety). Khan notes stereotypes can create self-fulfilling prophecies."
 ],
 "h": [
-"Topic: Social Perception",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
+"Expectations create reality.",
+"Pygmalion."
 ]
 },
 {
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ phenomenon is the tendency to believe that the world is just and that people get what they deserve",
+"t": "Stigma",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "A man with depression comes to believe he is weak and worthless because of how society views mental illness. This is:",
 "c": [
-"just-world",
-"devil effect",
-"socioeconomic",
-"influence"
-],
-"a": 0,
-"w": [
-"Correct. The just-world phenomenon is the tendency to believe that the world is just and that people get what they deserve Example: bad deeds today result in unpleasant events tomorrow What goes around comes back around Khan Academy Link",
-"“devil effect” belongs to a different idea: The devil effect is the tendency to assume that, if a person has one negative trait or makes a poor first impression, they are likely to have other negative traits as well.",
-"“socioeconomic” belongs to a different idea: Social class is a category of people with shared socioeconomic characteristics.",
-"“influence” belongs to a different idea: Power is the capacity to influence people."
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 1 word(s) and starts with “J”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ is a type of cognitive bias in which our overall impression of a person influences how we feel and think about his or her character.",
-"c": [
-"situational factors",
-"projection bias",
-"halo effect",
-"devil effect"
-],
-"a": 2,
-"w": [
-"“situational factors” belongs to a different idea: Situational (external) attribution is the assumption that a person's behavior is due to situational factors.",
-"“projection bias” belongs to a different idea: A/an projection bias is when we assume others share the same beliefs we do.",
-"Correct. The halo effect is a type of cognitive bias in which our overall impression of a person influences how we feel and think about his or her character. Essentially, your overall impression of a person (\"He is nice!\") impacts your evaluations of that person's specific traits (\"He is also smart!\") Example: The physical attractiveness stereotype. We believe attractive people have more positive personality traits Khan Academy Link",
-"“devil effect” belongs to a different idea: The devil effect is the tendency to assume that, if a person has one negative trait or makes a poor first impression, they are likely to have other negative traits as well."
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 2 word(s) and starts with “H”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the preference for the products, styles, or ideas of someone else's culture rather than of one's own.",
-"c": [
-"Cultural relativism",
-"Ethnocentrism",
-"Cultural imperialism",
-"Xenocentrism"
-],
-"a": 3,
-"w": [
-"“Cultural relativism” belongs to a different idea: Cultural relativism is the idea that a person's beliefs, values, and practices should be understood based on that person's own culture, rather than be judged against the criteria of a different culture.",
-"“Ethnocentrism” belongs to a different idea: Ethnocentrism refers to the practice of making judgments about other cultures based on the values and beliefs of one’s own culture.",
-"“Cultural imperialism” belongs to a different idea: Cultural imperialism is the deliberate imposition of one’s own cultural values on another culture.",
-"Correct. Xenocentrism is the preference for the products, styles, or ideas of someone else's culture rather than of one's own. Xenocentrism: belief that products, styles, ideas of one's society are inferior to those that originate elsewhere - Opposite of ethnocentrism Example: people in the US believe that Japanese electronic devices are superior to US electronic devices"
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 1 word(s) and starts with “X”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the deliberate imposition of one’s own cultural values on another culture.",
-"c": [
-"Ethnocentrism",
-"Cultural imperialism",
-"Cultural relativism",
-"Xenocentrism"
-],
-"a": 1,
-"w": [
-"“Ethnocentrism” belongs to a different idea: Ethnocentrism refers to the practice of making judgments about other cultures based on the values and beliefs of one’s own culture.",
-"Correct. Cultural imperialism is the deliberate imposition of one’s own cultural values on another culture. Cultural imperialism: domination of one culture over another - Includes general attitudes, active policy, military action, economic and technological factors - Example: cultural products of first world countries overtaking third world local culture",
-"“Cultural relativism” belongs to a different idea: Cultural relativism is the idea that a person's beliefs, values, and practices should be understood based on that person's own culture, rather than be judged against the criteria of a different culture.",
-"“Xenocentrism” belongs to a different idea: Xenocentrism is the preference for the products, styles, or ideas of someone else's culture rather than of one's own."
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: What is the most powerful predictor of friendships and relationship? _____",
-"c": [
-"Social stigma",
-"Past-in-present discrimination",
-"Self-serving bias",
-"Geographical proximity"
-],
-"a": 3,
-"w": [
-"“Social stigma” belongs to a different idea: Social stigma is the disapproval of, or discrimination against, a person based on perceivable social characteristics that distinguish them from other members of a society.",
-"“Past-in-present discrimination” belongs to a different idea: Past-in-present discrimination is discrimination from the past that still affects people today.",
-"“Self-serving bias” belongs to a different idea: Self-serving bias is when we attribute our own success to internal factors but attribute failures to external factors outside our control.",
-"Correct. What is the most powerful predictor of friendships and relationship? Geographical proximity"
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 2 word(s) and starts with “G”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Max Weber _____ (Studied what?)",
-"c": [
-"Division of Labor",
-"Structure of Organizations",
-"Hiring in bureaucracy is based on qualifications that the person has and not favoritism/personal rivalries",
-"Each position is under supervision of higher authority. Not all people of an organization are equal"
-],
-"a": 1,
-"w": [
-"“Division of Labor” belongs to a different idea: Max Weber's Division of Labor states that training people to do specific tasks can lead to trained incapacity.",
-"Correct. Max Weber Structure of Organizations 5 main characteristics of an ideal bureaucracy, regardless of the goal of the organization",
-"“Hiring in bureaucracy is based on qualifications that the person has and not favoritism/personal rivalries” belongs to a different idea: Describe Max Weber's Employment based on Technical Qualifications: Hiring in bureaucracy is based on qualifications that the person has and not favoritism/personal rivalries.",
-"“Each position is under supervision of higher authority. Not all people of an organization are equal” belongs to a different idea: What is Max Weber's Hierarchy of Organization? Each position is under supervision of higher authority. Not all people of an organization are equal."
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 3 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: When you are looking at an individuals behavior from both an internal and external POV, then you are considered a _____.",
-"c": [
-"devil effect",
-"situational factors",
-"neutral judge",
-"secure base"
-],
-"a": 2,
-"w": [
-"“devil effect” belongs to a different idea: The devil effect is the tendency to assume that, if a person has one negative trait or makes a poor first impression, they are likely to have other negative traits as well.",
-"“situational factors” belongs to a different idea: Situational (external) attribution is the assumption that a person's behavior is due to situational factors.",
-"Correct. When you are looking at an individuals behavior from both an internal and external POV, then you are considered a neutral judge. most people DONT view internal/external equally and focus on internal aspects, hence fundamental attribution errors.",
-"“secure base” belongs to a different idea: In the Harlow Monkey Experiments, the cloth mother acts as a secure base."
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 2 word(s) and starts with “N”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is when we attribute our own success to internal factors but attribute failures to external factors outside our control.",
-"c": [
-"Self-serving bias",
-"Actor-observer bias",
-"Dispositional (internal) attribution",
-"Situational (external) attribution"
-],
-"a": 0,
-"w": [
-"Correct. Self-serving bias is when we attribute our own success to internal factors but attribute failures to external factors outside our control. This is to maintain our self-esteem and feel better about ourselves When you get an A it's because you are super smart, but when you get an F it's because the teacher doesn't like you",
-"“Actor-observer bias” belongs to a different idea: Actor-observer bias is the tendency to attribute your own actions to external causes and other people's actions to dispositional causes.",
-"“Dispositional (internal) attribution” belongs to a different idea: Dispositional (internal) attribution is the assumption that a person's behavior reflects his or her internal dispositions like personality, beliefs, attitude, etc.",
-"“Situational (external) attribution” belongs to a different idea: Situational (external) attribution is the assumption that a person's behavior is due to situational factors."
-],
-"h": [
-"Topic: Social Perception",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the disapproval of, or discrimination against, a person based on perceivable social characteristics that distinguish them from other members of a society.",
-"c": [
-"Social class",
-"Past-in-present discrimination",
-"Implicit personality theory",
-"Social stigma"
-],
-"a": 3,
-"w": [
-"“Social class” belongs to a different idea: Social class is a category of people with shared socioeconomic characteristics.",
-"“Past-in-present discrimination” belongs to a different idea: Past-in-present discrimination is discrimination from the past that still affects people today.",
-"“Implicit personality theory” belongs to a different idea: Implicit personality theory states that when we look at somebody for the first time, we pick up on one of their characteristics. We then take that characteristic and assume other traits about the person based off of that one characteristic we first picked up on.",
-"Correct. Social stigma is the disapproval of, or discrimination against, a person based on perceivable social characteristics that distinguish them from other members of a society. commonly related to culture, gender, race, intelligence, and health Social stigma involves a society-wide disapproval of a group or person based on their deviance from some kind of \"norm\"."
-],
-"h": [
-"Topic: Socialization",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is when individuals internalize all negative stereotypes, prejudices, and discriminatory experiences they've had and may begin to feel rejected by society and avoid interacting with society.",
-"c": [
-"Xenocentrism",
-"Institutionalized discrimination",
+"Role strain",
+"Social stigma only",
 "Self-stigma",
 "Stereotype threat"
 ],
 "a": 2,
 "w": [
-"“Xenocentrism” belongs to a different idea: Xenocentrism is the preference for the products, styles, or ideas of someone else's culture rather than of one's own.",
-"“Institutionalized discrimination” belongs to a different idea: Institutionalized discrimination refers to the unjust and discriminatory mistreatment of an individual or group of individuals by society and its institutions as a whole.",
-"Correct. Self-stigma is when individuals internalize all negative stereotypes, prejudices, and discriminatory experiences they've had and may begin to feel rejected by society and avoid interacting with society. ex: Someone who has HIV/AIDS and feels the social-stigma may go into denial that they have the condition, experiences hits from self-esteem and suffer from depression (negative mental health), and display behaviours that isolate themselves from society and stop them from taking part in vocation/education/other social activities for example (further isolating them).",
-"“Stereotype threat” belongs to a different idea: Stereotype threat is when people feel at risk of conforming to negative stereotypes that exist about their social group."
+"That's tension within one status.",
+"He has internalized the stigma, which makes it self-stigma.",
+"Why it's correct: Social (public) stigma: society's negative attitudes toward a group. Self-stigma: internalizing those negative attitudes, which lowers self-esteem and help-seeking. Both relate to deviance and labeling.",
+"That's anxiety about confirming a stereotype on a specific task."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Internalized.",
+"Society's view turned inward."
+]
+},
+{
+"t": "Ethnocentrism",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "A traveler sees people eating insects and calls the custom 'disgusting and primitive.' This reflects:",
+"c": [
+"Ethnocentrism",
+"Culture lag",
+"Culture shock alone",
+"Cultural relativism"
+],
+"a": 0,
+"w": [
+"Why it's correct: Ethnocentrism: judging another culture by the standards of one's own, viewing one's in-group as superior. Cultural relativism: understanding a culture's practices on its own terms (Khan's insect-eating example: neither group is objectively right). In-group vs out-group ('us' vs 'them') thinking underlies both prejudice and solidarity.",
+"Culture lag concerns technology outpacing culture.",
+"Culture shock is disorientation; the judgment of inferiority is ethnocentrism.",
+"Relativism would understand the custom in context."
+],
+"h": [
+"Judging by your own culture.",
+"In-group superiority."
+]
+},
+{
+"t": "Prejudice",
+"s": "Khan Academy (MCAT Foundation 8)",
+"q": "How do power, prestige and class relate to prejudice, according to Khan?",
+"c": [
+"Class has no relationship to discrimination",
+"Unequal status in society sets the stage for prejudice",
+"Prejudice exists only among the poor",
+"Skin and eye color carry equal social meaning in practice"
+],
+"a": 1,
+"w": [
+"Class status is a major axis of prejudice.",
+"Why it's correct: Societies treat some physical traits (e.g., skin color) as more meaningful than others (e.g., eye color), though both are genetic. Unequal distribution of power, prestige and class creates status differences that fuel prejudice. That prejudice can then shape behavior, such as voting against welfare programs that would help the poor.",
+"Prejudice exists across all classes.",
+"Khan's point is that society treats them differently."
+],
+"h": [
+"Status inequality.",
+"Socially assigned meaning."
+]
+},
+{
+"t": "Reducing prejudice",
+"s": "Kaplan + Anki deck + Khan Academy (MCAT Foundation 8)",
+"q": "Which condition is required by the contact hypothesis to reduce prejudice?",
+"c": [
+"One group having higher status",
+"Simply living near each other without interaction",
+"Competition between the groups",
+"Equal-status cooperation toward shared goals"
+],
+"a": 3,
+"w": [
+"Unequal status maintains stereotypes.",
+"Proximity alone isn't enough.",
+"Competition increases intergroup hostility.",
+"Why it's correct: Allport's contact hypothesis: contact reduces prejudice when groups have equal status, common goals, cooperation, and institutional support (e.g., the jigsaw classroom). Mere exposure under competition can INCREASE hostility (as in the Robbers Cave experiment)."
+],
+"h": [
+"Cooperation.",
+"Superordinate goals."
+]
+},
+{
+"t": "Attribution bias",
+"s": "Kaplan + Anki deck + Khan Academy (MCAT Foundation 8)",
+"q": "When you trip, you blame the uneven sidewalk; when someone else trips, you think they're clumsy. This is:",
+"c": [
+"Belief perseverance",
+"The halo effect",
+"The actor-observer bias",
+"The self-serving bias"
+],
+"a": 2,
+"w": [
+"That's maintaining beliefs despite evidence.",
+"That's trait generalization.",
+"Why it's correct: Actor-observer bias: for our own behavior we cite situations; for others' we cite dispositions. The fundamental attribution error is the general tendency to overemphasize dispositions for others. The self-serving bias credits our successes to ourselves and our failures to the situation.",
+"Self-serving concerns success vs failure, not self vs other."
+],
+"h": [
+"Self vs others.",
+"Situation for me, disposition for you."
 ]
 }
 ]

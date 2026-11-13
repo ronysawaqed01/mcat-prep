@@ -2,7 +2,9 @@ window.CHAPTER_DATA=window.CHAPTER_DATA||{};
 window.CHAPTER_DATA["psych-soc-01"]={
 "P": {
 "P1": "A 62-year-old has a stroke damaging the left frontal lobe near the lateral sulcus. Afterward she understands speech well but speaks slowly, with great effort and few words. A different patient has damage to the left posterior temporal lobe; he speaks fluently but his sentences make little sense, and he has trouble understanding others. A third patient, after surgery cutting the corpus callosum, cannot name an object flashed only to his left visual field, although he can pick it out with his left hand.",
-"P2": "Researchers compare identical (monozygotic, MZ) and fraternal (dizygotic, DZ) twins raised together and apart for a trait. The correlation for MZ twins is 0.80 and for DZ twins 0.50. They also note that a gene variant raises the risk of depression only in people who experienced severe childhood stress."
+"P2": "Researchers compare identical (monozygotic, MZ) and fraternal (dizygotic, DZ) twins raised together and apart for a trait. The correlation for MZ twins is 0.80 and for DZ twins 0.50. They also note that a gene variant raises the risk of depression only in people who experienced severe childhood stress.",
+"K1": "A neurologist examines two patients with right-leg weakness. Patient A has a thin, flabby right calf with visible twitching under the skin and an absent knee-jerk reflex. Patient B has a stiff right leg, a brisk knee-jerk reflex, rhythmic beating of the foot when it is quickly flexed upward, and the big toe fans upward when the sole of the foot is stroked.",
+"K2": "Researchers compare 120 pairs of identical (MZ) twins and 120 pairs of fraternal (DZ) twins for a novel 'sensation-seeking' scale. The correlation is 0.62 for MZ pairs and 0.30 for DZ pairs. A second team studies adopted children and finds their sensation-seeking scores correlate 0.28 with their biological parents and 0.05 with their adoptive parents."
 },
 "Q": [
 {
@@ -514,578 +516,689 @@ window.CHAPTER_DATA["psych-soc-01"]={
 "_fixed": 1
 },
 {
-"t": "Heredity and the Environment",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Identical twins are _____-zygotic",
+"t": "Motor neurons",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Passage: Patient A's findings (atrophy, fasciculations, hyporeflexia) point to damage where?",
 "c": [
-"faster",
-"mono",
-"teratogen",
-"di"
-],
-"a": 1,
-"w": [
-"“faster” belongs to a different idea: The interruptions in the myelination of myelinated axons are known as Nodes of Ranvier and cause neural transmission to occur faster.",
-"Correct. Identical twins are mono-zygotic Khan Academy Link .0, via Wikimedia Commons Khan Academy Link",
-"“teratogen” belongs to a different idea: A teratogen is any factor that negatively impacts prenatal development.",
-"“di” belongs to a different idea: Fraternal twins are di-zygotic."
-],
-"h": [
-"Topic: Heredity and the Environment",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Biology and Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (limbic system structure) is in charge of emotional responses such as fear, anxiety and aggression.",
-"c": [
-"forebrain",
-"hypothalamus",
-"amygdala",
-"homeostasis"
-],
-"a": 2,
-"w": [
-"“forebrain” belongs to a different idea: The forebrain includes the thalamus, hypothalamus, basal ganglia, limbic system, and cerebral cortex.",
-"“hypothalamus” belongs to a different idea: The hypothalamus is in charge of homeostasis and the 4 F’s.",
-"Correct. The amygdala is in charge of emotional responses such as fear, anxiety and aggression. .com staff (2014)., CC BY 3.0, via Wikimedia Commons Khan Academy Link",
-"“homeostasis” belongs to a different idea: The hypothalamus regulates homeostasis and is in charge of the 4 F's."
-],
-"h": [
-"Topic: Biology and Behavior",
-"The answer has 1 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Biology and Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (... lobe) is associated with memory, emotion, sound, and speech perception.",
-"c": [
-"frontal lobe",
-"vision",
-"occipital lobe",
-"temporal lobe"
+"Upper motor neurons in the cortex",
+"The dorsal-column sensory pathway",
+"The cerebellum",
+"Lower motor neurons"
 ],
 "a": 3,
 "w": [
-"“frontal lobe” belongs to a different idea: The frontal lobe is associated with executive function, impulse control, speech, and motor.",
-"“vision” belongs to a different idea: The occipital lobe is associated with vision.",
-"“occipital lobe” belongs to a different idea: The occipital lobe is associated with vision.",
-"Correct. The temporal lobe is associated with memory, emotion, sound, and speech perception. The temporal lobe handles MESS .0, via Wikimedia Commons Khan Academy Link"
+"UMN damage gives the opposite pattern: spasticity, hyperreflexia, clonus and a Babinski sign (Patient B).",
+"That would cause loss of position and vibration sense, not muscle wasting.",
+"Cerebellar damage causes ataxia and incoordination, not atrophy and fasciculations.",
+"Why it's correct: Khan's 'Motor unit' video lists the lower motor neuron (LMN) signs: weakness, atrophy, fasciculations (twitching), hypotonia and hyporeflexia. An LMN plus all the muscle fibers it innervates forms a motor unit, so losing the LMN leaves those fibers denervated, wasted and twitching. The stretch reflex arc runs through the LMN, so the reflex is lost."
 ],
 "h": [
-"Topic: Biology and Behavior",
-"The answer has 2 word(s) and starts with “T”",
-"Re-read the full card in the explanation after answering."
-]
+"Atrophy + twitching = denervated muscle.",
+"Which neuron directly innervates muscle?"
+],
+"p": "K1"
 },
 {
-"t": "The Nervous and Endocrine Systems",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Neurons that transmit impulses between other neurons, especially as part of a reflex arc, are called _____.",
+"t": "Motor neurons",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Passage: which finding in Patient B is the Babinski sign, and what does it indicate?",
 "c": [
-"ascend",
-"grasping reflex",
-"interneurons",
-"exit"
-],
-"a": 2,
-"w": [
-"“ascend” belongs to a different idea: Afferent neurons ascend the spinal cord and carry sensory information to the brain, aka CNS.",
-"“grasping reflex” belongs to a different idea: The grasping reflex is when an infant grabs anything put into hands.",
-"Correct. Neurons that transmit impulses between other neurons, especially as part of a reflex arc, are called interneurons. aka relay neuron .0, via Wikimedia Commons Khan Academy Link",
-"“exit” belongs to a different idea: Efferent neurons exit the spinal cord and bring signals from the brain to the muscles and glands."
-],
-"h": [
-"Topic: The Nervous and Endocrine Systems",
-"The answer has 1 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "The Nervous and Endocrine Systems",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The amplitude of an action potential is _____ (dependent or independent) of the amount of current that produced it.",
-"c": [
-"one",
-"independent",
-"multiple",
-"depolarized"
+"Rhythmic foot beating; LMN damage",
+"Big toe extends upward; upper motor neuron damage",
+"Big toe curls downward; normal adult reflex",
+"Brisk knee-jerk; cerebellar damage"
 ],
 "a": 1,
 "w": [
-"“one” belongs to a different idea: When one presynaptic neuron(s) releases multiple neurotransmitters over a period of time and trigger an action potential, it is known as temporal summation.",
-"Correct. The amplitude of an action potential is independent of the amount of current that produced it. 'All-or-None' Principle: In neural transmission, it's a case of either all or nothing. Larger currents do not result in bigger action potentials; they either happen fully or not at all. Khan Academy Link",
-"“multiple” belongs to a different idea: When multiple presynaptic neuron(s) release neurotransmitters at the same time and trigger an action potential, it is known as spatial summation.",
-"“depolarized” belongs to a different idea: When the membrane potential is depolarized during an action potential, it reaches a peak of around +40 mV."
+"That is clonus, and it reflects UMN (not LMN) damage.",
+"Why it's correct: The extensor plantar response (Babinski sign) is an upward big toe when the sole is stroked. It is normal in infants (part of the neonatal reflex set) but indicates corticospinal (UMN) dysfunction in adults. Clonus (rhythmic foot beating) and hyperreflexia also mark UMN lesions, because the UMNs normally dampen spinal reflexes.",
+"Downward curling is the normal adult plantar response, not the Babinski sign.",
+"Hyperreflexia points to UMN loss, not the cerebellum."
 ],
 "h": [
-"Topic: The Nervous and Endocrine Systems",
-"The answer has 1 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
+"Stroke the sole of the foot.",
+"Normal in infants only."
+],
+"p": "K1"
+},
+{
+"t": "Reflexes",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "In the knee-jerk reflex, why does the hamstring relax while the quadriceps contracts?",
+"c": [
+"The brain sends a voluntary signal to relax it",
+"The hamstring is stretched too far and fatigues instantly",
+"An inhibitory interneuron blocks the hamstring's motor neuron",
+"Golgi tendon organs in the quadriceps fire first"
+],
+"a": 2,
+"w": [
+"Reflexes are completed in the spinal cord, before the brain is involved.",
+"Fatigue doesn't occur in milliseconds; inhibition is neural.",
+"Why it's correct: The muscle spindle afferent synapses directly (monosynaptically) on the quadriceps lower motor neuron AND on an inhibitory interneuron that suppresses the antagonist's (hamstring's) motor neuron. Khan notes this reciprocal inhibition 'increases the response' because the quads aren't fighting the hamstrings. The whole arc runs in the spinal cord, with no brain needed.",
+"GTOs sense tension and mediate a different (autogenic inhibition) reflex."
+],
+"h": [
+"Antagonist muscle.",
+"Reciprocal inhibition."
 ]
 },
 {
-"t": "The Nervous and Endocrine Systems",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: When a membrane is _____, the membrane potential becomes more positive compared to its resting potential.",
+"t": "Somatosensation",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which pairing of sensory information and fiber type is correct?",
 "c": [
-"depolarized",
-"Hyperpolarization",
-"resting (membrane) potential",
-"dips below the resting potential"
+"Pain and temperature: large, heavily myelinated axons",
+"Vibration and position: large, heavily myelinated axons",
+"Vibration and position: small, unmyelinated C fibers",
+"All touch: unmyelinated axons only"
+],
+"a": 1,
+"w": [
+"Pain/temperature use SMALL fibers (A-delta, C).",
+"Why it's correct: Khan's 'Peripheral somatosensation' video: position sense, vibration and fine touch travel in large-diameter, heavily myelinated fibers (fast; dorsal column pathway). Pain, temperature and crude touch travel in small, thinly myelinated or unmyelinated fibers (A-delta and C; spinothalamic pathway). Diameter and myelin set the conduction speed.",
+"C fibers carry slow, dull pain and temperature.",
+"Fine touch uses large myelinated fibers."
+],
+"h": [
+"Fast signals need thick myelin.",
+"Dorsal column vs spinothalamic."
+]
+},
+{
+"t": "Autonomic NS",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which structural feature distinguishes the sympathetic from the parasympathetic division?",
+"c": [
+"Sympathetic: long preganglionic, short postganglionic",
+"Parasympathetic: arises from the thoracolumbar cord",
+"Sympathetic: short preganglionic, long postganglionic axons",
+"Sympathetic: a single neuron from CNS to organ"
+],
+"a": 2,
+"w": [
+"That is the parasympathetic layout (ganglia near target organs).",
+"Parasympathetic is craniosacral; sympathetic is thoracolumbar.",
+"Why it's correct: Both use a two-neuron chain. Sympathetic preganglionic neurons exit the thoracolumbar cord and synapse in nearby chain ganglia (short pre, long post). Parasympathetic fibers leave the brainstem and sacral cord and synapse in ganglia near or in the target organ (long pre, short post). Functionally: fight-or-flight vs rest-and-digest.",
+"Both divisions use two-neuron chains (the adrenal medulla is a special case)."
+],
+"h": [
+"Chain ganglia sit near the spine.",
+"Craniosacral vs thoracolumbar."
+]
+},
+{
+"t": "Autonomic NS",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "During a fight-or-flight response, which change occurs?",
+"c": [
+"Blood shifts from the gut to skeletal muscle",
+"Pupils constrict to sharpen focus",
+"Heart rate falls to conserve energy for running",
+"Salivation and digestion increase"
 ],
 "a": 0,
 "w": [
-"Correct. When a membrane is depolarized, the membrane potential becomes more positive compared to its resting potential. .0, via Wikimedia Commons .0, via Wikimedia Commons Khan Academy Link",
-"“Hyperpolarization” belongs to a different idea: Hyperpolarization is when the membrane potential dips below the resting potential.",
-"“resting (membrane) potential” belongs to a different idea: The resting (membrane) potential of most cells is between -40 and -80 mV.",
-"“dips below the resting potential” belongs to a different idea: Hyperpolarization is when the membrane potential dips below the resting potential."
+"Why it's correct: Sympathetic activation raises heart rate and respiratory rate, dilates the pupils and bronchi, decreases salivation and digestion, increases sweating and glucose release, and redirects blood from the intestines to skeletal muscle (Khan's ANS videos). The parasympathetic system reverses these effects and stores energy.",
+"Sympathetic activity DILATES pupils to admit more light.",
+"Heart rate RISES in fight-or-flight.",
+"Those are parasympathetic (rest-and-digest) effects."
 ],
 "h": [
-"Topic: The Nervous and Endocrine Systems",
-"The answer has 1 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
+"Prepare to run.",
+"Which organs matter in an emergency?"
 ]
 },
 {
-"t": "The Nervous and Endocrine Systems",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (brain structure) releases hormones that regulate stress, growth, reproduction, and lactation.",
+"t": "Brain anatomy",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "A slice of the embryonic brain shows three primary vesicles. Which adult structures come from the hindbrain (rhombencephalon)?",
 "c": [
-"adrenal cortex",
-"posterior pituitary",
-"temporal summation",
-"anterior pituitary"
+"Spinal cord and cranial nerves",
+"Cerebrum and thalamus",
+"Midbrain only",
+"Pons, medulla and cerebellum"
 ],
 "a": 3,
 "w": [
-"“adrenal cortex” belongs to a different idea: Cortisol is the primary stress hormone and is released by the adrenal cortex.",
-"“posterior pituitary” belongs to a different idea: The posterior pituitary releases oxytocin and antidiuretic hormone (ADH).",
-"“temporal summation” belongs to a different idea: When one presynaptic neuron(s) releases multiple neurotransmitters over a period of time and trigger an action potential, it is known as temporal summation.",
-"Correct. The anterior pituitary releases hormones that regulate stress, growth, reproduction, and lactation. Mnemonic for hormones released by the anterior pituitary gland: FLATPEG - Follicle-stimulating hormone (FSH) - Luteinizing hormone (LH) - Adrenocorticotrophic hormone (ACTH) - Thyroid-stimulating hormone (TSH) - Prolactin (PRL) - Endorphins - Growth hormone (GH) .0, via Wikimedia Commons Khan Academy Link"
+"The cord develops from the caudal neural tube, not a brain vesicle.",
+"Those come from the forebrain (prosencephalon).",
+"The midbrain comes from the mesencephalon.",
+"Why it's correct: Forebrain (prosencephalon) → cerebrum, thalamus, hypothalamus. Midbrain (mesencephalon) → midbrain. Hindbrain (rhombencephalon) → pons, medulla oblongata and cerebellum (Khan's 'Structure of the nervous system')."
 ],
 "h": [
-"Topic: The Nervous and Endocrine Systems",
-"The answer has 2 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
+"Rhomb- = hind.",
+"Brainstem below the midbrain + cerebellum."
+]
+},
+{
+"t": "Brain anatomy",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Why is the cerebral cortex folded into gyri and sulci?",
+"c": [
+"Sulci contain the white matter of the cortex",
+"Folding increases surface area within the skull",
+"Folding speeds axon conduction by shortening myelin",
+"Each gyrus is a separate hemisphere"
+],
+"a": 1,
+"w": [
+"The cortex itself is gray matter; white matter lies beneath it.",
+"Why it's correct: Gyri (ridges) and sulci (grooves) pack a much larger sheet of gray matter (neuron cell bodies) into a limited cranial volume, increasing cortical surface area and cell mass. Correction: Khan's cortex overview says the cortex is split into 'four different hemispheres'. It has two HEMISPHERES and four LOBES per hemisphere (frontal, parietal, temporal, occipital).",
+"Folding concerns surface area, not myelination.",
+"There are only two hemispheres; gyri are folds within them."
+],
+"h": [
+"Crumple paper into a ball.",
+"More area, same volume."
+]
+},
+{
+"t": "Brain anatomy",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Gray matter and white matter differ mainly in that:",
+"c": [
+"White matter contains the neuron cell bodies",
+"Gray matter is myelinated; white matter is not",
+"Gray: cell bodies; white: myelinated axons",
+"Gray matter is found only inside the spinal cord"
+],
+"a": 2,
+"w": [
+"That's reversed.",
+"Myelin is what makes white matter white.",
+"Why it's correct: Gray matter = neuron somas and dendrites (the cortex, basal ganglia, and the butterfly-shaped center of the spinal cord). White matter = myelinated axon tracts, which look white because of lipid-rich myelin. The arrangement flips between brain (gray outside) and spinal cord (gray inside).",
+"The cerebral and cerebellar cortex are gray matter."
+],
+"h": [
+"Myelin is fatty and pale.",
+"Cortex = gray."
+]
+},
+{
+"t": "Hemispheres",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "In most right-handed people, which function is more associated with the NON-dominant (usually right) hemisphere?",
+"c": [
+"Producing grammatical sentences",
+"Understanding the meaning of words",
+"Controlling the right hand",
+"Interpreting the emotional tone of speech"
+],
+"a": 3,
+"w": [
+"That is Broca's area, in the dominant (left) hemisphere.",
+"Wernicke's area (word comprehension) is usually left-sided.",
+"The LEFT hemisphere controls the right hand (contralateral control).",
+"Why it's correct: The left hemisphere is dominant for language (Broca's and Wernicke's areas) and analytic/sequential processing in ~90% of right-handers. The nondominant right hemisphere specializes in visuospatial processing, face recognition, music and the emotional prosody of language. The corpus callosum links the two. Each hemisphere controls the opposite side of the body (contralateral control)."
+],
+"h": [
+"Prosody.",
+"Language lives mostly on the left."
+]
+},
+{
+"t": "Old brain",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which structure acts as a sensory 'relay station' for every sense except smell?",
+"c": [
+"The thalamus",
+"The reticular formation",
+"The cerebellum",
+"The hypothalamus"
+],
+"a": 0,
+"w": [
+"Why it's correct: The thalamus relays and processes sensory information on its way to the cortex. Olfaction is the exception: it projects directly to the olfactory cortex and limbic structures. The reticular formation filters stimuli and regulates arousal. The hypothalamus (just below the thalamus) controls homeostasis and the pituitary.",
+"It filters incoming stimuli and controls arousal, but isn't the relay hub.",
+"The cerebellum coordinates movement.",
+"The hypothalamus regulates hunger, thirst, temperature and hormones, not sensory relay."
+],
+"h": [
+"Smell bypasses it.",
+"Relay station."
+]
+},
+{
+"t": "Old brain",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Damage to the cerebellum would most likely cause:",
+"c": [
+"Loss of all touch sensation",
+"Uncoordinated, inaccurate movements",
+"Complete paralysis of one side",
+"Inability to understand language"
+],
+"a": 1,
+"w": [
+"Sensation relies on sensory pathways to the parietal cortex.",
+"Why it's correct: The cerebellum compares the motor plan with sensory feedback and smooths and corrects movements, including balance and the many small muscles of speech. Damage → ataxia, wide-based gait and slurred speech; Khan's patients 'stumble around and have trouble putting keys in the door'. Strength and sensation stay intact.",
+"Paralysis results from damage to UMN/LMN pathways, not the cerebellum.",
+"That's Wernicke's area in the temporal lobe."
+],
+"h": [
+"Coordination.",
+"Drunk-like gait."
+]
+},
+{
+"t": "Neurotransmitters",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "A drug destroys neurons of the locus coeruleus. Which neurotransmitter system is most affected?",
+"c": [
+"Norepinephrine",
+"Serotonin",
+"Acetylcholine",
+"Dopamine"
+],
+"a": 0,
+"w": [
+"Why it's correct: Khan's 'Neurotransmitter anatomy': locus coeruleus (pons) → norepinephrine (arousal, vigilance). Raphe nuclei → serotonin. Substantia nigra → dopamine to the striatum (movement; lost in Parkinson's). Ventral tegmental area → dopamine to the nucleus accumbens/PFC (reward). Basal nucleus of Meynert → acetylcholine. Glutamate is the most common excitatory transmitter; GABA the main inhibitory one.",
+"Serotonin comes from the raphe nuclei.",
+"Cortical ACh comes from the basal nucleus and septal nuclei.",
+"Dopamine comes from the substantia nigra and VTA."
+],
+"h": [
+"Coeruleus = blue spot in the pons.",
+"Arousal transmitter."
+]
+},
+{
+"t": "Studying the brain",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Why did Paul Broca's 1861 study of 'Patient Tan' matter so much?",
+"c": [
+"It showed that both hemispheres share language equally",
+"It proved that personality is located in the occipital lobe",
+"It linked a specific brain region to speech production",
+"It introduced the first brain-imaging technology"
+],
+"a": 2,
+"w": [
+"Tan's lesion was on the left.",
+"Gage's case (frontal lobe) linked personality to the frontal cortex.",
+"Why it's correct: Tan could understand speech but only produce the syllable 'tan'. At autopsy, Broca found a lesion in the left inferior frontal lobe, now Broca's area. This was early evidence of localization of function, alongside Phineas Gage (1848 tamping-iron injury to the frontal lobe → personality change). Correction: one Khan video dates Gage's accident to '1948'; it was 1848, and Gage was 25.",
+"1861 predates imaging; it was a lesion/autopsy study."
+],
+"h": [
+"A lesion plus an autopsy.",
+"Frontal lobe, left side."
+]
+},
+{
+"t": "Studying the brain",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which lesion technique destroys neuron cell bodies in a region but spares axons merely passing through it?",
+"c": [
+"Surgical aspiration",
+"Muscimol injection (temporary GABA-A inactivation)",
+"Electrolytic lesions",
+"Excitotoxic (chemical) lesions"
+],
+"a": 3,
+"w": [
+"Suction removes all tissue in the area.",
+"Muscimol silences neurons temporarily rather than destroying them.",
+"Electrical current destroys everything near the electrode, including passing axons.",
+"Why it's correct: Khan's 'Lesion studies': excitotoxins (e.g., kainic acid) overstimulate and kill somas while sparing fibers of passage, which makes them cleaner than knife cuts or electrolytic lesions. 6-hydroxydopamine selectively kills catecholamine (dopamine/NE) neurons. Muscimol (a GABA-A agonist) creates TEMPORARY, reversible inactivation."
+],
+"h": [
+"Overexcite the cell bodies.",
+"Fibers of passage survive."
+]
+},
+{
+"t": "Studying the brain",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "A researcher needs millisecond timing of cortical activity during a reaction task. Which method fits best?",
+"c": [
+"CT scan",
+"Structural MRI",
+"PET scan",
+"EEG"
+],
+"a": 3,
+"w": [
+"CT shows structure (X-rays), not function.",
+"Structural MRI shows anatomy, not real-time activity.",
+"PET tracks metabolism over seconds to minutes.",
+"Why it's correct: EEG records summed electrical activity from scalp electrodes with excellent temporal resolution (milliseconds) but poor spatial resolution. fMRI (BOLD signal) and PET have good spatial but slower temporal resolution. CT and structural MRI show anatomy, not activity. Khan notes that scalp methods can't resolve individual neurons."
+],
+"h": [
+"Temporal vs spatial resolution.",
+"Electrodes on the scalp."
+]
+},
+{
+"t": "Endocrine",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "How does endocrine signaling compare with nervous signaling, according to Khan?",
+"c": [
+"Only active during fight-or-flight",
+"Slower to act but longer-lasting",
+"Faster to act and shorter-lasting",
+"Equally fast but more localized"
+],
+"a": 1,
+"w": [
+"Hormones regulate growth, metabolism, reproduction, and more.",
+"Why it's correct: Neural signals act in milliseconds over specific pathways. Hormones travel through the blood, take seconds to hours, and have longer-lasting, more widespread effects. The two systems cooperate to maintain homeostasis (e.g., the hypothalamus controls the pituitary). Most circulating hormone (~99%) is eventually metabolized by the liver or kidney.",
+"That describes the nervous system.",
+"Hormones are slower and more widespread."
+],
+"h": [
+"Blood vs axons.",
+"Duration of effect."
+]
+},
+{
+"t": "Endocrine",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "During the follicular phase, rising estrogen triggers a surge of GnRH and LH that drives still more estrogen until ovulation. This is an example of:",
+"c": [
+"Negative feedback",
+"Homeostatic set-point control",
+"Positive feedback",
+"Paracrine inhibition"
+],
+"a": 2,
+"w": [
+"Negative feedback would suppress, not amplify, the hormone cascade.",
+"Set-point systems resist change; this one amplifies it.",
+"Why it's correct: Positive feedback amplifies a change (estrogen → GnRH/LH → more estrogen → LH surge → ovulation). Most hormones use negative feedback, where the product shuts off its own release (e.g., cortisol inhibits CRH/ACTH). Other positive-feedback examples: oxytocin in labor, blood clotting.",
+"Paracrine signaling acts locally and isn't the defining feature here."
+],
+"h": [
+"Amplifies the change.",
+"Labor and clotting work the same way."
 ]
 },
 {
 "t": "Development",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Freud's _____ psychosexual stage is from age 3 to 6.",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which neonatal reflex correctly matches its description and approximate age of disappearance?",
 "c": [
-"oral",
-"phallic",
-"anal",
-"latent"
+"Moro: arms fling out when startled; fades ~4–6 months",
+"Palmar grasp: startle response; persists until age 5",
+"Babinski: turns head toward cheek touch; fades at 1 month",
+"Rooting: toes fan out when the sole is stroked; persists for life"
 ],
-"a": 1,
+"a": 0,
 "w": [
-"“oral” belongs to a different idea: Freud's oral psychosexual stage is from age 0 to 1.",
-"Correct. Freud's phallic psychosexual stage is from age 3 to 6. 0 → 1: Oral 1 → 3: Anal 3 → 6: Phallic 6 → Puberty: Latent Puberty → Adult: Genital 1) Oral Stage: Birth to 18 months. The focus of pleasure is on the mouth, through activities such as sucking, biting, and chewing. 2) Anal Stage: 18 months to 3 years. The focus of pleasure is on bowel and bladder elimination, and children begin to experience pleasure from controlling these functions. 3) Phallic Stage: 3 to 6 years.…",
-"“anal” belongs to a different idea: Freud's anal psychosexual stage is from age 1 to 3.",
-"“latent” belongs to a different idea: Freud's latent psychosexual stage is from age 6 to puberty."
+"Why it's correct: Khan's 'Neonatal reflexes': Moro (startle; arms extend then retract) disappears ~4–6 months. Rooting (turning toward a cheek touch) and sucking help feeding. Palmar grasp fades ~3–4 months as voluntary grasp develops. Babinski (toes fan out) persists until ~1–2 years. Their absence or persistence helps clinicians detect neurologic problems.",
+"Palmar grasp is grasping a finger and fades ~3–4 months.",
+"That's rooting.",
+"That describes Babinski, which disappears in toddlerhood."
 ],
 "h": [
-"Topic: Development",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Startle reflex.",
+"Gone by about 6 months."
 ]
 },
 {
 "t": "Development",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Freud's _____ psychosexual stage is from puberty through adulthood.",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which sequence of motor milestones is in the correct order?",
 "c": [
-"phallic",
-"latent",
-"genital",
-"oral"
-],
-"a": 2,
-"w": [
-"“phallic” belongs to a different idea: Freud's phallic psychosexual stage is from age 3 to 6.",
-"“latent” belongs to a different idea: Freud's latent psychosexual stage is from age 6 to puberty.",
-"Correct. Freud's genital psychosexual stage is from puberty through adulthood. 0 → 1: Oral 1 → 3: Anal 3 → 6: Phallic 6 → Puberty: Latent Puberty → Adult: Genital 1) Oral Stage: Birth to 18 months. The focus of pleasure is on the mouth, through activities such as sucking, biting, and chewing. 2) Anal Stage: 18 months to 3 years. The focus of pleasure is on bowel and bladder elimination, and children begin to experience pleasure from controlling these functions. 3) Phallic Stage: 3 to 6 years.…",
-"“oral” belongs to a different idea: Freud's oral psychosexual stage is from age 0 to 1."
-],
-"h": [
-"Topic: Development",
-"The answer has 1 word(s) and starts with “G”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The primary auditory cortex is separated by regions that detect different frequencies. This is called _____.",
-"c": [
-"tonotopical mapping",
-"adrenal cortex",
-"cochlea's sound",
-"temporal lobe"
-],
-"a": 0,
-"w": [
-"Correct. The primary auditory cortex is separated by regions that detect different frequencies. This is called tonotopical mapping. .1371_journal.pbio.0030137.g001-L.jpg: Chittka L, Brockmann, CC BY 2.5, via Wikimedia Commons Khan Academy Link",
-"“adrenal cortex” belongs to a different idea: Cortisol is the primary stress hormone and is released by the adrenal cortex.",
-"“cochlea's sound” belongs to a different idea: The primary auditory cortex is part of the temporal lobe and it receives all of the cochlea's sound information.",
-"“temporal lobe” belongs to a different idea: The primary auditory cortex is part of the temporal lobe and it receives all of the cochlea's sound information."
-],
-"h": [
-"Topic: Sensation and Perception",
-"The answer has 2 word(s) and starts with “T”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Sensation and Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The somatosensory cortex receives all _____ input from the body and it is located in the parietal lobe.",
-"c": [
-"cochlea's sound",
-"temporal lobe",
-"somatosensation and spatial processing",
-"somatosensory"
-],
-"a": 3,
-"w": [
-"“cochlea's sound” belongs to a different idea: The primary auditory cortex is part of the temporal lobe and it receives all of the cochlea's sound information.",
-"“temporal lobe” belongs to a different idea: The primary auditory cortex is part of the temporal lobe and it receives all of the cochlea's sound information.",
-"“somatosensation and spatial processing” belongs to a different idea: The parietal lobe is associated with somatosensation and spatial processing.",
-"Correct. The somatosensory cortex receives all somatosensory input from the body and it is located in the parietal lobe. Parietal lobe - somatosensory cortex (touch/pressure/pain), spatial manipulation (orient in 3D) - Sensorimotor Cortex: motor cortex (frontal) + Somatosensory cortex (parietal). Somatosensory cortex - involved in recieving sensory signals from the skin . When using this .com staff (2014). \"Medical gallery of Blausen Medical 2014\". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436., CC BY 3.0,…"
-],
-"h": [
-"Topic: Sensation and Perception",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Biology and Behavior",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: People with brain lesions are often the subjects of research with the goal of establishing the function of the area where their lesion occurred. This is called a _____.",
-"c": [
-"frontal lobe",
-"corpus callosum",
-"tonotopical mapping",
-"lesion study"
-],
-"a": 3,
-"w": [
-"“frontal lobe” belongs to a different idea: The frontal lobe is associated with executive function, impulse control, speech, and motor.",
-"“corpus callosum” belongs to a different idea: Dysfunction or absence of the corpus callosum can result in a condition known as split-brain syndrome, in which each hemisphere of the brain functions independently.",
-"“tonotopical mapping” belongs to a different idea: The primary auditory cortex is separated by regions that detect different frequencies. This is called tonotopical mapping.",
-"Correct. People with brain lesions are often the subjects of research with the goal of establishing the function of the area where their lesion occurred. This is called a lesion study. Case study: Phineas Gage - Metal rod through the skull in a work accident destroyed his left eye and part of his left frontal lobe - Post-accident behavior change resulted in Gage becoming rude, odd, irritable and unpredictable - Damage to frontal lobe likely led to his inability to inhibit emotions and impulses ., CC BY-SA 3.0, via Wikimedia Commons . Thiebaut de Schotten F. Dell'Acqua P. Ratiu A. Leslie H. Howells…"
-],
-"h": [
-"Topic: Biology and Behavior",
-"The answer has 2 word(s) and starts with “L”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Heredity and the Environment",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: A study that looks at the interaction between genetic predisposition and environmental events is looking at _____, not epigenetics.",
-"c": [
-"gene-environment interaction",
-"at one moment in time",
-"prefrontal cortex",
-"lesion study"
-],
-"a": 0,
-"w": [
-"Correct. A study that looks at the interaction between genetic predisposition and environmental events is looking at gene-environment interaction, not epigenetics. Epigenetics would involve methylation. Epigenetics is the mechanism for gene-environment interactions. Example of gene-environment interaction: - NAT2 gene = genetic factor that increases the risk of bladder cancer in smokers - Smoking = environmental factors that increase the risk of bladder cancer - Smokers with NAT2 gene (environmental + genetic interaction) have increased risk of bladder cancer compared to…",
-"“at one moment in time” belongs to a different idea: A cross-sectional study looks at a group of interest at one moment in time.",
-"“prefrontal cortex” belongs to a different idea: Teenagers express poor judgement as a result of an underdeveloped prefrontal cortex.",
-"“lesion study” belongs to a different idea: People with brain lesions are often the subjects of research with the goal of establishing the function of the area where their lesion occurred. This is called a lesion study."
-],
-"h": [
-"Topic: Heredity and the Environment",
-"The answer has 2 word(s) and starts with “G”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Behavior",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The _____ (... theory) states that different situations demand different behavioral approaches.",
-"c": [
-"theory of planned behavior",
-"involuntary twitches of skeletal muscle",
-"situational approach to behavior theory",
-"no adult fixation at all"
-],
-"a": 2,
-"w": [
-"“theory of planned behavior” belongs to a different idea: In the theory of planned behavior, intentions are based on attitudes, subjective norms, and perceived behavioral control.",
-"“involuntary twitches of skeletal muscle” belongs to a different idea: Fasciculations are involuntary twitches of skeletal muscle.",
-"Correct. The situational approach to behavior theory states that different situations demand different behavioral approaches. Situational approach: behavior determined more by situation or environment than personality traits Khan Academy Link",
-"“no adult fixation at all” belongs to a different idea: Fixation at Freud's latent stage leads to no adult fixation at all."
-],
-"h": [
-"Topic: Behavior",
-"The answer has 5 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... disorders) are a group of disorders in which the development of the central nervous system is disturbed",
-"c": [
-"Action potential",
-"Neurodevelopmental disorders",
-"Complex behavior",
-"Orientation behaviors"
+"Crawling → sitting → walking alone → standing alone",
+"Sitting → crawling → standing alone → walking alone",
+"Standing alone → sitting → crawling → walking alone",
+"Walking alone → cruising → crawling → sitting"
 ],
 "a": 1,
 "w": [
-"“Action potential” belongs to a different idea: Action potential is the mechanism by which electrical signals travel through the nervous system.",
-"Correct. Neurodevelopmental disorders are a group of disorders in which the development of the central nervous system is disturbed Neurodevelopmental disorders: neurological disorders with known prenatal cause (genetic or acquired) and inferred abnormal neurodevelopment (although the actual cause may be complex or unknown) Examples: - Intellectual disability - Autism spectrum disorders - ADHD - Williams syndrome - Fetal alcohol syndrome Khan Academy Link",
-"“Complex behavior” belongs to a different idea: Complex behavior is a combination of innate and learned behavior.",
-"“Orientation behaviors” belongs to a different idea: Orientation behaviors are used to regulate spatial positioning in the environment"
+"Sitting comes before crawling, and standing comes before walking.",
+"Why it's correct: Khan: sitting without support ~6 months; crawling ~7–12 months; cruising (walking holding furniture) ~7–13 months; standing alone ~10–14 months; walking alone ~11–15 months. Maturation sets the sequence (identical twins often walk on the same day), while an enriched environment can speed timing.",
+"Sitting is the earliest of these.",
+"This is reversed."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “N”",
-"Re-read the full card in the explanation after answering."
+"Head to toe, trunk before limbs.",
+"Sit by ~6 months."
 ]
 },
 {
-"t": "Behavior",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: A p-value < _____ is considered statistically significant.",
+"t": "Adolescence",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which change in the adolescent brain helps explain greater risk-taking?",
 "c": [
-"14",
-"+40",
-"0.05",
-"11"
+"Myelination stops completely at puberty",
+"Synaptic pruning increases total synapse number",
+"The prefrontal cortex is still maturing",
+"The limbic system shrinks during puberty"
 ],
 "a": 2,
 "w": [
-"“14” belongs to a different idea: Fertilization may occur after ovulation, typically day 14 of the menstrual cycle.",
-"“+40” belongs to a different idea: When the membrane potential is depolarized during an action potential, it reaches a peak of around +40 mV.",
-"Correct. A p-value < 0.05 is considered statistically significant. Below 0.05 = Significant (reject the null hypothesis) Meaning, there is a less than 5% chance that your results are due to random chance (e.i., the null hypothesis is true). .0, via Wikimedia Commons Khan Academy Link",
-"“11” belongs to a different idea: The embryo becomes a fetus at 11 weeks after last menstrual period."
+"Myelination INCREASES through adolescence.",
+"Pruning REDUCES synapses, strengthening the ones that are used.",
+"Why it's correct: Adolescence brings synaptic pruning (eliminating unused connections, which is beneficial) and increased myelination, especially in higher-order areas. The prefrontal cortex (planning, impulse control) matures into the mid-20s, while limbic reward circuits mature earlier. That imbalance contributes to risk-taking, a point Khan ties to debates about sentencing juveniles.",
+"Limbic reward circuits are highly active in adolescence."
 ],
 "h": [
-"Topic: Behavior",
-"The answer has 1 word(s) and starts with “0”",
-"Re-read the full card in the explanation after answering."
+"Brakes vs accelerator.",
+"Last region to mature."
 ]
 },
 {
-"t": "Consciousness",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Dopamine is produced in the _____ (brain region) in the midbrain for use in the mesolimbic system.",
+"t": "Puberty",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which statement about puberty matches Khan's description?",
 "c": [
-"inhibits prolactin release",
-"ventral tegmental area",
-"γ-aminobutyric Acid (GABA)",
-"substantia nigra"
-],
-"a": 1,
-"w": [
-"“inhibits prolactin release” belongs to a different idea: Dopamine produced in the arcuate nucleus inhibits prolactin release.",
-"Correct. Dopamine is produced in the ventral tegmental area in the midbrain for use in the mesolimbic system. .Creative Commons Attribution-Share Alike 3.0 via wikimedia commons",
-"“γ-aminobutyric Acid (GABA)” belongs to a different idea: γ-aminobutyric Acid (GABA) is the primary inhibitory neurotransmitter in the brain.",
-"“substantia nigra” belongs to a different idea: Dopamine produced in the substantia nigra helps control motor planning and purposeful movement."
-],
-"h": [
-"Topic: Consciousness",
-"The answer has 3 word(s) and starts with “V”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Consciousness",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: In the reward pathway, the amygdala controls _____.",
-"c": [
-"brainstem",
-"dopamine",
-"memory",
-"emotion"
+"Menarche typically occurs before age 9",
+"Puberty begins at the same age in all cultures",
+"Boys usually begin about two years earlier than girls",
+"Girls usually begin about two years earlier than boys"
 ],
 "a": 3,
 "w": [
-"“brainstem” belongs to a different idea: The brainstem controls the flow of messages between the brain and the rest of the body, and it also controls basic body functions such as breathing, swallowing, heart rate, blood pressure, consciousness, and wakefulness.",
-"“dopamine” belongs to a different idea: The neurotransmitter associated with the reward pathway is dopamine.",
-"“memory” belongs to a different idea: In the reward pathway, the hippocampus controls memory.",
-"Correct. In the reward pathway, the amygdala controls emotion. ex: I love this cake. I am happy eating this cake. Khan Academy"
+"The average is ~12–13; before 8 is considered precocious.",
+"Timing varies with nutrition, genetics and environment.",
+"This is reversed.",
+"Why it's correct: Puberty typically begins ~age 11 in girls and ~13 in boys; menarche occurs ~12–13 and spermarche ~14. The earlier start is why girls are often taller between ages 11 and 14. Early puberty carries social effects (e.g., early-maturing girls face more risk of depression and teasing)."
 ],
 "h": [
-"Topic: Consciousness",
-"The answer has 1 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
+"Growth spurt timing.",
+"11 vs 13."
 ]
 },
 {
-"t": "Consciousness",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: In the reward pathway, the hippocampus controls _____.",
+"t": "Behavioral genetics",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Passage: using Falconer's formula, H² ≈ 2(r_MZ − r_DZ), what is the estimated heritability of sensation-seeking?",
 "c": [
-"memory",
-"brainstem",
-"emotion",
-"dopamine"
+"≈0.64",
+"≈0.32",
+"≈0.62",
+"≈0.92"
 ],
 "a": 0,
 "w": [
-"Correct. In the reward pathway, the hippocampus controls memory. ex. Where am I right now eating this cake? Who am I with? Let's remember this great time. Khan Academy",
-"“brainstem” belongs to a different idea: The brainstem controls the flow of messages between the brain and the rest of the body, and it also controls basic body functions such as breathing, swallowing, heart rate, blood pressure, consciousness, and wakefulness.",
-"“emotion” belongs to a different idea: In the reward pathway, the amygdala controls emotion.",
-"“dopamine” belongs to a different idea: The neurotransmitter associated with the reward pathway is dopamine."
+"Why it's correct: H² = 2(0.62 − 0.30) = 2(0.32) = 0.64: about 64% of the VARIATION in sensation-seeking in this population is attributable to genetic variation. It does NOT mean 64% of any individual's trait comes from genes. Heritability ranges 0–1.",
+"That is the difference in correlations before doubling.",
+"That is just the MZ correlation.",
+"This adds the two correlations."
 ],
 "h": [
-"Topic: Consciousness",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
+"Double the MZ–DZ difference.",
+"2 × 0.32."
+],
+"p": "K2"
 },
 {
-"t": "Consciousness",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Serotonin is associated with feelings of _____.",
+"t": "Behavioral genetics",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Passage: what does the adoption study suggest?",
 "c": [
-"satiation",
-"right",
-"vision",
-"dopamine"
+"Shared family environment is the main influence",
+"MZ twins share 50% of their genes",
+"The trait has zero heritability",
+"Genes outweigh shared family environment here"
 ],
-"a": 0,
+"a": 3,
 "w": [
-"Correct. Serotonin is associated with feelings of satiation. hence why serotonin goes down in the reward pathway YOU ALWAYS BE WANTING MORE REWARD NEVER SATISFIED",
-"“right” belongs to a different idea: The right cerebral hemisphere is associated with intuition, creativity, and spatial processing.",
-"“vision” belongs to a different idea: The occipital lobe is associated with vision.",
-"“dopamine” belongs to a different idea: The neurotransmitter associated with the reward pathway is dopamine."
+"Resemblance to the adoptive family is near zero.",
+"MZ twins share ~100%; DZ twins share ~50% of segregating genes.",
+"Biological-parent resemblance indicates genetic influence.",
+"Why it's correct: Adopted children resemble their biological parents (r = 0.28), whom they don't live with, much more than their adoptive parents (r = 0.05), with whom they share an environment. This separates genes from rearing environment and supports a genetic contribution. Twin and adoption designs together are stronger than either alone."
 ],
 "h": [
-"Topic: Consciousness",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
+"Who did they live with?",
+"Who shares their genes?"
+],
+"p": "K2"
 },
 {
-"t": "Biology and Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (Brain region) is responsible for problem solving, higher-order functions, executive control, decision making, and how you act in social situations.",
+"t": "Behavioral genetics",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Heritability of athletic ability is measured in a wealthy town and in a very poor town. Khan predicts it will be LOWER in the poor town. Why?",
 "c": [
-"corpus callosum",
-"prefrontal cortex",
-"frontal lobe",
-"reticular formation"
-],
-"a": 1,
-"w": [
-"“corpus callosum” belongs to a different idea: Dysfunction or absence of the corpus callosum can result in a condition known as split-brain syndrome, in which each hemisphere of the brain functions independently.",
-"Correct. The prefrontal cortex is responsible for problem solving, higher-order functions, executive control, decision making, and how you act in social situations. mnemonic: PHEDS problem solving, higher-order, executive, decision making, social . Zahr, Ph.D., and Edith V. Sullivan, Ph.D. Public domain via wikimedia commons",
-"“frontal lobe” belongs to a different idea: The frontal lobe is associated with executive function, impulse control, speech, and motor.",
-"“reticular formation” belongs to a different idea: The reticular formation is a portion of the brain that is located in the central core of the brain stem. Its functions include motor control, sensory control, visceral control, and control of consciousness."
-],
-"h": [
-"Topic: Biology and Behavior",
-"The answer has 2 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Biology and Behavior",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is used to destroy cell bodies but leave passing axons alone during lesion studies.",
-"c": [
-"Cortical cooling",
-"Oxidopamine",
-"Kainic acid",
-"Membrane potential"
+"Heritability is fixed for a trait across all populations and environments",
+"Poverty makes environmental factors irrelevant",
+"Environmental limits create variation that genes can't express",
+"People in poor towns have fewer athletic genes"
 ],
 "a": 2,
 "w": [
-"“Cortical cooling” belongs to a different idea: Cortical cooling will cool down neurons until they stop firing during lesion studies.",
-"“Oxidopamine” belongs to a different idea: Oxidopamine destroys dopamine and norepinephrine neurons to help model parkinson's disease in lesion studies.",
-"Correct. Kainic acid is used to destroy cell bodies but leave passing axons alone during lesion studies.",
-"“Membrane potential” belongs to a different idea: Membrane potential is an electrical potential difference between the inside and outside of a cell."
+"It is population- and environment-specific.",
+"The opposite: environment matters MORE there.",
+"Why it's correct: Heritability is the proportion of trait VARIATION due to genetic variation, and it depends on the environment studied. Where poverty restricts nutrition, coaching and facilities, environmental differences drive much of the variation, so heritability falls toward 0. In a uniform, rich environment, the remaining differences are mostly genetic. The same genes can therefore show different heritability in different settings.",
+"Heritability is about variance proportions, not gene counts."
 ],
 "h": [
-"Topic: Biology and Behavior",
-"The answer has 2 word(s) and starts with “K”",
-"Re-read the full card in the explanation after answering."
+"Proportion of variation.",
+"Uniform environment → genes explain more."
+]
+},
+{
+"t": "Gene–environment",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Phenylketonuria (PKU) is often used to illustrate gene–environment interaction because:",
+"c": [
+"It is caused purely by a high-protein diet with no genetic component",
+"A low-phenylalanine diet prevents the genetic disorder's harm",
+"It is an X-linked dominant disorder",
+"It shows that genes alone determine intelligence"
+],
+"a": 1,
+"w": [
+"PKU is a single-gene (recessive) disorder.",
+"Why it's correct: PKU (~1 in 15,000 US births) is caused by a recessive enzyme defect that can't process phenylalanine; buildup damages the developing brain. Newborn screening plus a low-Phe diet (an environmental change) prevents the intellectual disability, so the outcome depends on both genes AND environment, not either alone.",
+"PKU is autosomal recessive.",
+"Diet changes the outcome dramatically."
+],
+"h": [
+"Genetic defect + dietary fix.",
+"Newborn screening."
+]
+},
+{
+"t": "Innate behavior",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "A woodlouse moves faster and turns more randomly in dry areas, slowing down when it reaches a damp spot. This is an example of:",
+"c": [
+"Kinesis",
+"Operant conditioning",
+"A fixed action pattern",
+"Positive phototaxis"
+],
+"a": 0,
+"w": [
+"Why it's correct: Kinesis = a non-directional change in speed or turning in response to a stimulus (random movement that happens to keep the animal in favorable areas). Taxis = movement directly toward or away from a stimulus (e.g., phototaxis toward light). A fixed action pattern = an innate, stereotyped sequence that runs to completion once triggered (e.g., a goose's egg-rolling).",
+"This is innate, not learned from consequences.",
+"FAPs are stereotyped sequences triggered by a sign stimulus.",
+"Taxis is directional movement toward a stimulus; this movement is random."
+],
+"h": [
+"Random vs directed movement.",
+"Speed changes, not direction."
+]
+},
+{
+"t": "Innate behavior",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Khan describes morning sickness in pregnancy as possibly having 'adaptive value.' What does that mean?",
+"c": [
+"It may have increased survival and reproduction in our ancestors",
+"It is always harmful to mother and fetus, with no evolutionary explanation",
+"It is learned from watching other pregnant women",
+"It increases the variety of foods eaten"
+],
+"a": 0,
+"w": [
+"Why it's correct: A 2004 study proposed that nausea steers pregnant women away from bitter, strong-flavored or novel foods (potential toxins) during the critical first-trimester period of organ formation. Traits that improved offspring survival would be favored by natural selection: that's what 'adaptive value' means. Ethology studies behavior in this functional, evolutionary context.",
+"The hypothesis is precisely that it was beneficial.",
+"This is proposed as innate, not observational learning.",
+"It REDUCES intake of risky foods."
+],
+"h": [
+"Natural selection.",
+"Avoiding toxins early in pregnancy."
+]
+},
+{
+"t": "Genome",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Khan's 'Regulatory genes' video says that the vast majority of the human genome does not code for protein. Which statement is most accurate today?",
+"c": [
+"Non-coding DNA has no function at all",
+"~1–2% of DNA is coding; ~20,000 genes",
+"About 95% of DNA codes directly for protein",
+"Humans have ~100,000 protein-coding genes"
+],
+"a": 1,
+"w": [
+"Much of it regulates when and where genes are expressed.",
+"Why it's correct: The Human Genome Project (completed 2003) showed roughly 20,000 protein-coding genes (Khan's ~30,000 is an older estimate), and that only ~1–2% of the genome is protein-coding. Much non-coding DNA regulates gene expression (promoters, enhancers, regulatory RNAs), which is why 'regulatory genes' matter for behavior.",
+"It's the reverse: most DNA is non-coding.",
+"That was a pre-genome-project guess; ~20,000 is current."
+],
+"h": [
+"Coding DNA is a small fraction.",
+"Updated gene count."
 ]
 },
 {
 "t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Teenagers express _____ judgement as a result of an underdeveloped prefrontal cortex.",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Compared with a sperm cell, the human egg (oocyte) is:",
 "c": [
-"stress",
-"cortisol",
-"cerebrum",
-"poor"
-],
-"a": 3,
-"w": [
-"“stress” belongs to a different idea: Cortisol is the primary stress hormone and is released by the adrenal cortex.",
-"“cortisol” belongs to a different idea: ACTH stimulates the adrenal cortex to produce and release cortisol.",
-"“cerebrum” belongs to a different idea: The cerebral cortex is the outer layer of neural tissue of the cerebrum.",
-"Correct. Teenagers express poor judgement as a result of an underdeveloped prefrontal cortex."
-],
-"h": [
-"Topic: Development",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Development",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Fixation at Freud's latent stage leads to _____.",
-"c": [
-"no adult fixation, meaning person is mentally healthy",
-"orderliness … messiness",
-"no adult fixation at all",
-"homosexuality … exhibitionism"
+"Smaller, with 75–100 mitochondria near a flagellum",
+"Lacking mitochondria entirely",
+"~10,000× more massive, ~100,000+ mitochondria",
+"About the same size, with equal mitochondria counts"
 ],
 "a": 2,
 "w": [
-"“no adult fixation, meaning person is mentally healthy” belongs to a different idea: Fixation at Freud's genital stage leads to no adult fixation, meaning person is mentally healthy.",
-"“orderliness … messiness” belongs to a different idea: Fixation at Freud's anal stage leads to problems with orderliness and messiness.",
-"Correct. Fixation at Freud's latent stage leads to no adult fixation at all.",
-"“homosexuality … exhibitionism” belongs to a different idea: Fixation at Freud's phallic stage leads to homosexuality and exhibitionism."
+"That describes the sperm (and the transcript slip).",
+"Eggs are packed with mitochondria.",
+"Why it's correct: Khan: the egg contains ~100,000–200,000 mitochondria; the sperm carries ~75–100 in its midpiece to power the flagellum. That ratio is one reason mitochondrial DNA is inherited essentially from the mother. Correction: in the Khan transcript the speaker briefly says the EGG had 75–100 mitochondria at the base of the flagellum; that describes the SPERM.",
+"The egg is vastly larger with many more mitochondria."
 ],
 "h": [
-"Topic: Development",
-"The answer has 5 word(s) and starts with “N”",
-"Re-read the full card in the explanation after answering."
+"Maternal mitochondrial inheritance.",
+"Size comparison."
 ]
 },
 {
-"t": "Human Physiological Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: A _____ is any factor that negatively impacts prenatal development.",
+"t": "Temperament",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Longitudinal studies of temperament described by Khan found that behaviorally inhibited toddlers:",
 "c": [
-"teratogen",
-"poor",
-"faster",
-"brain"
+"Almost always become extremely outgoing adults",
+"Have temperaments that are entirely learned",
+"Show no continuity from infancy to adulthood",
+"Are more likely to be shy and withdrawn as adults"
 ],
-"a": 0,
+"a": 3,
 "w": [
-"Correct. A teratogen is any factor that negatively impacts prenatal development. A classic example of a teratogen would be alcohol. Consumption of alcohol during pregnancy can lead to fetal alcohol syndrome, which causes permanent negative effects to the fetus.",
-"“poor” belongs to a different idea: Teenagers express poor judgement as a result of an underdeveloped prefrontal cortex.",
-"“faster” belongs to a different idea: The interruptions in the myelination of myelinated axons are known as Nodes of Ranvier and cause neural transmission to occur faster.",
-"“brain” belongs to a different idea: GABA primarily acts on the brain."
+"Inhibition tends to persist, though not inevitably.",
+"Temperament has a strong biological basis.",
+"Moderate continuity is a key finding.",
+"Why it's correct: Temperament (an innate behavioral style seen in infancy) tends to persist: Kagan's inhibited children were more likely to be cautious and withdrawn later in life. Temperament is partly heritable but shaped by environment (goodness of fit with parenting)."
 ],
 "h": [
-"Topic: Human Physiological Development",
-"The answer has 1 word(s) and starts with “T”",
-"Re-read the full card in the explanation after answering."
+"Persistence of temperament.",
+"Kagan."
 ]
 }
 ]

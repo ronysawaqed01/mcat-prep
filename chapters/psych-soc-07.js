@@ -2,7 +2,8 @@ window.CHAPTER_DATA=window.CHAPTER_DATA||{};
 window.CHAPTER_DATA["psych-soc-07"]={
 "P": {
 "P1": "Patient 1, age 22, has heard voices commenting on his actions for 8 months, believes the TV sends him messages, speaks in disorganized sentences, and shows flat affect and social withdrawal. Patient 2 has had 3 weeks of depressed mood, loss of interest, poor sleep, guilt and trouble concentrating. Patient 3 had a week of little sleep, racing thoughts, grandiosity and reckless spending, and has also had depressive episodes. Patient 4 repeatedly checks that the stove is off, feeling intense anxiety until she does.",
-"P2": "A researcher compares the biomodel, biopsychosocial model and DSM-5 approach to diagnosing a 30-year-old with chronic pain who has no identifiable organic cause but spends hours each day worrying about the pain and visiting doctors."
+"P2": "A researcher compares the biomodel, biopsychosocial model and DSM-5 approach to diagnosing a 30-year-old with chronic pain who has no identifiable organic cause but spends hours each day worrying about the pain and visiting doctors.",
+"K1": "A 21-year-old college student's grades have slipped over the past year; he has withdrawn from friends and seems emotionally flat. For the past 7 months he has heard voices commenting on his actions and believes his roommate is implanting thoughts in his head. His speech jumps between unrelated topics. Brain imaging shows enlarged lateral ventricles."
 },
 "Q": [
 {
@@ -208,7 +209,7 @@ window.CHAPTER_DATA["psych-soc-07"]={
 "q": "Which pairing of personality-disorder cluster is correct?",
 "c": [
 "Cluster A: paranoid, schizoid, schizotypal",
-"Cluster A: dramatic and erratic",
+"Cluster A: the dramatic and erratic disorders",
 "Cluster C: includes antisocial",
 "Cluster A: includes borderline"
 ],
@@ -443,647 +444,446 @@ window.CHAPTER_DATA["psych-soc-07"]={
 "_fixed": 1
 },
 {
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (Disorder) is characterized by thoughts or experiences that seem out of touch with reality, disorganized speech or behavior, and decreased participation in daily activities.",
+"t": "Classification",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which statement about current diagnostic systems is accurate?",
 "c": [
-"Antisocial",
-"Selective mutism",
-"Schizophrenia",
-"Avoidant"
+"ICD-10 is still the newest WHO edition",
+"The DSM is published by the WHO",
+"The DSM-5 has only 11 categories",
+"DSM-5-TR and ICD-11 are current"
+],
+"a": 3,
+"w": [
+"ICD-11 replaced it in 2022.",
+"The DSM is the American Psychiatric Association's.",
+"Khan cites 20 top-level categories for the DSM-5.",
+"Why it's correct: Khan's 2014 videos compare the DSM-5 (20 top-level categories) and ICD-10 (11 categories). Both have since been updated: the DSM-5-TR (2022) and ICD-11 (in effect 2022). The DSM is from the American Psychiatric Association and is used in the US; the ICD is the WHO's international system."
+],
+"h": [
+"APA vs WHO.",
+"Updated in 2022."
+]
+},
+{
+"t": "What counts as a disorder",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "A man who dresses unusually and collects antique spoons, but functions well and isn't distressed, would be classified as:",
+"c": [
+"Having obsessive-compulsive disorder",
+"Having a personality disorder",
+"Not having a mental disorder",
+"Having schizotypal disorder by definition"
 ],
 "a": 2,
 "w": [
-"“Antisocial” belongs to a different idea: Antisocial personality disorder is characterized by a long-term pattern of disregard for, or violation of, the rights of others.",
-"“Selective mutism” belongs to a different idea: Selective mutism is an anxiety disorder characterized by difficulty speaking in social situations but developmentally normal in terms of language and communication.",
-"Correct. Schizophrenia is characterized by thoughts or experiences that seem out of touch with reality, disorganized speech or behavior, and decreased participation in daily activities. .0, via Wikimedia Commons Khan Academy Link",
-"“Avoidant” belongs to a different idea: Avoidant personality disorder is characterized by feelings of extreme social inhibition, inadequacy, and sensitivity to negative criticism and rejection."
+"Collecting isn't OCD without obsessions or compulsions that cause distress.",
+"No distress or impairment is described.",
+"Why it's correct: Khan stresses that being unusual or eccentric is NOT a mental illness. A disorder requires clinically significant disturbance in cognition, emotion or behavior with distress or impairment in functioning. Deviance from norms alone isn't enough.",
+"Eccentricity alone doesn't meet diagnostic criteria."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Distress or dysfunction.",
+"Eccentric ≠ ill."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ symptoms of schizophrenia add something problematic to behavior, cognition or affect. Examples include delusions or hallucinations.",
+"t": "Schizophrenia",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Passage: why does this student meet criteria for schizophrenia rather than a brief psychotic disorder?",
 "c": [
-"Catatonic schizophrenia",
-"II",
-"Negative",
-"Positive"
+"He has enlarged ventricles",
+"He hears voices, which is enough by itself for diagnosis",
+"His symptoms lasted only 2 weeks",
+"Signs of disturbance have lasted at least 6 months"
 ],
 "a": 3,
 "w": [
-"“Catatonic schizophrenia” belongs to a different idea: Catatonic schizophrenia is a subtype of schizophrenia that includes extremes of behavior.",
-"“II” belongs to a different idea: The symptoms of bipolar type II include at least one hypomanic episode that may be preceded or followed by major depressive episodes.",
-"“Negative” belongs to a different idea: Negative symptoms of schizophrenia are the absence of healthy behavior. Examples include disturbances of affect and avolition.",
-"Correct. Positive symptoms of schizophrenia add something problematic to behavior, cognition or affect. Examples include delusions or hallucinations. .0, via Wikimedia Commons Khan Academy Link"
+"Imaging findings aren't diagnostic criteria.",
+"Duration and functional decline are also required.",
+"The symptoms have persisted for ~7 months plus a prodrome.",
+"Why it's correct: Schizophrenia requires ≥2 core symptoms (at least one of delusions, hallucinations or disorganized speech) for at least a month, with continuous signs of disturbance (including the prodrome) for ≥6 months. Brief psychotic disorder lasts <1 month; schizophreniform disorder lasts 1–6 months."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
+"Duration criterion.",
+"Brief < 1 month."
+],
+"p": "K1"
 },
 {
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Persistent depressive disorder is dysthymia for at least _____ that doesn’t meet criteria for major depressive disorder.",
+"t": "Schizophrenia",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Passage: the student's social withdrawal and emotional flatness are:",
 "c": [
-"6 months or more",
-"cyclothymic disorder",
-"munchausen syndrome",
-"2 years"
+"Disorganized symptoms",
+"Negative symptoms",
+"Positive symptoms",
+"Prodromal hallucinations"
 ],
-"a": 3,
+"a": 1,
 "w": [
-"“6 months or more” belongs to a different idea: Generalized anxiety disorder describes a person who has a general state that is tense and uneasy to a degree that influences their life. It also must last for 6 months or more.",
-"“cyclothymic disorder” belongs to a different idea: The symptoms of cyclothymic disorder include at least two years (or one year in children) of many periods of hypomania or depressive symptoms, though less severe than major depression.",
-"“munchausen syndrome” belongs to a different idea: Factitious disorder is also known as munchausen syndrome.",
-"Correct. Persistent depressive disorder is dysthymia for at least 2 years that doesn’t meet criteria for major depressive disorder. PDD is a mild but long-term form of depression - No more than two months symptom free - Unchanged symptoms > 2 years - Late onset (typically in early 20s) - Early onset is associated with greater chronicity and poorer prognosis Khan Academy Link"
+"His jumping speech is disorganized; withdrawal is negative.",
+"Why it's correct: Positive symptoms ADD abnormal experiences: hallucinations, delusions and disorganized speech/behavior (Khan: what we call 'psychosis'). Negative symptoms are LOSSES: flat affect, avolition, alogia, anhedonia and social withdrawal. Cognitive symptoms affect attention and working memory. Antipsychotics treat positive symptoms better than negative ones.",
+"Positive symptoms are added experiences like voices.",
+"Hallucinations are positive symptoms."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “2”",
-"Re-read the full card in the explanation after answering."
-]
+"Absence of normal function.",
+"Flat affect."
+],
+"p": "K1"
 },
 {
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ (... disorder) is a type of depression related to changes in seasons.",
+"t": "Schizophrenia",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Passage: the belief that his roommate implants thoughts and the voices commenting on him are, respectively:",
 "c": [
-"Seasonal affective disorder (SAD)",
-"Persistent depressive disorder",
-"Post-Traumatic Stress Disorder (PTSD)",
-"Dependent personality disorder"
+"A delusion and an auditory hallucination",
+"Disorganized speech and catatonic behavior",
+"A hallucination and a delusion",
+"Two negative symptoms"
 ],
 "a": 0,
 "w": [
-"Correct. Seasonal affective disorder (SAD) is a type of depression related to changes in seasons. Typically the patient is depressed during late fall and winter, and the symptoms usually go away during spring and summer. Khan Academy Link",
-"“Persistent depressive disorder” belongs to a different idea: Persistent depressive disorder is dysthymia for at least 2 years that doesn’t meet criteria for major depressive disorder.",
-"“Post-Traumatic Stress Disorder (PTSD)” belongs to a different idea: Post-Traumatic Stress Disorder (PTSD) is when a person has lingering memories and nightmares about a traumatic past event that it impacts their daily life.",
-"“Dependent personality disorder” belongs to a different idea: Dependent personality disorder is an anxious personality disorder characterized by an inability to be alone."
+"Why it's correct: Delusions are fixed false BELIEFS (here, thought insertion, a delusion of control). Hallucinations are false PERCEPTIONS (auditory is most common in schizophrenia). His topic-jumping speech is disorganized speech (loose associations).",
+"Neither describes a belief or a perception.",
+"These are reversed: beliefs vs perceptions.",
+"Both are positive symptoms."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 4 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
+"Belief vs perception.",
+"Thought insertion."
+],
+"p": "K1"
 },
 {
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... disorder) causes extreme mood swings that include emotional highs (mania or hypomania) and lows (depression).",
+"t": "Schizophrenia",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which biological finding is associated with schizophrenia?",
 "c": [
-"Affective flattening",
-"Borderline personality disorder",
-"Bipolar disorder",
-"Factitious disorder"
+"Loss of substantia nigra dopamine neurons",
+"Amyloid plaques and neurofibrillary tangles",
+"Enlarged ventricles and excess dopamine activity",
+"Shrunken ventricles and low dopamine"
 ],
 "a": 2,
 "w": [
-"“Affective flattening” belongs to a different idea: Affective flattening is a symptom common in schizophrenia that is the reduction in the range and intensity of emotional expression.",
-"“Borderline personality disorder” belongs to a different idea: Borderline personality disorder is a personality disorder that typically includes the following symptoms: inappropriate or extreme emotional reactions, highly impulsive behaviors, and a history of unstable relationships.",
-"Correct. Bipolar disorder causes extreme mood swings that include emotional highs (mania or hypomania) and lows (depression). Bipolar I involves maniac episodes where as bipolar II consists of hypomaniac episodes The Highs (Manic Symptoms)The Lows (Depressive Symptoms)EuphoriaSadnessIrritabilityHopelessnessIncreased energyFatigueRacing thoughtsDifficulty concentratingGrandiosityLow self-esteemDecreased need for sleepInsomniaImpulsivityLack of interestIncreased goal-directed activityLoss of pleasureEngaging in risky behaviorsAppetite…",
-"“Factitious disorder” belongs to a different idea: Factitious disorder is a mental disorder in which a person acts as if he or she has a physical or mental illness when, in fact, he or she has consciously created the symptoms"
+"That's Parkinson's disease.",
+"Those are Alzheimer's findings.",
+"Why it's correct: Findings include enlarged ventricles and reduced cortical/hippocampal volume, excess dopamine in mesolimbic pathways (the dopamine hypothesis, since antipsychotics block D2 receptors), and glutamate (NMDA) dysfunction. Prevalence ~0.7–1%; onset typically 16–30, earlier in men. Khan notes causes are still poorly understood.",
+"Ventricles are ENLARGED, and dopamine activity is excessive."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “B”",
-"Re-read the full card in the explanation after answering."
+"Dopamine hypothesis.",
+"Ventricles."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The symptoms of _____ (... disorder) include at least two years (or one year in children) of many periods of hypomania or depressive symptoms, though less severe than major depression.",
+"t": "Depression",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which statement about the epidemiology of major depressive disorder matches Khan's figures?",
 "c": [
-"biomedical approach",
-"cyclothymic disorder",
-"manic episode",
-"2 years"
-],
-"a": 1,
-"w": [
-"“biomedical approach” belongs to a different idea: The biomedical approach to psychological disorders focuses on physical causes and symptoms.",
-"Correct. The symptoms of cyclothymic disorder include at least two years (or one year in children) of many periods of hypomania or depressive symptoms, though less severe than major depression. .0, via Wikimedia Commons YouTube Link",
-"“manic episode” belongs to a different idea: A manic episode is a period of abnormally elevated mood and increased energy that lasts at least 7 days and can be severe enough to cause impairment in functioning.",
-"“2 years” belongs to a different idea: Persistent depressive disorder is dysthymia for at least 2 years that doesn’t meet criteria for major depressive disorder."
-],
-"h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... disorders) are disorders that involve uneasiness, fear or worry.",
-"c": [
-"Elimination disorders",
-"Personality disorders",
-"Dissociative disorders",
-"Anxiety disorders"
+"Men are about twice as likely as women",
+"It requires symptoms for at least 6 months",
+"Lifetime risk is under 1% for both sexes",
+"Women ~22% vs men ~13% lifetime"
 ],
 "a": 3,
 "w": [
-"“Elimination disorders” belongs to a different idea: Elimination disorders are disorders that concern the elimination of urine or feces from the body at inappropriate times or places.",
-"“Personality disorders” belongs to a different idea: Personality disorders are a group of disorders in which you have a rigid and unhealthy pattern of thinking, functioning and behaving.",
-"“Dissociative disorders” belongs to a different idea: Dissociative disorders are disorders that involve experiencing a disconnection and lack of continuity between thoughts, memories, surroundings, actions, and identity.",
-"Correct. Anxiety disorders are disorders that involve uneasiness, fear or worry. Generalized anxiety disorder Phobias Social anxiety disorder Agoraphobia Panic disorder Post traumatic stress disorder (PTSD) Obsessive compulsive disorder (OCD) Khan Academy Link"
+"Women have roughly twice the rate.",
+"MDD requires ≥2 weeks; persistent depressive disorder requires 2 years.",
+"Depression is far more common than that.",
+"Why it's correct: Khan cites lifetime rates of ~13% for men and ~22% for women worldwide, and up to ~31% of college students reporting depressive episodes. MDD requires ≥5 symptoms (including depressed mood or anhedonia) nearly every day for ≥2 weeks."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
+"Sex difference.",
+"Two-week criterion."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... disorders) are disorders that involve experiencing a disconnection and lack of continuity between thoughts, memories, surroundings, actions, and identity.",
+"t": "Depression",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Studies of the serotonin transporter gene 5-HTTLPR suggest that carriers of the short allele:",
 "c": [
-"Elimination disorders",
-"Personality disorders",
-"Dissociative disorders",
-"Anxiety disorders"
+"Always develop depression regardless of their environment",
+"Have bipolar disorder instead",
+"Are more likely to become depressed after stressful life events",
+"Are protected against depression"
 ],
 "a": 2,
 "w": [
-"“Elimination disorders” belongs to a different idea: Elimination disorders are disorders that concern the elimination of urine or feces from the body at inappropriate times or places.",
-"“Personality disorders” belongs to a different idea: Personality disorders are a group of disorders in which you have a rigid and unhealthy pattern of thinking, functioning and behaving.",
-"Correct. Dissociative disorders are disorders that involve experiencing a disconnection and lack of continuity between thoughts, memories, surroundings, actions, and identity. .0, via Wikimedia Commons YouTube Link",
-"“Anxiety disorders” belongs to a different idea: Anxiety disorders are disorders that involve uneasiness, fear or worry."
+"The effect depends on stress exposure.",
+"The finding concerned depression.",
+"Why it's correct: This is a gene × environment interaction (diathesis-stress): the short 5-HTTLPR allele raised depression risk mainly in people exposed to stress (Caspi et al., 2003, though later replications were mixed). Khan also notes that HPA/cortisol, monoamine and neuroplasticity abnormalities may be causes or effects.",
+"The short allele was linked to INCREASED vulnerability."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
+"Gene × stress.",
+"Diathesis-stress."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: A person with dissociative amnesia can’t recall _____ due to psychological trauma or stress.",
+"t": "Depression",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "A depressed student believes a friend didn't text back because 'I'm unlikable and always will be, and nobody ever likes me.' This attributional style is:",
 "c": [
-"psychodynamic approach",
-"past experiences",
-"multiple personalities",
-"biopsychosocial approach"
+"External, stable and global",
+"Internal, stable and global",
+"External, unstable and specific",
+"Internal, unstable and specific"
 ],
 "a": 1,
 "w": [
-"“psychodynamic approach” belongs to a different idea: The psychodynamic approach to psychological disorders states that human functioning is based upon the interaction of drives and forces within the person, particularly the unconscious.",
-"Correct. A person with dissociative amnesia can’t recall past experiences due to psychological trauma or stress. .0, via traumadissociation.com YouTube Link",
-"“multiple personalities” belongs to a different idea: Dissociative identity disorder is characterized by experiencing multiple personalities.",
-"“biopsychosocial approach” belongs to a different idea: The biopsychosocial approach to psychological disorders considers relative contributions of biological, psychological, and social components."
+"She blames herself, which is internal.",
+"Why it's correct: Seligman's attributional theory of depression: explaining bad events as internal ('my fault'), stable ('always') and global ('in everything') predicts depression and learned helplessness. Beck's cognitive triad (negative views of self, world, future) is related. Khan notes it's hard to know whether this style causes depression or results from it.",
+"That's the optimistic style.",
+"'Always' and 'nobody ever' are stable and global."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"My fault, forever, everywhere.",
+"Learned helplessness."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Someone with _____ disorder experiences a feeling of detachment from the mind and body or the environment.",
+"t": "Bipolar",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which feature distinguishes bipolar I from bipolar II disorder?",
 "c": [
-"depersonalization / derealization",
-"past experiences",
-"dissociative amnesia",
-"somatic symptom disorder"
+"Bipolar I requires full mania",
+"Both require psychotic features",
+"Bipolar II requires full mania",
+"Bipolar I never includes depression"
 ],
 "a": 0,
 "w": [
-"Correct. Someone with depersonalization / derealization disorder experiences a feeling of detachment from the mind and body or the environment. YouTube Link",
-"“past experiences” belongs to a different idea: A person with dissociative amnesia can’t recall past experiences due to psychological trauma or stress.",
-"“dissociative amnesia” belongs to a different idea: A person with dissociative amnesia can’t recall past experiences due to psychological trauma or stress.",
-"“somatic symptom disorder” belongs to a different idea: A patient with persistent physical symptoms associated with significant psychological distress, that cannot be fully explained by another medical condition, is likely suffering from somatic symptom disorder."
+"Why it's correct: Bipolar I: at least one manic episode (≥1 week or any hospitalization, with severe impairment such as impulsive spending or risky ventures; Khan) and depressive episodes are common. Bipolar II: hypomania (milder, ≥4 days, no severe impairment) plus at least one major depressive episode. Cyclothymia: chronic subthreshold mood swings.",
+"Psychosis can occur but isn't required.",
+"Bipolar II involves HYPOmania, not full mania.",
+"Depressive episodes are common in bipolar I."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 3 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
+"Mania vs hypomania.",
+"Severity."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: A patient with persistent physical symptoms associated with significant psychological distress, that cannot be fully explained by another medical condition, is likely suffering from _____.",
+"t": "Anxiety",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which statement about generalized anxiety disorder matches Khan's description?",
 "c": [
-"biomedical approach",
-"somatic symptom disorder",
-"physical causes and symptoms",
-"Illness anxiety disorder"
+"Roughly two-thirds of patients are female",
+"It always has one specific trigger",
+"It occurs mainly in men",
+"It requires recurrent unexpected panic attacks"
 ],
-"a": 1,
+"a": 0,
 "w": [
-"“biomedical approach” belongs to a different idea: The biomedical approach to psychological disorders focuses on physical causes and symptoms.",
-"Correct. A patient with persistent physical symptoms associated with significant psychological distress, that cannot be fully explained by another medical condition, is likely suffering from somatic symptom disorder. Somatic means related to the body, usually refers to physical symptoms (e.g. heartburn, fatigue, headaches, pain) These patients typically have: - Multiple physical symptoms that cause significant distress - A history of extensive diagnostic testing and medical procedures that do not reveal any problems - A preoccupation with their symptoms and health concerns for ≥ 6 months Khan Academy Link",
-"“physical causes and symptoms” belongs to a different idea: The biomedical approach to psychological disorders focuses on physical causes and symptoms.",
-"“Illness anxiety disorder” belongs to a different idea: Illness anxiety disorder is an obsession with the idea of having a serious but undiagnosed medical condition."
+"Why it's correct: GAD involves excessive, hard-to-control worry about many things for ≥6 months, with restlessness, fatigue and muscle tension. Patients often can't identify a specific cause. About 2/3 of those affected are female. Panic disorder involves recurrent unexpected panic attacks; phobias involve specific fears (social phobia: fear of scrutiny).",
+"GAD worry is broad and often hard to pin down.",
+"Women are affected about twice as often.",
+"That's panic disorder."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 3 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Diffuse worry.",
+"≥6 months."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ (... disorder) is an obsession with the idea of having a serious but undiagnosed medical condition.",
+"t": "OCD",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which treatment does Khan's OCD article describe as producing the largest symptom reduction?",
 "c": [
-"Body dysmorphic disorder",
-"somatic symptom disorder",
-"Dependent personality disorder",
-"Illness anxiety disorder"
+"Electroconvulsive therapy (60–80%)",
+"Benzodiazepines alone (90%)",
+"Psychoanalysis (80%)",
+"CBT with ERP (60–80%)"
 ],
 "a": 3,
 "w": [
-"“Body dysmorphic disorder” belongs to a different idea: Body dysmorphic disorder is characterized by having an unrealistic negative evaluation of one’s appearance.",
-"“somatic symptom disorder” belongs to a different idea: A patient with persistent physical symptoms associated with significant psychological distress, that cannot be fully explained by another medical condition, is likely suffering from somatic symptom disorder.",
-"“Dependent personality disorder” belongs to a different idea: Dependent personality disorder is an anxious personality disorder characterized by an inability to be alone.",
-"Correct. Illness anxiety disorder is an obsession with the idea of having a serious but undiagnosed medical condition. Sometimes called hypochondriasis - Preoccupation with illness is > 6 months - Symptoms cannot be explained by another mental disorder YouTube Link"
+"ECT is used for severe depression, not OCD.",
+"Benzos aren't first-line for OCD.",
+"Psychoanalysis isn't an evidence-based OCD treatment.",
+"Why it's correct: Khan: CBT (especially ERP) produces ~60–80% symptom reduction; antidepressants (SSRIs) ~40–60%. About 25% of cases begin before age 18, and lifetime prevalence is ~2–3%. Stopping medication abruptly is risky: ~20% may stop responding to drugs that once worked. OCD is now classified separately from anxiety disorders in the DSM-5."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 3 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
+"Exposure + response prevention.",
+"Higher than SSRIs alone."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ (... disorder) involves unexplained symptoms resulting in the loss of body function.",
+"t": "PTSD",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which statement about PTSD is accurate?",
 "c": [
-"Klüver–Bucy syndrome",
-"Factitious disorder",
+"Symptoms must resolve within one month",
+"Most trauma survivors develop PTSD",
+"Lifetime prevalence is ~8%, higher in women than men",
+"Men have about twice the lifetime prevalence of women"
+],
+"a": 2,
+"w": [
+"Symptoms lasting under a month suggest acute stress disorder.",
+"Most people exposed to trauma do NOT develop PTSD.",
+"Why it's correct: Khan cites ~8% lifetime prevalence (~10% of women, ~4% of men). Women's PTSD more often follows sexual assault; men's more often follows combat. Symptoms (intrusions, avoidance, negative mood/cognition, hyperarousal) last >1 month. Corrections to Khan's article: the '30% of all veterans' figure and '50–70% of disaster survivors' overstate typical rates. ~30% is Vietnam-era LIFETIME, and most disaster studies find ~10–30%.",
+"Women have roughly twice the rate."
+],
+"h": [
+"~8% lifetime.",
+"Sex difference."
+]
+},
+{
+"t": "Somatic disorders",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "A woman suddenly loses vision after witnessing a violent crime; exams find no neurological cause. Which disorder fits best?",
+"c": [
+"Somatic symptom disorder",
 "Conversion disorder",
-"Social anxiety"
-],
-"a": 2,
-"w": [
-"“Klüver–Bucy syndrome” belongs to a different idea: Klüver–Bucy syndrome is a syndrome resulting from bilateral lesions of the medial temporal lobe.",
-"“Factitious disorder” belongs to a different idea: Factitious disorder is a mental disorder in which a person acts as if he or she has a physical or mental illness when, in fact, he or she has consciously created the symptoms",
-"Correct. Conversion disorder involves unexplained symptoms resulting in the loss of body function. Starts as a mental or emotional crisis and manifests as neurological symptoms - Symptoms are genuine and not intentionally faked. - Symptoms affect voluntary motor or sensory functions, resembling another medical condition - Psychological factors attributed due to preceding conflicts or stressors - Symptoms or deficits are not intentionally produced, not caused by substances, and extend beyond pain or sexual issues…",
-"“Social anxiety” belongs to a different idea: Social anxiety disorder involves irrational anxiety/fear from everyday interactions."
-],
-"h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (... approach) to psychological disorders focuses on physical causes and symptoms.",
-"c": [
-"biomedical approach",
-"how environmental factors affect observable behavior",
-"biopsychosocial approach",
-"behaviorist approach"
-],
-"a": 0,
-"w": [
-"Correct. The biomedical approach to psychological disorders focuses on physical causes and symptoms. How the biological processes impact psychological issues Khan Academy Link",
-"“how environmental factors affect observable behavior” belongs to a different idea: The behaviorist approach to psychological disorders focuses on how environmental factors affect observable behavior.",
-"“biopsychosocial approach” belongs to a different idea: The biopsychosocial approach to psychological disorders considers relative contributions of biological, psychological, and social components.",
-"“behaviorist approach” belongs to a different idea: The behaviorist approach to psychological disorders focuses on how environmental factors affect observable behavior."
-],
-"h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “B”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The Diagnostic and Statistical Manual of Mental Disorders, 5th edition (DSM-5) categorizes mental disorders based on _____.",
-"c": [
-"depression",
-"psychodynamic approach",
-"symptoms",
-"behaviorist approach"
-],
-"a": 2,
-"w": [
-"“depression” belongs to a different idea: The #1 reason individuals reach out for mental health services is depression.",
-"“psychodynamic approach” belongs to a different idea: The psychodynamic approach to psychological disorders states that human functioning is based upon the interaction of drives and forces within the person, particularly the unconscious.",
-"Correct. The Diagnostic and Statistical Manual of Mental Disorders, 5th edition (DSM-5) categorizes mental disorders based on symptoms. Khan Academy Link",
-"“behaviorist approach” belongs to a different idea: The behaviorist approach to psychological disorders focuses on how environmental factors affect observable behavior."
-],
-"h": [
-"Topic: Disorders",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Biological factors related to _____ include: High cortisol - glucocorticoids Low norepinephrine - catecholamine Low serotonin - mood, sleep, eating, and digestion Low dopamine - motivation, arousal, executive functions, motor control, etc.",
-"c": [
-"Parkinson’s disease",
-"bipolar disorders",
-"schizophrenia",
-"depression"
-],
-"a": 3,
-"w": [
-"“Parkinson’s disease” belongs to a different idea: Biological factors related to Parkinson’s disease include: BradykinesiaResting tremor Pill-rolling tremor Masklike facies Cogwheel rigidity Shuffling gait Low dopamine",
-"“bipolar disorders” belongs to a different idea: Biological factors for bipolar disorders include: High norepinephrine Abnormal serotonin Family history",
-"“schizophrenia” belongs to a different idea: High dopamine is associated with schizophrenia.",
-"Correct. Biological factors related to depression include: High cortisol - glucocorticoids Low norepinephrine - catecholamine Low serotonin - mood, sleep, eating, and digestion Low dopamine - motivation, arousal, executive functions, motor control, etc. .0, via Wikimedia Commons Khan Academy Link"
-],
-"h": [
-"Topic: Disorders",
-"The answer has 1 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: Biological factors for _____ (disorder) include: High norepinephrine Abnormal serotonin Family history",
-"c": [
-"depression",
-"bipolar disorders",
-"munchausen syndrome",
-"cyclothymic disorder"
+"Illness anxiety disorder",
+"Malingering"
 ],
 "a": 1,
 "w": [
-"“depression” belongs to a different idea: Biological factors related to depression include: High cortisol - glucocorticoids Low norepinephrine - catecholamine Low serotonin - mood, sleep, eating, and digestion Low dopamine - motivation, arousal, executive functions, motor control, etc.",
-"Correct. Biological factors for bipolar disorders include: High norepinephrine Abnormal serotonin Family history The neurotransmitters norepinephrine, dopamine and serotonin have been linked to mania - People with mania have significantly higher levels of norepinephrine and epinephrine than normal individuals Khan Academy Link",
-"“munchausen syndrome” belongs to a different idea: Factitious disorder is also known as munchausen syndrome.",
-"“cyclothymic disorder” belongs to a different idea: The symptoms of cyclothymic disorder include at least two years (or one year in children) of many periods of hypomania or depressive symptoms, though less severe than major depression."
+"SSD centers on excessive distress about symptoms, not a sudden neurological deficit.",
+"Why it's correct: Conversion disorder: neurological symptoms (blindness, paralysis, seizures) inconsistent with medical findings, often after stress. Somatic symptom disorder: excessive thoughts, feelings and behaviors about real or perceived physical symptoms. Illness anxiety disorder: preoccupation with having an illness despite few symptoms.",
+"That's fear of having an illness with few actual symptoms.",
+"Malingering is intentional faking for external gain."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “B”",
-"Re-read the full card in the explanation after answering."
+"Neurological symptom.",
+"No organic cause."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ symptoms of schizophrenia are the absence of healthy behavior. Examples include disturbances of affect and avolition.",
+"t": "Personality disorders",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "A patient shows a pervasive, long-standing distrust and suspicion of others' motives. Which personality disorder and cluster fit?",
 "c": [
-"Negative",
-"add",
-"Catatonic schizophrenia",
-"Positive"
+"Paranoid personality disorder, Cluster A",
+"Antisocial personality disorder, Cluster A",
+"Borderline personality disorder, Cluster B",
+"Avoidant personality disorder, Cluster C"
 ],
 "a": 0,
 "w": [
-"Correct. Negative symptoms of schizophrenia are the absence of healthy behavior. Examples include disturbances of affect and avolition. “Avolition” is a term used to describe the lack of motivation or ability to do tasks or activities that have an end goal, such as paying bills or attending a school function. Avolition occurs most commonly in schizophrenia, depression, and bipolar disorder. .0, via Wikimedia Commons",
-"“add” belongs to a different idea: Positive symptoms of schizophrenia add something problematic to behavior, cognition or affect. Examples include delusions or hallucinations.",
-"“Catatonic schizophrenia” belongs to a different idea: Catatonic schizophrenia is a subtype of schizophrenia that includes extremes of behavior.",
-"“Positive” belongs to a different idea: Positive symptoms of schizophrenia add something problematic to behavior, cognition or affect. Examples include delusions or hallucinations."
+"Why it's correct: Cluster A (odd/eccentric): paranoid, schizoid, schizotypal. Cluster B (dramatic/erratic): antisocial, borderline, histrionic, narcissistic. Cluster C (anxious/fearful): avoidant, dependent, obsessive-compulsive. Khan notes 10 PDs and that a patient can meet criteria for more than one.",
+"Antisocial is Cluster B.",
+"Borderline involves unstable relationships, identity and affect.",
+"Avoidant involves social inhibition from fear of rejection."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 1 word(s) and starts with “N”",
-"Re-read the full card in the explanation after answering."
+"Odd/eccentric cluster.",
+"Distrust."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is a counseling method that helps people resolve ambivalent feelings and insecurities to find the internal motivation they need to change their behavior.",
+"t": "Personality disorders",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "How does obsessive-compulsive PERSONALITY disorder differ from OCD?",
 "c": [
-"Paranoid personality",
-"Motivational interviewing",
-"Narcissistic personality disorder",
-"Catatonic schizophrenia"
-],
-"a": 1,
-"w": [
-"“Paranoid personality” belongs to a different idea: Paranoid personality disorder includes individuals with profound distrust and suspicion of other people.",
-"Correct. Motivational interviewing is a counseling method that helps people resolve ambivalent feelings and insecurities to find the internal motivation they need to change their behavior. Khan Academy Link",
-"“Narcissistic personality disorder” belongs to a different idea: Narcissistic personality disorder is a personality disorder with a long-term pattern of abnormal behavior characterized by exaggerated feelings of self-importance, excessive need for admiration, and a lack of empathy.",
-"“Catatonic schizophrenia” belongs to a different idea: Catatonic schizophrenia is a subtype of schizophrenia that includes extremes of behavior."
-],
-"h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ (... disorders) are recurrent, intense, sexually arousing fantasies, urges, or behaviors that are distressing or disabling and that involve inanimate objects, children or nonconsenting adults, or suffering or humiliation of oneself or the partner with the potential to cause harm.",
-"c": [
-"Dissociative disorders",
-"Panic disorders",
-"Anxiety disorders",
-"Paraphilic disorders"
-],
-"a": 3,
-"w": [
-"“Dissociative disorders” belongs to a different idea: Dissociative disorders are disorders that involve experiencing a disconnection and lack of continuity between thoughts, memories, surroundings, actions, and identity.",
-"“Panic disorders” belongs to a different idea: Panic disorders are when an individual has sudden bursts of sheer panic and intense fear that are typically in response to situations that don't warrant that level of stress.",
-"“Anxiety disorders” belongs to a different idea: Anxiety disorders are disorders that involve uneasiness, fear or worry.",
-"Correct. Paraphilic disorders are recurrent, intense, sexually arousing fantasies, urges, or behaviors that are distressing or disabling and that involve inanimate objects, children or nonconsenting adults, or suffering or humiliation of oneself or the partner with the potential to cause harm. Paraphilic disorders: sexual disorders lasting at least 6 months. - Per DSM V: Paraphilia must cause distress/impairment/harm or risk of harm/distress for others to be considered a paraphilic disorder. - Person has either acted on or is severely distressed by recurrent urges or fantasies involving nonhuman objects, nonconsenting individuals, real or simulated suffering or humiliation. Khan Academy Link"
-],
-"h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: In medicine, a _____ is an early sign or symptom, which often indicate the onset of a disease before more diagnostically specific signs and symptoms develop",
-"c": [
-"add",
-"cyclothymic disorder",
-"prodrome",
-"depression"
+"They are identical diagnoses with the same criteria",
+"OCD is a personality disorder in Cluster A",
+"OCPD: trait perfectionism; OCD: intrusive obsessions",
+"OCPD always involves hand-washing rituals"
 ],
 "a": 2,
 "w": [
-"“add” belongs to a different idea: Positive symptoms of schizophrenia add something problematic to behavior, cognition or affect. Examples include delusions or hallucinations.",
-"“cyclothymic disorder” belongs to a different idea: The symptoms of cyclothymic disorder include at least two years (or one year in children) of many periods of hypomania or depressive symptoms, though less severe than major depression.",
-"Correct. In medicine, a prodrome is an early sign or symptom, which often indicate the onset of a disease before more diagnostically specific signs and symptoms develop Example: schizophrenia prodromal symptoms include various mood changes such as anxiety, depression, mood swings, sleep disturbances, irritability, anger, and suicidal ideas . “15.1 Characteristics of Infectious Disease.” Microbiology, OpenStax, 2016. CC BY 4.0 Khan Academy Link",
-"“depression” belongs to a different idea: The #1 reason individuals reach out for mental health services is depression."
+"They are distinct conditions.",
+"OCD isn't a personality disorder.",
+"Why it's correct: OCPD (Cluster C): a lifelong pattern of orderliness, perfectionism and control, usually ego-syntonic (the person thinks it's correct). OCD: intrusive, unwanted obsessions and compulsions, usually ego-dystonic (recognized as excessive) and distressing.",
+"Rituals are typical of OCD, not OCPD."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Ego-syntonic vs ego-dystonic.",
+"Perfectionism vs intrusive thoughts."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ personality disorder is characterized by feelings of extreme social inhibition, inadequacy, and sensitivity to negative criticism and rejection.",
+"t": "Neurocognitive",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Delirium differs from dementia in that delirium is:",
 "c": [
-"Avoidant",
-"Antisocial",
-"Dependent personality disorder",
-"Narcissistic personality disorder"
-],
-"a": 0,
-"w": [
-"Correct. Avoidant personality disorder is characterized by feelings of extreme social inhibition, inadequacy, and sensitivity to negative criticism and rejection. Avoidant Personality Disorder: - Hypersensitivity to rejection/criticism resulting in avoidance of activities with significant interpersonal contact - Avoids getting involved with people unless they are sure that they will be liked - Restraint within intimate relationships due to fear of being ridiculed or shamed - Preoccupied with being rejected or criticized in normal social situations - Feelings of inadequacy -…",
-"“Antisocial” belongs to a different idea: Antisocial personality disorder is characterized by a long-term pattern of disregard for, or violation of, the rights of others.",
-"“Dependent personality disorder” belongs to a different idea: Dependent personality disorder is an anxious personality disorder characterized by an inability to be alone.",
-"“Narcissistic personality disorder” belongs to a different idea: Narcissistic personality disorder is a personality disorder with a long-term pattern of abnormal behavior characterized by exaggerated feelings of self-importance, excessive need for admiration, and a lack of empathy."
-],
-"h": [
-"Topic: Disorders",
-"The answer has 1 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is reversible episodes of cognitive/higher brain problems caused by drugs or blood abnormalities.",
-"c": [
-"Neurocognitive disorders",
-"Delirium",
-"Hypomania",
-"II"
+"Always caused by Alzheimer's disease",
+"Acute, fluctuating and often reversible",
+"Gradual and permanent",
+"Only seen in children"
 ],
 "a": 1,
 "w": [
-"“Neurocognitive disorders” belongs to a different idea: Neurocognitive disorders are an acquired cognitive decline in one or more cognitive domains",
-"Correct. Delirium is reversible episodes of cognitive/higher brain problems caused by drugs or blood abnormalities.",
-"“Hypomania” belongs to a different idea: Hypomania is a mild form of mania and is associated with times of high productivity and energy.",
-"“II” belongs to a different idea: The symptoms of bipolar type II include at least one hypomanic episode that may be preceded or followed by major depressive episodes."
+"Alzheimer's causes dementia, not delirium.",
+"Why it's correct: Khan: delirium is a reversible episode of disturbed cognition and attention caused by drugs, metabolic abnormalities or infections; its onset is acute and it fluctuates. Dementia (e.g., Alzheimer's, vascular dementia) is a gradual, progressive and usually irreversible decline.",
+"That describes dementia.",
+"Delirium is common in hospitalized older adults."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 1 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
+"Sudden onset.",
+"Treat the cause."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ disorder involves irrational anxiety/fear from everyday interactions.",
+"t": "Parkinson's",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which features and cause characterize Parkinson's disease?",
 "c": [
-"Anxiety disorders",
-"Conversion disorder",
-"Selective mutism",
-"Social anxiety"
+"Paralysis from motor cortex strokes",
+"Hallucinations from excess mesolimbic dopamine",
+"Memory loss from acetylcholine-neuron loss",
+"Tremor and rigidity from nigral DA loss"
 ],
 "a": 3,
 "w": [
-"“Anxiety disorders” belongs to a different idea: Anxiety disorders are disorders that involve uneasiness, fear or worry.",
-"“Conversion disorder” belongs to a different idea: Conversion disorder involves unexplained symptoms resulting in the loss of body function.",
-"“Selective mutism” belongs to a different idea: Selective mutism is an anxiety disorder characterized by difficulty speaking in social situations but developmentally normal in terms of language and communication.",
-"Correct. Social anxiety disorder involves irrational anxiety/fear from everyday interactions."
+"That's stroke, not Parkinson's.",
+"That's linked to schizophrenia.",
+"That describes Alzheimer's disease.",
+"Why it's correct: Parkinson's results from degeneration of dopaminergic neurons in the substantia nigra ('black substance') projecting to the striatum. Signs: resting tremor, rigidity, bradykinesia, gait problems and falls. Some cases are familial; rural living/pesticide exposure may be risk factors (Khan). Treatment: L-DOPA."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Black substance.",
+"L-DOPA."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is an anxiety disorder characterized by difficulty speaking in social situations but developmentally normal in terms of language and communication.",
+"t": "Substance use",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which pair of terms is correctly defined?",
 "c": [
-"Selective mutism",
-"Social phobias",
-"Social anxiety",
-"Dependent personality disorder"
+"Tolerance: needing more drug for the same effect",
+"Intoxication: symptoms that appear when the drug is stopped",
+"Tolerance: increased sensitivity to a small dose",
+"Withdrawal: the drug's acute pleasurable effects"
 ],
 "a": 0,
 "w": [
-"Correct. Selective mutism is an anxiety disorder characterized by difficulty speaking in social situations but developmentally normal in terms of language and communication.",
-"“Social phobias” belongs to a different idea: Social phobias are fears of different social situations that are not easy to avoid and are associated with people avoiding places where they may be judged or embarrassed.",
-"“Social anxiety” belongs to a different idea: Social anxiety disorder involves irrational anxiety/fear from everyday interactions.",
-"“Dependent personality disorder” belongs to a different idea: Dependent personality disorder is an anxious personality disorder characterized by an inability to be alone."
+"Why it's correct: Tolerance: a reduced effect at the same dose, so more drug is needed. Withdrawal: symptoms when the drug is stopped (often opposite to its effects). Intoxication: the drug's acute effects. Substance-induced disorders are conditions caused by substances (e.g., alcohol withdrawal delirium).",
+"That's withdrawal.",
+"That's sensitization (reverse tolerance).",
+"That's intoxication."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Diminished effect.",
+"More needed."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ related disorders involve distress/disability that occurs after stressful/traumatic events.",
+"t": "Diathesis-stress",
+"s": "Kaplan + Anki deck + Khan Academy (MCAT Foundation 7)",
+"q": "Twin studies find that schizophrenia concordance is ~50% in identical twins. What does this imply?",
 "c": [
-"Substance-Related and Addictive",
-"Disruptive, Impulse-Control, and Conduct",
-"Trauma/Stressor",
-"Feeding and eating"
+"Schizophrenia is entirely genetic",
+"Genes matter, but so does environment",
+"Fraternal twins have higher concordance",
+"Genes play no role"
 ],
-"a": 2,
+"a": 1,
 "w": [
-"“Substance-Related and Addictive” belongs to a different idea: Substance-Related and Addictive disorders involve distress/disability from abnormal use of substances that affect mental function.",
-"“Disruptive, Impulse-Control, and Conduct” belongs to a different idea: Disruptive, Impulse-Control, and Conduct disorders involve distress/disability from behaviors that are unacceptably disruptive or impulsive for someone's culture.",
-"Correct. Trauma/Stressor related disorders involve distress/disability that occurs after stressful/traumatic events. ex: PTSD",
-"“Feeding and eating” belongs to a different idea: Feeding and eating disorders involve distress/disability from behavioral abnormalities related to food."
+"Then MZ concordance would approach 100%.",
+"Why it's correct: If schizophrenia were purely genetic, MZ concordance would be ~100%. ~50% (vs ~15% for DZ twins and ~1% in the population) shows a substantial genetic contribution plus environmental or epigenetic triggers, consistent with the diathesis-stress model (Khan's twin-studies video uses schizophrenia as its example).",
+"DZ concordance (~15%) is LOWER.",
+"50% vs ~1% population risk shows a strong genetic effect."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 1 word(s) and starts with “T”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ are false fixed beliefs not explainable by culture despite obvious evidence that they aren't true.",
-"c": [
-"Co-rumination",
-"Hypomania",
-"Cognitive distortions",
-"Delusions"
-],
-"a": 3,
-"w": [
-"“Co-rumination” belongs to a different idea: Co-rumination is when having a roommate/partner/friend with depression can increase likelihood of you getting depression.",
-"“Hypomania” belongs to a different idea: Hypomania is a mild form of mania and is associated with times of high productivity and energy.",
-"“Cognitive distortions” belongs to a different idea: Cognitive distortions are ways that our mind convinces us of something that isn't really true.",
-"Correct. Delusions are false fixed beliefs not explainable by culture despite obvious evidence that they aren't true."
-],
-"h": [
-"Topic: Disorders",
-"The answer has 1 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Disorders",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is when one person makes another person look ill so they can take care of them.",
-"c": [
-"Munchausen syndrome by proxy",
-"Post-Traumatic Stress Disorder (PTSD)",
-"Disruptive, Impulse-Control, and Conduct",
-"Somatic symptom disorder"
-],
-"a": 0,
-"w": [
-"Correct. Munchausen syndrome by proxy is when one person makes another person look ill so they can take care of them. Factitious disorder by proxy = Munchausen syndrome by proxy = Make someone else look sick Factitious disorder = Munchausen syndrome = Make yourself look sick can cause serious injury or even death of person recieving the false care google \"the murder of Dee Dee Blanchard\" for an interesting case on this",
-"“Post-Traumatic Stress Disorder (PTSD)” belongs to a different idea: Post-Traumatic Stress Disorder (PTSD) is when a person has lingering memories and nightmares about a traumatic past event that it impacts their daily life.",
-"“Disruptive, Impulse-Control, and Conduct” belongs to a different idea: Disruptive, Impulse-Control, and Conduct disorders involve distress/disability from behaviors that are unacceptably disruptive or impulsive for someone's culture.",
-"“Somatic symptom disorder” belongs to a different idea: Somatic symptom disorder is when a person feels extreme anxiety about physical symptoms such as pain or fatigue."
-],
-"h": [
-"Topic: Disorders",
-"The answer has 4 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
+"Less than 100%.",
+"Vulnerability + trigger."
 ]
 }
 ]

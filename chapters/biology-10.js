@@ -1042,6 +1042,28 @@ window.CHAPTER_DATA["biology-10"]={
 "Function decides the form."
 ],
 "_fixed": 1
+},
+{
+"t": "Skin glands",
+"s": "Khan Academy gap check",
+"q": "Which pairing of gland and secretion mechanism is correct?",
+"c": [
+"Eccrine sweat glands: holocrine",
+"Sebaceous glands: merocrine exocytosis only",
+"Apocrine glands: active mainly in infancy",
+"Sebaceous glands: holocrine"
+],
+"a": 3,
+"w": [
+"Eccrine glands secrete by exocytosis (merocrine).",
+"Sebum is released as whole cells disintegrate.",
+"Apocrine glands become active at puberty.",
+"Why it's correct: Holocrine (sebaceous glands): the entire cell ruptures to release sebum. Merocrine/eccrine (most sweat glands, thermoregulation): exocytosis with no cell loss. Apocrine (axilla and groin sweat glands, activated at puberty): the apical portion pinches off, giving a protein-rich secretion that bacteria break down (odor). Evaporation of sweat cools the body."
+],
+"h": [
+"Whole cell lost.",
+"Sebum."
+]
 }
 ],
 "F": [

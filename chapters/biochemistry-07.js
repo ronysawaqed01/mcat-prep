@@ -346,6 +346,28 @@ window.CHAPTER_DATA["biochemistry-07"]={
 "Open chromatin."
 ],
 "_fixed": 1
+},
+{
+"t": "RNA interference",
+"s": "Khan Academy gap check",
+"q": "How do microRNAs (miRNAs) typically regulate gene expression?",
+"c": [
+"They encode small regulatory proteins",
+"They splice introns out of pre-mRNA",
+"They silence target mRNAs",
+"They bind promoters to start transcription"
+],
+"a": 2,
+"w": [
+"miRNAs are noncoding; they act as RNA.",
+"Splicing is done by the spliceosome (snRNAs).",
+"Why it's correct: miRNAs (~22 nt, from noncoding RNA genes, processed by Dicer) load into RISC and base-pair imperfectly with 3′ UTRs of target mRNAs, repressing translation or destabilizing the mRNA. siRNAs pair perfectly and direct cleavage. Both are post-transcriptional regulation, and many noncoding RNAs regulate gene expression.",
+"They act after transcription, on mRNA."
+],
+"h": [
+"Post-transcriptional.",
+"RISC."
+]
 }
 ]
 };

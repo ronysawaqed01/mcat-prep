@@ -2,7 +2,9 @@ window.CHAPTER_DATA=window.CHAPTER_DATA||{};
 window.CHAPTER_DATA["psych-soc-03"]={
 "P": {
 "P1": "A child is bitten by a German shepherd and now cries whenever she sees any large dog, but not when she sees a cat. A therapist pairs pictures of dogs with relaxation, beginning with a small photo and gradually progressing to a real puppy. After weeks with no fear responses, the fear briefly returns when she sees a German shepherd at a park.",
-"P2": "In a memory study, participants hear a list of 15 words once and immediately write down as many as they can. Recall is best for the first and last few words. Participants who studied in a noisy room and were tested in the same noisy room recalled more than those tested in a quiet room. A week later, participants who had learned a second, similar list remembered less of the first list."
+"P2": "In a memory study, participants hear a list of 15 words once and immediately write down as many as they can. Recall is best for the first and last few words. Participants who studied in a noisy room and were tested in the same noisy room recalled more than those tested in a quiet room. A week later, participants who had learned a second, similar list remembered less of the first list.",
+"K1": "A guinea pig squeals excitedly every time she hears the refrigerator door open, because carrots are kept inside. Her owner notices she also gets excited when a desk drawer opens with a similar pop, but not when a cabinet door slams. When the owner stops giving carrots after the fridge opens, the squealing gradually stops. A week later, the guinea pig suddenly squeals again at the fridge sound.",
+"K2": "A car salesman is paid a bonus under four possible plans. Plan W: a bonus after every 5 cars sold. Plan X: a bonus after an unpredictable number of sales, averaging 5. Plan Y: a bonus at the end of every month if he sold at least one car. Plan Z: a bonus at unpredictable times averaging once a month, if he sold at least one car."
 },
 "Q": [
 {
@@ -60,7 +62,7 @@ window.CHAPTER_DATA["psych-soc-03"]={
 "p": "P1",
 "q": "Fear of ALL large dogs, but not cats; fear fading in therapy; fear briefly returning at the park. Which terms apply, in order?",
 "c": [
-"Discrimination, spontaneous recovery, extinction",
+"Discrimination, then spontaneous recovery, then extinction",
 "Shaping, reinforcement, then punishment",
 "Habituation, sensitization, then extinction",
 "Generalization/discrimination, extinction, spontaneous recovery"
@@ -327,7 +329,7 @@ window.CHAPTER_DATA["psych-soc-03"]={
 "c": [
 "Flashbulb memory; passive memory decay",
 "Chunking; shaping by approximation",
-"Proactive interference; semantic priming",
+"Proactive interference; semantic priming of the list",
 "Serial position effect; context-dependent memory"
 ],
 "a": 3,
@@ -442,647 +444,536 @@ window.CHAPTER_DATA["psych-soc-03"]={
 "_fixed": 1
 },
 {
-"t": "Learning",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ increases the likelihood of a behavior.",
+"t": "Classical conditioning",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Passage: in the guinea pig example, what are the unconditioned and conditioned stimuli?",
 "c": [
-"Punishment",
-"Shaping",
-"decreases",
-"Reinforcement"
-],
-"a": 3,
-"w": [
-"“Punishment” belongs to a different idea: Punishment decreases the likelihood of a behavior.",
-"“Shaping” belongs to a different idea: Shaping is when behavior that is closer and closer to the target behavior is reinforced.",
-"“decreases” belongs to a different idea: Punishment decreases the likelihood of a behavior.",
-"Correct. Reinforcement increases the likelihood of a behavior. .0, via Wikimedia Commons Khan Academy Link"
-],
-"h": [
-"Topic: Learning",
-"The answer has 1 word(s) and starts with “R”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Learning",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Punishment _____ the likelihood of a behavior.",
-"c": [
-"Reinforcement",
-"increases",
-"decreases",
-"punishment/reward"
+"US: the desk drawer; CS: the cabinet",
+"US: excitement; CS: the carrot",
+"US: the carrot; CS: the refrigerator sound",
+"US: the refrigerator sound; CS: the carrot"
 ],
 "a": 2,
 "w": [
-"“Reinforcement” belongs to a different idea: Reinforcement increases the likelihood of a behavior.",
-"“increases” belongs to a different idea: Reinforcement increases the likelihood of a behavior.",
-"Correct. Punishment decreases the likelihood of a behavior. .0, via Wikimedia Commons Khan Academy Link",
-"“punishment/reward” belongs to a different idea: Non-associative learning is learning where no punishment/reward is occuring with an increase/decrease of response."
+"Those illustrate generalization and discrimination.",
+"Excitement is a response, not a stimulus.",
+"Why it's correct: Khan's guinea pig: the carrot (US) naturally produces excitement (UR). After repeated pairing, the previously neutral fridge sound becomes a CS that alone produces excitement (CR). Classical conditioning pairs two STIMULI, and the response is reflexive or emotional.",
+"These are reversed: the carrot needs no learning."
 ],
 "h": [
-"Topic: Learning",
-"The answer has 1 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
+"What needs no learning?",
+"Stimulus vs response."
+],
+"p": "K1"
 },
 {
-"t": "Learning",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the acquisition of behavior by watching others.",
+"t": "Classical conditioning",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Passage: excitement to the desk drawer but not the slamming cabinet shows:",
 "c": [
-"watching and replicating others",
-"The method of loci",
-"observational learning theory",
-"Observational learning or modeling"
+"Extinction and spontaneous recovery",
+"Shaping and chaining",
+"Acquisition and extinction",
+"Generalization and discrimination"
 ],
 "a": 3,
 "w": [
-"“watching and replicating others” belongs to a different idea: The observational learning theory states that behavior is learned through watching and replicating others.",
-"“The method of loci” belongs to a different idea: The method of loci is imagining moving through an imaginary place with visual representations of topics to be remembered.",
-"“observational learning theory” belongs to a different idea: The observational learning theory states that behavior is learned through watching and replicating others.",
-"Correct. Observational learning or modeling is the acquisition of behavior by watching others. Example: Bobo doll experiment After children were exposed to adults beating up a Bobo doll, they were more likely to act in a physically aggresive ways .0, via Wikimedia Commons Khan Academy Link"
+"Those describe the fading and the later return of the response.",
+"Those are operant procedures.",
+"Acquisition is initial learning; it doesn't explain the drawer/cabinet difference.",
+"Why it's correct: Generalization = responding to stimuli SIMILAR to the CS (the drawer's similar pop). Discrimination = responding differently to stimuli that differ enough (the cabinet slam). Khan notes discrimination is adaptive: you should react differently to a drum bang vs a gunshot."
 ],
 "h": [
-"Topic: Learning",
-"The answer has 4 word(s) and starts with “O”",
-"Re-read the full card in the explanation after answering."
-]
+"Similar vs different stimuli.",
+"Two complementary processes."
+],
+"p": "K1"
 },
 {
-"t": "Memory",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the process of putting new info into memory.",
+"t": "Classical conditioning",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Passage: the guinea pig squeals again at the fridge sound a week after extinction. This is:",
 "c": [
-"Chunking",
-"Accommodation",
-"Encoding",
-"Accomodation"
-],
-"a": 2,
-"w": [
-"“Chunking” belongs to a different idea: Chunking is a process by which individual pieces of an information set are broken down and then grouped together.",
-"“Accommodation” belongs to a different idea: Accommodation occurs when new information changes existing schemas.",
-"Correct. Encoding is the process of putting new info into memory. It can be automatic or effortful. Stages of Memory: Encoding → Storage → Retrieval Khan Academy Link",
-"“Accomodation” belongs to a different idea: Accomodation is when we create new schemas or adjust our schemas to incorporate new information."
-],
-"h": [
-"Topic: Memory",
-"The answer has 1 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Cognition",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... memory) is responsible for temporarily holding information available for processing.",
-"c": [
-"Long term memory",
-"Working memory",
-"Procedural memory",
-"Autobiographical memory"
-],
-"a": 1,
-"w": [
-"“Long term memory” belongs to a different idea: Long term memory is responsible for the storage of information for an extended period of time.",
-"Correct. Working memory is responsible for temporarily holding information available for processing. Requires short term memory, attention, and executive function to manipulate information. Working memory operates over a few seconds, temporarily stores information, manipulates information, and focuses attention Khan Academy Link",
-"“Procedural memory” belongs to a different idea: Procedural memory is long-term memory for actions or habits (riding a bike)",
-"“Autobiographical memory” belongs to a different idea: Autobiographical memory is a memory system consisting of episodes recollected from an individual's life, based on a combination of episodic and semantic memory."
-],
-"h": [
-"Topic: Cognition",
-"The answer has 2 word(s) and starts with “W”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Cognition",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... memory) is responsible for the storage of information for an extended period of time.",
-"c": [
-"Long term memory",
-"Explicit (declarative) memory",
-"Working memory",
-"The episodic buffer"
-],
-"a": 0,
-"w": [
-"Correct. Long term memory is responsible for the storage of information for an extended period of time. Requires elaborate rehearsal and is the result of increased neuronal connectivity. Either explicit or implicit - Human memory includes sensory memory (<1 sec), short-term memory (<1 min), and long term memory (life-time) - Long term memory includes explicit memory (conscious) and implicit memory (unconscious) - Explicit memory includes declarative memory (fact, events), which is either episodic memory (events,…",
-"“Explicit (declarative) memory” belongs to a different idea: Explicit (declarative) memory accounts for memories that we must consciously recall with effort and focus.",
-"“Working memory” belongs to a different idea: Working memory is responsible for temporarily holding information available for processing.",
-"“The episodic buffer” belongs to a different idea: The episodic buffer acts as a connecter for information to be stored in long-term memory."
-],
-"h": [
-"Topic: Cognition",
-"The answer has 3 word(s) and starts with “L”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Cognition",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... memory) accounts for memories that we must consciously recall with effort and focus.",
-"c": [
-"Proactive interference",
-"Retroactive interference",
-"Explicit (declarative) memory",
-"Cued recall"
-],
-"a": 2,
-"w": [
-"“Proactive interference” belongs to a different idea: Proactive interference is when old memories interfere with learning new memories.",
-"“Retroactive interference” belongs to a different idea: Retroactive interference is when new memories make you forget old memories.",
-"Correct. Explicit (declarative) memory accounts for memories that we must consciously recall with effort and focus. Examples: Facts, data, and events. .0, via Wikimedia Commons Khan Academy Link",
-"“Cued recall” belongs to a different idea: Cued recall involves extra clues to help in recall."
-],
-"h": [
-"Topic: Cognition",
-"The answer has 3 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Cognition",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... memory) is acquired and used unconsciously.",
-"c": [
-"Implicit memory",
-"Procedural memory",
-"Autobiographical memory",
-"State-dependent learning"
-],
-"a": 0,
-"w": [
-"Correct. Implicit memory is acquired and used unconsciously. Most memories stored in implicit memory are procedural memories such as recalling how to walk. .0, via Wikimedia Commons Khan Academy Link",
-"“Procedural memory” belongs to a different idea: Procedural memory is long-term memory for actions or habits (riding a bike)",
-"“Autobiographical memory” belongs to a different idea: Autobiographical memory is a memory system consisting of episodes recollected from an individual's life, based on a combination of episodic and semantic memory.",
-"“State-dependent learning” belongs to a different idea: State-dependent learning is the phenomenon through which memory retrieval is most efficient when an individual is in the same state of consciousness as they were when the memory was formed."
-],
-"h": [
-"Topic: Cognition",
-"The answer has 2 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Attitudes",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (... theory) states that behavior is learned through watching and replicating others.",
-"c": [
-"learning-performance distinction",
-"observational learning theory",
-"dual coding hypothesis",
-"associative learning"
-],
-"a": 1,
-"w": [
-"“learning-performance distinction” belongs to a different idea: The learning-performance distinction states that there is a difference between learning a behavior and actually performing the behavior.",
-"Correct. The observational learning theory states that behavior is learned through watching and replicating others. For example learning djembe by watching a professional play it .0, via Wikimedia Commons Khan Academy Link",
-"“dual coding hypothesis” belongs to a different idea: The dual coding hypothesis states that visual and verbal information is coded separately in our brains.",
-"“associative learning” belongs to a different idea: The associative learning theory states that ideas reinforce each other and can be linked to one another."
-],
-"h": [
-"Topic: Attitudes",
-"The answer has 3 word(s) and starts with “O”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Attitudes",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The observational learning theory states that behavior is learned through _____.",
-"c": [
-"associative learning",
-"the acquisition of behavior by watching others",
-"Observational learning or modeling",
-"watching and replicating others"
-],
-"a": 3,
-"w": [
-"“associative learning” belongs to a different idea: The associative learning theory states that ideas reinforce each other and can be linked to one another.",
-"“the acquisition of behavior by watching others” belongs to a different idea: Observational learning or modeling is the acquisition of behavior by watching others.",
-"“Observational learning or modeling” belongs to a different idea: Observational learning or modeling is the acquisition of behavior by watching others.",
-"Correct. The observational learning theory states that behavior is learned through watching and replicating others. For example learning djembe by watching a professional play it .0, via Wikimedia Commons Khan Academy Link"
-],
-"h": [
-"Topic: Attitudes",
-"The answer has 4 word(s) and starts with “W”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Attention",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the implicit memory effect in which exposure to a stimulus influences response to a later stimulus.",
-"c": [
-"Acquisition",
-"Habituation",
-"Expectancy",
-"Priming"
-],
-"a": 3,
-"w": [
-"“Acquisition” belongs to a different idea: Acquisition, in classical conditioning, is the formation of an association between the unconditioned stimulus and the neutral stimulus.",
-"“Habituation” belongs to a different idea: Habituation is when one becomes used to a stimulus.",
-"“Expectancy” belongs to a different idea: Expectancy, in classical conditioning, refers to an organisms's awareness that an unconditioned stimulus will likely follow the neutral stimulus.",
-"Correct. Priming is the implicit memory effect in which exposure to a stimulus influences response to a later stimulus. Positive priming speeds up processing Negative priming causes you to ignore a stimulus Fill in the missing word Now fill in the missing word RedPlumBlueNectarineOrangePearYellowAppleGr---Gr--- Khan Academy Link"
-],
-"h": [
-"Topic: Attention",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Attention",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Priming is the _____ memory effect in which exposure to a stimulus influences response to a later stimulus.",
-"c": [
-"Positive priming",
-"Negative priming",
-"implicit",
-"generalization"
-],
-"a": 2,
-"w": [
-"“Positive priming” belongs to a different idea: Positive priming is when prior exposure to a stimulus speeds up processing by simply experiencing the stimulus.",
-"“Negative priming” belongs to a different idea: Negative priming is when prior exposure to a stimulus unfavorably influences the response to the same stimulus.",
-"Correct. Priming is the implicit memory effect in which exposure to a stimulus influences response to a later stimulus. Positive priming speeds up processing Negative priming causes you to ignore a stimulus Fill in the missing word Now fill in the missing word RedPlumBlueNectarineOrangePearYellowAppleGr---Gr--- Khan Academy Link",
-"“generalization” belongs to a different idea: Stimulus generalization occurs when a person responds to a stimulus in the same way that he or she responds to a similar stimulus"
-],
-"h": [
-"Topic: Attention",
-"The answer has 1 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Memory",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... learning) is the phenomenon through which memory retrieval is most efficient when an individual is in the same state of consciousness as they were when the memory was formed.",
-"c": [
-"Autobiographical memory",
-"State-dependent learning",
-"Cued recall",
-"Procedural memory"
-],
-"a": 1,
-"w": [
-"“Autobiographical memory” belongs to a different idea: Autobiographical memory is a memory system consisting of episodes recollected from an individual's life, based on a combination of episodic and semantic memory.",
-"Correct. State-dependent learning is the phenomenon through which memory retrieval is most efficient when an individual is in the same state of consciousness as they were when the memory was formed. vs context-dependent Memory: Same context or scenario • Our memories are not just linked to the external context in which we learned them. • Memories can also be tied to the emotional state we were in when we formed the memory. • Mood-congruent memory refers to the tendency to selectively recall details that are consistent with one's current mood. - This biased memory then reinforces our current mood! Khan Academy…",
-"“Cued recall” belongs to a different idea: Cued recall is the retrieval of memory with the help of cues.",
-"“Procedural memory” belongs to a different idea: Procedural memory is long-term memory for actions or habits (riding a bike)"
-],
-"h": [
-"Topic: Memory",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Memory",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the retrieval of memory with the help of cues.",
-"c": [
-"Cued recall",
-"State-dependent learning",
-"Encoding specificity",
-"Free recall"
-],
-"a": 0,
-"w": [
-"Correct. Cued recall is the retrieval of memory with the help of cues. Example: A cued recall test is a procedure for testing memory in which a participant is presented with cues, such as words or phrases, to aid recall of previously experienced stimuli Khan Academy Link",
-"“State-dependent learning” belongs to a different idea: State-dependent learning is the phenomenon through which memory retrieval is most efficient when an individual is in the same state of consciousness as they were when the memory was formed.",
-"“Encoding specificity” belongs to a different idea: Encoding specificity is a principle that states that human memories are more easily retrieved if external conditions (emotional cues) at the time of retrieval are similar to those at the time the memory was stored.",
-"“Free recall” belongs to a different idea: Free recall involves no cues in recalling."
-],
-"h": [
-"Topic: Memory",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ behaviors do not have to be learned or practiced. An animal can perform the behavior the first time it is exposed to the proper stimulus.",
-"c": [
-"Non-associative",
-"Recognition",
-"Priming",
-"Innate"
-],
-"a": 3,
-"w": [
-"“Non-associative” belongs to a different idea: Non-associative learning can occur when an organism is repeatedly exposed to one type of stimulus.",
-"“Recognition” belongs to a different idea: Recognition involves the correct identification of information you have been exposed to.",
-"“Priming” belongs to a different idea: Priming is when exposure to one stimulus influences the response to another stimulus.",
-"Correct. Innate behaviors do not have to be learned or practiced. An animal can perform the behavior the first time it is exposed to the proper stimulus. Examples of Innate Behaviors: - Fixed Action Patterns: unchangeable sequence of actions carried to completion (ex: egg retrieval in birds, male stickleback aggression) - Circadian rhythm: light/dark responses, daily behavior cycles - Migration: complex navigation via sun, stars, earth's magnetic field - Directed movements: taxis (specific, directed movement), kinesis (random, undirected movement) Khan Academy Link"
-],
-"h": [
-"Topic: Behavior",
-"The answer has 1 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Learning",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ refers to the re-emergence of a previously extinguished conditioned response after a delay.",
-"c": [
+"Generalization",
 "Spontaneous recovery",
-"Instinctive drift",
-"Negative priming",
-"Operant extinction"
+"Acquisition",
+"Higher-order conditioning"
+],
+"a": 1,
+"w": [
+"Generalization involves a different, similar stimulus.",
+"Why it's correct: After extinction (CS presented repeatedly without the US), a rest period can bring back a weakened CR: spontaneous recovery. It shows that extinction suppresses the association rather than erasing it.",
+"Acquisition is the original learning phase.",
+"That uses a CS to condition a new neutral stimulus."
+],
+"h": [
+"After a rest.",
+"Extinction isn't unlearning."
+],
+"p": "K1"
+},
+{
+"t": "Operant conditioning",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Passage: which plan would produce the highest, steadiest selling rate and the most resistance to extinction?",
+"c": [
+"Plan X (variable ratio)",
+"Plan Z (variable interval)",
+"Plan W (fixed ratio)",
+"Plan Y (fixed interval)"
 ],
 "a": 0,
 "w": [
-"Correct. Spontaneous recovery refers to the re-emergence of a previously extinguished conditioned response after a delay. Conditioned response → extinction of conditioned response → spontaneous recovery of extinct conditioned behavior Khan Academy Link",
-"“Instinctive drift” belongs to a different idea: Instinctive drift is the tendency of an animal to revert to instinctive behaviors that interfere with a conditioned response.",
-"“Negative priming” belongs to a different idea: Negative priming is when prior exposure to a stimulus unfavorably influences the response to the same stimulus.",
-"“Operant extinction” belongs to a different idea: Operant extinction occurs when a response by an organism is no longer being reinforced."
+"Why it's correct: Variable-ratio schedules (reward after an unpredictable number of responses, like slot machines) give the highest, steadiest response rates and the most resistance to extinction. Fixed ratio (W) gives high rates with post-reward pauses. Fixed interval (Y) gives a 'scallop' (responding increases near the deadline). Variable interval (Z) gives slow, steady responding. Partial schedules resist extinction more than continuous ones.",
+"Time-based schedules don't reward more sales.",
+"Fixed ratio produces high rates but with pauses after each reward.",
+"Fixed interval gives low rates with a scallop near the deadline; one sale suffices."
 ],
 "h": [
-"Topic: Learning",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
+"Ratio = number of responses.",
+"Unpredictable is most persistent."
+],
+"p": "K2"
 },
 {
-"t": "Learning",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the use of an unpleasant stimulus, or a punishment, to stop an unwanted behavior.",
+"t": "Operant conditioning",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Passage: under Plan Y, why might the salesman sell just one car early in the month and then relax?",
+"c": [
+"Negative punishment reduced his selling",
+"Continuous reinforcement causes satiation",
+"Interval schedules reward time passing, not response rate",
+"He is on a ratio schedule that requires few responses"
+],
+"a": 2,
+"w": [
+"Nothing is being removed to punish him.",
+"Plan Y isn't continuous reinforcement.",
+"Why it's correct: In fixed-interval schedules, reinforcement depends on the first response after a set time, so extra responses earn nothing. Khan: 'his paycheck doesn't change if he sells one car or 100 cars during that interval'. Ratio schedules tie reward to the number of responses.",
+"Plan Y is time-based (interval), not ratio."
+],
+"h": [
+"Reward tied to time.",
+"Extra sales earn nothing."
+],
+"p": "K2"
+},
+{
+"t": "Operant conditioning",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "A teenager's phone is taken away for missing curfew, and she stops coming home late. This is:",
 "c": [
 "Positive punishment",
-"Counterconditioning",
-"Aversive conditioning",
-"Escape conditioning"
-],
-"a": 2,
-"w": [
-"“Positive punishment” belongs to a different idea: Positive punishment is when something is added to decrease the tendency of a behavior.",
-"“Counterconditioning” belongs to a different idea: Counterconditioning transforms an unwanted behavior or response into a desired one by associating positive actions with the stimulus.",
-"Correct. Aversive conditioning is the use of an unpleasant stimulus, or a punishment, to stop an unwanted behavior. Example: Applying bitter tasting coating on nails to prevent nail biting A type of behavioral therapy",
-"“Escape conditioning” belongs to a different idea: Escape conditioning occurs when individuals must escape an unpleasant stimulus once it has occured."
-],
-"h": [
-"Topic: Learning",
-"The answer has 2 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Learning",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The paradox of choice states that the more choices there are, the _____ (more or less) satisfied we become.",
-"c": [
-"punishment/reward",
-"less",
-"Tyranny of choice",
-"separately"
-],
-"a": 1,
-"w": [
-"“punishment/reward” belongs to a different idea: Non-associative learning is learning where no punishment/reward is occuring with an increase/decrease of response.",
-"Correct. The paradox of choice states that the more choices there are, the less satisfied we become. Khan Academy Link",
-"“Tyranny of choice” belongs to a different idea: Tyranny of choice is when too many choices lead to dissatisfaction in choice.",
-"“separately” belongs to a different idea: The dual coding hypothesis states that visual and verbal information is coded separately in our brains."
-],
-"h": [
-"Topic: Learning",
-"The answer has 1 word(s) and starts with “L”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Memory",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ memories are event-related memories.",
-"c": [
-"Episodic",
-"Retroactive interference",
-"Proactive interference",
-"False"
-],
-"a": 0,
-"w": [
-"Correct. Episodic memories are event-related memories. think like birthdays and holidays",
-"“Retroactive interference” belongs to a different idea: Retroactive interference is when new memories make you forget old memories.",
-"“Proactive interference” belongs to a different idea: Proactive interference is when old memories interfere with learning new memories.",
-"“False” belongs to a different idea: False information causes inaccurate recollections of an event."
-],
-"h": [
-"Topic: Memory",
-"The answer has 1 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Memory",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is when prior exposure to a stimulus speeds up processing by simply experiencing the stimulus.",
-"c": [
-"Acquisition",
-"implicit",
-"Positive priming",
-"Negative priming"
-],
-"a": 2,
-"w": [
-"“Acquisition” belongs to a different idea: Acquisition, in classical conditioning, is the formation of an association between the unconditioned stimulus and the neutral stimulus.",
-"“implicit” belongs to a different idea: Priming is the implicit memory effect in which exposure to a stimulus influences response to a later stimulus.",
-"Correct. Positive priming is when prior exposure to a stimulus speeds up processing by simply experiencing the stimulus.",
-"“Negative priming” belongs to a different idea: Negative priming is when prior exposure to a stimulus unfavorably influences the response to the same stimulus."
-],
-"h": [
-"Topic: Memory",
-"The answer has 2 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Memory",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is an encoding technique where each letter of a word you know stands for something.",
-"c": [
-"Implosive therapy",
-"Semantic encoding",
-"Context-dependent learning",
-"Acronym"
+"Negative reinforcement",
+"Positive reinforcement",
+"Negative punishment"
 ],
 "a": 3,
 "w": [
-"“Implosive therapy” belongs to a different idea: Implosive therapy is a technique to aid in phobias by heavily increasing anxiety so individuals can see their fear is irrational.",
-"“Semantic encoding” belongs to a different idea: Semantic encoding is a specific type of encoding in which the meaning of something is encoded as opposed to the sound or vision of it.",
-"“Context-dependent learning” belongs to a different idea: Context-dependent learning is the improved recall of specific episodes or information when the context present at encoding and retrieval are the same.",
-"Correct. Acronym is an encoding technique where each letter of a word you know stands for something. ex: SNoW DRoP for blotting techniques"
+"Positive punishment ADDS an aversive stimulus.",
+"Reinforcement INCREASES behavior; here lateness decreased.",
+"Nothing pleasant was added to increase a behavior.",
+"Why it's correct: Punishment decreases a behavior; reinforcement increases it. Positive = adding a stimulus; negative = removing one. Removing something desirable (the phone) to reduce a behavior = negative punishment. Adding chores would be positive punishment; removing an annoying stimulus to increase a behavior would be negative reinforcement."
 ],
 "h": [
-"Topic: Memory",
-"The answer has 1 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
+"Removed + decreased.",
+"Negative = take away."
 ]
 },
 {
-"t": "Memory",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ information is phrasing things in such a way that it leads your recall in a certain direction.",
+"t": "Shaping",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "A yoga teacher first praises a student for attending, then for down-dog, then for balancing on her forearms, and finally only for a full headstand. This technique is:",
 "c": [
-"Cued recall",
-"Misleading",
-"Retrieval",
-"Secondary"
-],
-"a": 1,
-"w": [
-"“Cued recall” belongs to a different idea: Cued recall involves extra clues to help in recall.",
-"Correct. Misleading information is phrasing things in such a way that it leads your recall in a certain direction. Ex: Participants watched a traffic safety video in which they observed a car crash, and then then participants were asked questions on what happened and the key question was “how fast were the cars going when they hit each other” “Some people got the question with the word “hit” and some got “smash”. Those participants who received the question with the word “smashed”, they were more likely to say there was glass on…",
-"“Retrieval” belongs to a different idea: Retrieval is re-accessing of events or information from the past.",
-"“Secondary” belongs to a different idea: Secondary reinforcers are things we have learned have value."
-],
-"h": [
-"Topic: Memory",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Learning",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ neurons react both when a particular action is performed and when it is observed.",
-"c": [
-"Mirror",
-"Accommodation",
-"Alzheimer's",
-"Expectancy"
+"Shaping by successive approximations",
+"Chaining several unrelated behaviors together",
+"Classical conditioning",
+"Habituation"
 ],
 "a": 0,
 "w": [
-"Correct. Mirror neurons react both when a particular action is performed and when it is observed. Found in multiple regions of the brain, including motor cortex .0",
-"“Accommodation” belongs to a different idea: Accommodation occurs when new information changes existing schemas.",
-"“Alzheimer's” belongs to a different idea: Alzheimer's is a degenerative brain disorder linked to a loss of acetylcholine in neurons that link to the hippocampus.",
-"“Expectancy” belongs to a different idea: Expectancy, in classical conditioning, refers to an organisms's awareness that an unconditioned stimulus will likely follow the neutral stimulus."
+"Why it's correct: Shaping reinforces behaviors progressively closer to the target behavior, raising the criterion each step (Khan's headstand example). It is how complex behaviors are trained when the final behavior wouldn't occur spontaneously.",
+"Chaining links separate behaviors into a sequence; this is one behavior refined.",
+"Classical conditioning pairs stimuli; shaping uses consequences.",
+"Habituation decreases a response to a repeated stimulus."
 ],
 "h": [
-"Topic: Learning",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
+"Closer and closer.",
+"Raise the bar."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ are when an individual is irrationally afraid of a specific object or situation. This is an example of focused anxiety.",
+"t": "Aversive control",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "A student studies all week to AVOID ever failing an exam; another leaves a loud party once it becomes unbearable. These illustrate:",
 "c": [
-"Accommodation",
-"Expectancy",
-"Phobias",
-"Chunking"
+"Escape learning and avoidance learning",
+"Positive punishment and negative punishment",
+"Avoidance learning and escape learning",
+"Habituation and sensitization"
 ],
 "a": 2,
 "w": [
-"“Accommodation” belongs to a different idea: Accommodation occurs when new information changes existing schemas.",
-"“Expectancy” belongs to a different idea: Expectancy, in classical conditioning, refers to an organisms's awareness that an unconditioned stimulus will likely follow the neutral stimulus.",
-"Correct. Phobias are when an individual is irrationally afraid of a specific object or situation. This is an example of focused anxiety. These phobias can be debilitating (fear of leaving house) or allow for normal life (fear of snakes).",
-"“Chunking” belongs to a different idea: Chunking is a process by which individual pieces of an information set are broken down and then grouped together."
+"The order is swapped: studying ahead prevents (avoidance).",
+"Both behaviors increase, so this is reinforcement, not punishment.",
+"Why it's correct: Escape learning = performing a behavior to END an aversive stimulus already present (leaving the loud party). Avoidance learning = performing a behavior to PREVENT an aversive stimulus before it occurs (studying ahead). Both are negative reinforcement and are forms of 'aversive control'.",
+"Those are non-associative changes in response."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Prevent vs end.",
+"Both are negative reinforcement."
 ]
 },
 {
-"t": "Disorders",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Phobias are when an individual is irrationally afraid of a specific object or situation. This is an example of _____ anxiety.",
+"t": "Innate vs learned",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Which behavior is innate rather than learned?",
 "c": [
-"memory",
-"punishment/reward",
-"most",
-"focused"
+"Leaving a building when a fire alarm sounds",
+"Pressing an elevator button to go up",
+"Salivating when hearing a food truck's jingle",
+"A newborn's sucking reflex"
 ],
 "a": 3,
 "w": [
-"“memory” belongs to a different idea: The self-reference effect is a phenomenon of memory that causes an individual to encode information differently depending on the degree of personal involvement in the sequence of events being encoded.",
-"“punishment/reward” belongs to a different idea: Non-associative learning is learning where no punishment/reward is occuring with an increase/decrease of response.",
-"“most” belongs to a different idea: State-dependent learning is the phenomenon through which memory retrieval is most efficient when an individual is in the same state of consciousness as they were when the memory was formed.",
-"Correct. Phobias are when an individual is irrationally afraid of a specific object or situation. This is an example of focused anxiety. These phobias can be debilitating (fear of leaving house) or allow for normal life (fear of snakes)."
+"We learned to associate alarms with fire.",
+"This is learned through operant consequences.",
+"That's a conditioned response.",
+"Why it's correct: Innate behaviors (instincts, reflexes, fixed action patterns) are performed correctly the first time without experience. Learned behaviors depend on experience: classical/operant conditioning or observation (e.g., fleeing at a fire alarm, which has been associated with fire)."
 ],
 "h": [
-"Topic: Disorders",
-"The answer has 1 word(s) and starts with “F”",
-"Re-read the full card in the explanation after answering."
+"Correct the first time.",
+"No experience needed."
 ]
 },
 {
-"t": "Learning",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ occurs when a response by an organism is no longer being reinforced.",
+"t": "Non-associative learning",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "You jump at the first few thunderclaps but eventually stop reacting. After a sudden nearby lightning strike, even a small noise makes you jump. These are:",
 "c": [
-"Avoidance behaviors",
-"Operant extinction",
+"Sensitization, then habituation",
+"Habituation, then sensitization",
+"Extinction, then spontaneous recovery",
+"Generalization, then discrimination"
+],
+"a": 1,
+"w": [
+"The order is reversed.",
+"Why it's correct: Habituation = a decreased response to a repeated, harmless stimulus. Sensitization = an increased response after a strong or noxious stimulus. Dishabituation = the recovery of a habituated response when the stimulus changes. These are non-associative because no stimulus is paired with a consequence.",
+"Those apply to conditioned responses.",
+"Those apply to conditioned stimuli."
+],
+"h": [
+"Repetition → less response.",
+"Strong stimulus → more response."
+]
+},
+{
+"t": "Biological constraints",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "In Garcia's experiment, rats easily learned to avoid sugar water that made them sick, but not water paired with a shock. Which statement does this best support?",
+"c": [
+"Operant conditioning cannot occur in rats",
+"The CS and US must occur within seconds",
+"Classical conditioning always requires many paired trials",
+"Not all stimulus pairings are learned equally easily"
+],
+"a": 3,
+"w": [
+"Rats are classic operant subjects (Skinner boxes).",
+"Taste aversion can form even with hours of delay.",
+"Taste aversion can form in a single trial.",
+"Why it's correct: Biological preparedness: animals readily associate taste with illness (even with hours' delay, after one trial) and sights/sounds with pain, but not the reverse. This violated the old view that any stimulus could be paired with any response. It also explains taste aversion in humans (Khan's restaurant example)."
+],
+"h": [
+"Taste–illness vs taste–shock.",
+"Preparedness."
+]
+},
+{
+"t": "Biological constraints",
+"s": "Kaplan + Anki deck + Khan Academy (MCAT Foundation 7)",
+"q": "Raccoons trained to drop coins in a box for food start rubbing the coins together instead. This is called:",
+"c": [
+"Latent learning",
+"Instinctive drift",
 "Shaping",
-"Non-associative"
+"Spontaneous recovery"
 ],
 "a": 1,
 "w": [
-"“Avoidance behaviors” belongs to a different idea: Avoidance behaviors are reinforced by the removal of painful/undesirable stimuli as a result of preemptively avoiding them.",
-"Correct. Operant extinction occurs when a response by an organism is no longer being reinforced. Typically a result of a lack of reinforcement. Example: you teach your dog to sit on command by giving it treats when it sits. When you stop giving treats to your dog after sitting, it will stop sitting when you ask.",
-"“Shaping” belongs to a different idea: Shaping is when behavior that is closer and closer to the target behavior is reinforced.",
-"“Non-associative” belongs to a different idea: Non-associative learning can occur when an organism is repeatedly exposed to one type of stimulus."
+"Latent learning is learning without immediate reinforcement.",
+"Why it's correct: Instinctive drift: trained behaviors drift back toward instinctive, species-typical behaviors (raccoons 'washing' food), especially when they resemble natural food-related actions (the Brelands). It's another biological constraint on operant learning.",
+"Shaping produced the trained behavior; drift undermines it.",
+"That's the return of an extinguished CR."
 ],
 "h": [
-"Topic: Learning",
-"The answer has 2 word(s) and starts with “O”",
-"Re-read the full card in the explanation after answering."
+"Instinct reasserts itself.",
+"Brelands' animals."
 ]
 },
 {
-"t": "Associative Learning",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____, in classical conditioning, is the formation of an association between the unconditioned stimulus and the neutral stimulus.",
+"t": "Observational learning",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "According to Bandura, which four processes are required for observational learning?",
 "c": [
-"conditioned response",
-"Expectancy",
-"trial",
-"Acquisition"
-],
-"a": 3,
-"w": [
-"“conditioned response” belongs to a different idea: In classical conditioning, a neutral stimulus becomes a conditioned stimulus that produces a conditioned response.",
-"“Expectancy” belongs to a different idea: Expectancy, in classical conditioning, refers to an organisms's awareness that an unconditioned stimulus will likely follow the neutral stimulus.",
-"“trial” belongs to a different idea: A single presentation of a neutral stimulus and unconditioned stimulus is known as a/an trial.",
-"Correct. Acquisition, in classical conditioning, is the formation of an association between the unconditioned stimulus and the neutral stimulus. Acquisition is the first phase, followed by extinction, rest period, and recovery/extinction. .0"
-],
-"h": [
-"Topic: Associative Learning",
-"The answer has 1 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Associative Learning",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____, in classical conditioning, refers to an organisms's awareness that an unconditioned stimulus will likely follow the neutral stimulus.",
-"c": [
-"Expectancy",
-"trial",
-"conditioned response",
-"Acquisition"
+"Attention, retention, reproduction, motivation",
+"Acquisition, extinction, recovery, discrimination",
+"Encoding, storage, retrieval, decay",
+"Stimulus, response, reward, punishment"
 ],
 "a": 0,
 "w": [
-"Correct. Expectancy, in classical conditioning, refers to an organisms's awareness that an unconditioned stimulus will likely follow the neutral stimulus. Acquisition is the first phase, followed by extinction, rest period, and recovery/extinction. .0",
-"“trial” belongs to a different idea: A single presentation of a neutral stimulus and unconditioned stimulus is known as a/an trial.",
-"“conditioned response” belongs to a different idea: In classical conditioning, a neutral stimulus becomes a conditioned stimulus that produces a conditioned response.",
-"“Acquisition” belongs to a different idea: Acquisition, in classical conditioning, is the formation of an association between the unconditioned stimulus and the neutral stimulus."
+"Why it's correct: To learn by watching, you must attend to the model, retain what you saw, be able to reproduce it, and be motivated (often by vicarious reinforcement). The Bobo doll studies (1961; a 1965 follow-up added consequences) showed children imitate aggression, especially when the model is rewarded. This informs debates about violent media.",
+"Those are classical conditioning terms.",
+"Those are memory processes.",
+"That's a simplified operant scheme."
 ],
 "h": [
-"Topic: Associative Learning",
-"The answer has 1 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
+"ARRM.",
+"Bandura."
+]
+},
+{
+"t": "LTP",
+"s": "Khan Academy (MCAT Foundation 7)",
+"q": "Long-term potentiation (LTP) is best described as:",
+"c": [
+"Generation of new neurons in the cerebellum",
+"A decrease in neurotransmitter release after learning",
+"Lasting strengthening of synapses after repeated stimulation",
+"Permanent loss of synapses that are used often"
+],
+"a": 2,
+"w": [
+"That's neurogenesis, which is not LTP.",
+"LTP increases synaptic efficacy.",
+"Why it's correct: LTP is a form of synaptic plasticity: repeated high-frequency stimulation increases the postsynaptic response for minutes to months (Khan). It involves glutamate NMDA/AMPA receptors (more AMPA receptors inserted) and is considered a cellular basis of learning and memory, especially in the hippocampus.",
+"Frequently used synapses are STRENGTHENED, not lost."
+],
+"h": [
+"Neurons that fire together wire together.",
+"Hippocampus."
+]
+},
+{
+"t": "Memory systems",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which memory store holds an exact visual copy for less than a second?",
+"c": [
+"Long-term memory",
+"Iconic memory",
+"Working memory",
+"Echoic memory"
+],
+"a": 1,
+"w": [
+"LTM lasts minutes to a lifetime.",
+"Why it's correct: Sensory memory briefly holds raw input: iconic (visual) ~0.25–0.5 s, echoic (auditory) ~3–4 s. Attention moves information into short-term/working memory (~7 ± 2 items, ~20–30 s without rehearsal), then encoding moves it into long-term memory (effectively unlimited).",
+"Working memory lasts ~20–30 s and holds processed information.",
+"Echoic memory is auditory and lasts a few seconds."
+],
+"h": [
+"Icon = image.",
+"Fraction of a second."
+]
+},
+{
+"t": "Working memory",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "In Baddeley's model, which working-memory component coordinates the others and directs attention?",
+"c": [
+"The episodic buffer",
+"The phonological loop",
+"The central executive",
+"The visuospatial sketchpad"
+],
+"a": 2,
+"w": [
+"It integrates information across systems and with LTM.",
+"It holds verbal and auditory information.",
+"Why it's correct: Baddeley's model: the central executive (attention and control) supervises the phonological loop (verbal/auditory), the visuospatial sketchpad (images, spatial info) and the episodic buffer (integrates information and links to LTM).",
+"It holds images and spatial layouts."
+],
+"h": [
+"Supervisor.",
+"Attention control."
+]
+},
+{
+"t": "Encoding",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "A student can study 5 hours total. According to the spacing effect, which plan is best?",
+"c": [
+"Re-reading the notes five times in a row",
+"Five hours the night before the exam",
+"Highlighting the textbook for five hours",
+"One hour a day for five days"
+],
+"a": 3,
+"w": [
+"Repetition without spacing or effort is weak.",
+"Massed practice feels fluent but is forgotten faster.",
+"Highlighting is a shallow, low-effort strategy.",
+"Why it's correct: Distributed (spaced) practice produces better long-term retention than massed practice (cramming), even though cramming feels more fluent in the moment (Khan's encoding video). Effortful strategies (self-testing, elaboration, self-reference) also boost encoding."
+],
+"h": [
+"Spread it out.",
+"Fluency ≠ learning."
+]
+},
+{
+"t": "Retrieval",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Divers learned word lists underwater or on land and recalled better in the same environment. A depressed patient recalls sad memories more easily. These illustrate:",
+"c": [
+"Context-dependent and mood-congruent memory",
+"Primacy and recency effects",
+"Source monitoring errors",
+"Proactive and retroactive interference"
+],
+"a": 0,
+"w": [
+"Why it's correct: Context-dependent memory: retrieval is best in the encoding environment (Godden & Baddeley's divers). State-dependent memory: best in the same internal state. Mood-congruent memory: we recall memories that match our current mood (Khan). Studying in varied places adds retrieval cues.",
+"Those concern list position.",
+"Those are misattributions of where a memory came from.",
+"Interference is old/new learning disrupting each other."
+],
+"h": [
+"Environment as a cue.",
+"Mood as a cue."
+]
+},
+{
+"t": "Retrieval",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which retrieval task is usually easiest?",
+"c": [
+"Recognition",
+"Serial recall",
+"Free recall",
+"Cued recall"
+],
+"a": 0,
+"w": [
+"Why it's correct: Recognition (picking the correct item from options, as on multiple choice) is easier than cued recall (retrieval with a hint), which is easier than free recall (retrieving with no cues). Recognition also declines least with age.",
+"Recalling items in order is especially demanding.",
+"Free recall provides no cues, so it's the hardest.",
+"Cues help, but generating the answer is still harder than recognizing it."
+],
+"h": [
+"Multiple choice.",
+"Least effort."
+]
+},
+{
+"t": "Forgetting",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Ebbinghaus tested himself on nonsense syllables at intervals up to 30 days. What did his forgetting curve show?",
+"c": [
+"Forgetting is constant and linear over time",
+"Memories don't decay over 30 days",
+"Forgetting is rapid at first, then levels off",
+"Forgetting accelerates after the first week"
+],
+"a": 2,
+"w": [
+"The curve is steep initially and then flattens.",
+"Large losses occurred within hours to days.",
+"Why it's correct: Most forgetting happens soon after learning; what survives a few days tends to persist (Khan). He also found 'savings': relearning is faster than original learning even when recall fails. This is evidence for decay plus the value of review.",
+"It slows down after the initial drop."
+],
+"h": [
+"Steep, then flat.",
+"Savings on relearning."
+]
+},
+{
+"t": "Forgetting",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "After learning Spanish in college and then Italian, a traveler keeps using Italian words when trying to speak Spanish. This is:",
+"c": [
+"Retrograde amnesia",
+"Retroactive interference",
+"Decay",
+"Proactive interference"
+],
+"a": 1,
+"w": [
+"That's memory loss from brain injury.",
+"Why it's correct: Retroactive interference: NEW learning disrupts recall of OLD information (Italian, learned later, intrudes on Spanish). Proactive interference: OLD learning disrupts NEW learning (e.g., writing last year's date in January).",
+"Decay is fading with time, not competition between similar memories.",
+"Proactive would be Spanish (older) disrupting Italian (newer)."
+],
+"h": [
+"New disrupts old.",
+"Retro = backward."
+]
+},
+{
+"t": "Memory errors",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "In Loftus's study, participants who saw a car stop at a stop sign later reported a yield sign after a misleading question. This shows:",
+"c": [
+"Retroactive interference from a new list",
+"The serial position effect",
+"Proactive interference",
+"The misinformation effect"
+],
+"a": 3,
+"w": [
+"This is specifically about misleading post-event information.",
+"That concerns list position.",
+"Old learning disrupting new isn't the mechanism here.",
+"Why it's correct: Post-event misleading information can be incorporated into memory, altering it. Memory is reconstructive, not a recording. Source-monitoring errors (forgetting where information came from) contribute. Even emotional 'flashbulb' memories (e.g., 9/11) feel vivid but are not more accurate."
+],
+"h": [
+"Misleading question.",
+"Memory is reconstructed."
+]
+},
+{
+"t": "Memory disorders",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "A man with long-term alcohol use confabulates and can't form new memories. Which nutrient deficiency underlies his condition?",
+"c": [
+"Vitamin D",
+"Thiamine (vitamin B1)",
+"Vitamin B12 (cobalamin)",
+"Iron"
+],
+"a": 1,
+"w": [
+"Vitamin D relates to calcium and bone.",
+"Why it's correct: Korsakoff's syndrome follows Wernicke's encephalopathy from thiamine deficiency (common in chronic alcoholism): anterograde and retrograde amnesia plus confabulation. Thiamine is a coenzyme for glucose metabolism (pyruvate dehydrogenase, α-ketoglutarate dehydrogenase, transketolase). Correction: Khan says thiamine 'converts carbohydrates into glucose'. It's needed to METABOLIZE glucose for energy, which neurons depend on.",
+"B12 deficiency causes anemia and neuropathy, not Korsakoff's.",
+"Iron deficiency causes anemia."
+],
+"h": [
+"Wernicke–Korsakoff.",
+"B1."
+]
+},
+{
+"t": "Aging",
+"s": "Khan Academy (MCAT Foundation 6)",
+"q": "Which ability tends to stay stable or improve with normal aging?",
+"c": [
+"Free recall of new lists",
+"Fluid intelligence and processing speed",
+"Divided attention",
+"Crystallized intelligence and semantic memory"
+],
+"a": 3,
+"w": [
+"Recall declines more than recognition.",
+"These DECLINE with age.",
+"Multitasking typically worsens with age.",
+"Why it's correct: Khan: recognition memory stays stable (27 vs 67), and semantic memory and vocabulary improve until ~60. Crystallized intelligence (accumulated knowledge) holds or rises. Fluid intelligence, processing speed, recall and divided attention decline. Older adults' experience aids practical problem-solving."
+],
+"h": [
+"Knowledge accumulates.",
+"Speed declines."
 ]
 }
 ]

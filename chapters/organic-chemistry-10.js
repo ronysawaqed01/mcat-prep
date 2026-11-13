@@ -320,6 +320,28 @@ window.CHAPTER_DATA["organic-chemistry-10"]={
 "Tautomers."
 ],
 "_fixed": 1
+},
+{
+"t": "Aromatic heterocycles",
+"s": "Khan Academy gap check",
+"q": "Why is pyridine basic but pyrrole is essentially non-basic?",
+"c": [
+"Pyridine is not aromatic",
+"Pyrrole's lone pair is aromatic",
+"Pyrrole's nitrogen is sp³ hybridized",
+"Pyrrole's nitrogen has no lone pair"
+],
+"a": 1,
+"w": [
+"Pyridine is aromatic, with 6 π electrons from the ring atoms.",
+"Why it's correct: In pyridine, the N lone pair sits in an sp² orbital in the ring plane, not part of the aromatic π system, so it's free to accept H⁺ (pKa of pyridinium ≈ 5.2). In pyrrole, the N lone pair occupies a p orbital and is part of the 6 π electrons (Hückel 4n + 2). Protonating it would destroy aromaticity, so pyrrole is a very weak base.",
+"Pyrrole's N is sp² so its lone pair can join the π system.",
+"It has one, but it's delocalized into the ring."
+],
+"h": [
+"Where is the lone pair?",
+"Hückel's rule."
+]
 }
 ]
 };

@@ -392,6 +392,28 @@ window.CHAPTER_DATA["organic-chemistry-09"]={
 "Slower."
 ],
 "_fixed": 1
+},
+{
+"t": "Amide synthesis",
+"s": "Khan Academy gap check",
+"q": "Why is DCC (dicyclohexylcarbodiimide) used to make amides directly from carboxylic acids and amines?",
+"c": [
+"It converts the amine into an acyl chloride",
+"It acts as a strong base that deprotonates the amine",
+"It reduces the acid to an aldehyde first",
+"It activates the acid's –OH"
+],
+"a": 3,
+"w": [
+"Acyl chlorides are made with SOCl₂ from acids.",
+"DCC is a coupling (dehydrating) agent, not a base.",
+"No reduction occurs.",
+"Why it's correct: Mixing an acid and an amine mainly gives an ammonium carboxylate salt (acid–base reaction). DCC converts the carboxylic acid OH into an O-acylisourea, an excellent leaving group, so the amine can attack the carbonyl (nucleophilic acyl substitution), releasing dicyclohexylurea. This is key in peptide synthesis."
+],
+"h": [
+"Activate the carbonyl.",
+"Peptide coupling."
+]
 }
 ]
 };

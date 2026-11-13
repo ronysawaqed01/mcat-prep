@@ -2,7 +2,8 @@ window.CHAPTER_DATA=window.CHAPTER_DATA||{};
 window.CHAPTER_DATA["psych-soc-12"]={
 "P": {
 "P1": "A study followed 5,000 adults for 20 years. Adults in the lowest income quintile had a life expectancy 10 years shorter than those in the highest, even after adjusting for smoking. Children of parents in the lowest quintile were 4 times more likely to remain there as adults. Correlation between neighborhood park access and BMI was r = −0.32 (p = 0.01).",
-"P2": "Researchers randomly assign 200 participants to receive either a mindfulness app or a placebo app for 8 weeks; neither participants nor the staff measuring anxiety know who got which. Mean anxiety falls from 20 to 14 in the mindfulness group and from 20 to 18 in the placebo group (p = 0.03)."
+"P2": "Researchers randomly assign 200 participants to receive either a mindfulness app or a placebo app for 8 weeks; neither participants nor the staff measuring anxiety know who got which. Mean anxiety falls from 20 to 14 in the mindfulness group and from 20 to 18 in the placebo group (p = 0.03).",
+"K1": "Ian's parents were factory workers in the working class. Ian began his career as a restaurant manager, was promoted to regional director, and eventually became CEO of a fast-food chain. His children attend elite private schools, take music lessons, and spend summers abroad; most of their friends' parents are executives."
 },
 "Q": [
 {
@@ -12,7 +13,7 @@ window.CHAPTER_DATA["psych-soc-12"]={
 "c": [
 "Caste systems allow high upward mobility",
 "Class systems allow mobility; caste systems don't",
-"Class systems are fully closed to movement",
+"Class systems are fully closed to any movement",
 "SES is determined by income alone"
 ],
 "a": 1,
@@ -35,7 +36,7 @@ window.CHAPTER_DATA["psych-soc-12"]={
 "p": "P1",
 "q": "Which term describes children remaining in the lowest quintile, and which type of mobility would escaping it represent?",
 "c": [
-"Meritocracy; horizontal intragenerational",
+"Meritocracy; horizontal intragenerational mobility",
 "Meritocracy; downward intergenerational",
 "Reproduction; downward intragenerational",
 "Reproduction of inequality; upward intergenerational"
@@ -111,7 +112,7 @@ window.CHAPTER_DATA["psych-soc-12"]={
 "c": [
 "A weak-to-moderate, significant negative correlation",
 "Proof that park access causes lower BMI",
-"A strong, significant positive correlation",
+"A strong, statistically significant positive correlation",
 "A non-significant negative correlation"
 ],
 "a": 0,
@@ -446,7 +447,7 @@ window.CHAPTER_DATA["psych-soc-12"]={
 "s": "Khan Academy notes + Anki deck",
 "q": "Which statement about confidence intervals is correct?",
 "c": [
-"A CI gives the probability the null is true",
+"A CI gives the probability that the null hypothesis is true",
 "Larger samples widen confidence intervals",
 "A CI for a difference containing 0 is non-significant",
 "A CI containing 0 means significance"
@@ -490,601 +491,358 @@ window.CHAPTER_DATA["psych-soc-12"]={
 "_fixed": 1
 },
 {
-"t": "Motivation",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ states that people have certain needs, and these needs are arranged in a hierarchy, with some needs being more primitive or basic than others.",
+"t": "Mobility",
+"s": "Khan Academy (MCAT Foundation 10)",
+"q": "Passage: Ian's rise from restaurant manager to CEO during his own career is:",
 "c": [
-"Relative deprivation theory",
-"Affordable Care Act (ACA)",
-"Maslow’s hierarchy of needs",
-"Social stratification"
+"Upward intergenerational mobility only",
+"Downward intergenerational mobility",
+"Upward intragenerational mobility",
+"Horizontal mobility"
 ],
 "a": 2,
 "w": [
-"“Relative deprivation theory” belongs to a different idea: Relative deprivation theory states that people seek to acquire something that others possess and which they believe they should have too.",
-"“Affordable Care Act (ACA)” belongs to a different idea: The Affordable Care Act (ACA) attempts to increase health insurance coverage rates and reduce the cost of health care.",
-"Correct. Maslow’s hierarchy of needs states that people have certain needs, and these needs are arranged in a hierarchy, with some needs being more primitive or basic than others. Khan Academy Link",
-"“Social stratification” belongs to a different idea: Social stratification is the system by which society ranks categories of people into a hierarchy."
+"The question asks about change within his career.",
+"He moved UP relative to his parents.",
+"Why it's correct: Intragenerational mobility: change in social position within one person's lifetime. Intergenerational mobility: change relative to one's parents. Ian shows both: upward intragenerational (manager → CEO) and upward intergenerational (working-class parents → upper class).",
+"Horizontal is a change of position within the same class level."
 ],
 "h": [
-"Topic: Motivation",
-"The answer has 4 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
+"Within one lifetime.",
+"Intra = within."
+],
+"p": "K1"
 },
 {
-"t": "Motivation",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the full realization of one’s talents and potential.",
+"t": "Social reproduction",
+"s": "Khan Academy (MCAT Foundation 10)",
+"q": "Passage: Ian's children's music lessons, travel and elite schooling build which resource that helps reproduce class advantage?",
 "c": [
-"Self-actualization",
-"Qualitative",
-"Ethnography",
-"Quantitative"
-],
-"a": 0,
-"w": [
-"Correct. Self-actualization is the full realization of one’s talents and potential. .0, via Wikimedia Commons Khan Academy Link",
-"“Qualitative” belongs to a different idea: Qualitative research gathers non-numerical data to analyze or determine patterns and themes.",
-"“Ethnography” belongs to a different idea: Ethnography is the systematic study of people and cultures.",
-"“Quantitative” belongs to a different idea: Quantitative research collects numerical data that can be analyzed statistically to determine relationships between variables."
-],
-"h": [
-"Topic: Motivation",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Personality",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ perspective of personality states that personality results from unconscious urges and desires.",
-"c": [
-"humanistic",
-"behaviorist perspective",
-"psychoanalytic",
-"our personality develops as a result of operant conditioning"
+"Economic capital only",
+"False consciousness",
+"Cultural capital",
+"Human capital through manual labor"
 ],
 "a": 2,
 "w": [
-"“humanistic” belongs to a different idea: The humanistic perspective of personality emphasizes the internal feelings of healthy individuals as they strive for happiness and self-realization.",
-"“behaviorist perspective” belongs to a different idea: The behaviorist perspective of personality states that our personality develops as a result of operant conditioning.",
-"Correct. The psychoanalytic perspective of personality states that personality results from unconscious urges and desires. Freud, Jung, Adler, and Horney - Psychoanalytic Perspective emphasizes childhood experiences and the unconscious mind, with major theorists including Freud, Erikson, and Jung. - Humanistic Perspective emphasizes psychological growth, free will, and personal awareness, with major theorists including Maslow and Rogers. - Trait Perspective focuses on identifying and measuring individual personality traits. - Social…",
-"“our personality develops as a result of operant conditioning” belongs to a different idea: The behaviorist perspective of personality states that our personality develops as a result of operant conditioning."
+"Lessons and travel convert money into CULTURAL capital.",
+"That's a Marxist concept about workers' perceptions.",
+"Why it's correct: Bourdieu's capitals: economic (money), cultural (knowledge, tastes, credentials and manners valued by elites) and social (networks; here, executive connections). Through social reproduction, these advantages pass across generations: children of the wealthy tend to stay wealthy (Khan).",
+"Not described here."
 ],
 "h": [
-"Topic: Personality",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
+"Tastes and credentials.",
+"Bourdieu."
+],
+"p": "K1"
 },
 {
-"t": "Personality",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The psychoanalytic perspective of personality states that personality results from _____.",
+"t": "Social reproduction",
+"s": "Khan Academy (MCAT Foundation 10)",
+"q": "Passage: the children's friendships with executives' families provide which resource?",
 "c": [
-"our personality develops as a result of operant conditioning",
-"humanistic",
-"behaviorist perspective",
-"unconscious urges and desires"
+"Ascribed status",
+"Meritocracy",
+"Cultural capital (tastes and credentials)",
+"Social capital"
 ],
 "a": 3,
 "w": [
-"“our personality develops as a result of operant conditioning” belongs to a different idea: The behaviorist perspective of personality states that our personality develops as a result of operant conditioning.",
-"“humanistic” belongs to a different idea: The humanistic perspective of personality emphasizes the internal feelings of healthy individuals as they strive for happiness and self-realization.",
-"“behaviorist perspective” belongs to a different idea: The behaviorist perspective of personality states that our personality develops as a result of operant conditioning.",
-"Correct. The psychoanalytic perspective of personality states that personality results from unconscious urges and desires. Freud, Jung, Adler, and Horney - Psychoanalytic Perspective emphasizes childhood experiences and the unconscious mind, with major theorists including Freud, Erikson, and Jung. - Humanistic Perspective emphasizes psychological growth, free will, and personal awareness, with major theorists including Maslow and Rogers. - Trait Perspective focuses on identifying and measuring individual personality traits. - Social…"
+"That's an assigned status, not a network resource.",
+"Meritocracy is advancement by ability, the opposite of network advantage.",
+"Cultural capital is knowledge and tastes, not connections.",
+"Why it's correct: Social capital = the value of social networks and relationships (who you know) that provide information, opportunities and support. Strong ties provide support; weak ties often provide job leads (Granovetter)."
 ],
 "h": [
-"Topic: Personality",
-"The answer has 4 word(s) and starts with “U”",
-"Re-read the full card in the explanation after answering."
-]
+"Who you know.",
+"Networks."
+],
+"p": "K1"
 },
 {
-"t": "Personality",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ perspective of personality emphasizes the internal feelings of healthy individuals as they strive for happiness and self-realization.",
+"t": "Stratification systems",
+"s": "Khan Academy (MCAT Foundation 10)",
+"q": "How does a caste system compare with a class system?",
 "c": [
-"behaviorist perspective",
-"humanistic",
-"Self-actualization",
-"psychoanalytic"
-],
-"a": 1,
-"w": [
-"“behaviorist perspective” belongs to a different idea: The behaviorist perspective of personality states that our personality develops as a result of operant conditioning.",
-"Correct. The humanistic perspective of personality emphasizes the internal feelings of healthy individuals as they strive for happiness and self-realization. Maslow’s hierarchy of needs and Rogers’s unconditional positive regard flow from the humanistic view of personality Psychoanalytic Perspective emphasizes childhood experiences and the unconscious mind, with major theorists including Freud, Erikson, and Jung. Humanistic Perspective emphasizes psychological growth, free will, and personal awareness, with major theorists including Maslow and Rogers. Trait Perspective…",
-"“Self-actualization” belongs to a different idea: Self-actualization is the full realization of one’s talents and potential.",
-"“psychoanalytic” belongs to a different idea: The psychoanalytic perspective of personality states that personality results from unconscious urges and desires."
-],
-"h": [
-"Topic: Personality",
-"The answer has 1 word(s) and starts with “H”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Personality",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (... perspective) of personality states that our personality develops as a result of operant conditioning.",
-"c": [
-"humanistic",
-"psychoanalytic",
-"unconscious urges and desires",
-"behaviorist perspective"
-],
-"a": 3,
-"w": [
-"“humanistic” belongs to a different idea: The humanistic perspective of personality emphasizes the internal feelings of healthy individuals as they strive for happiness and self-realization.",
-"“psychoanalytic” belongs to a different idea: The psychoanalytic perspective of personality states that personality results from unconscious urges and desires.",
-"“unconscious urges and desires” belongs to a different idea: The psychoanalytic perspective of personality states that personality results from unconscious urges and desires.",
-"Correct. The behaviorist perspective of personality states that our personality develops as a result of operant conditioning. 1)Behaviorism theory centers around observable and measurable behavior that is learned through conditioning and reinforcement. 2)Behaviorists believe that individuals are born as blank slates, and learning can occur through the right rewards and punishments."
-],
-"h": [
-"Topic: Personality",
-"The answer has 2 word(s) and starts with “B”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Research in Psychology",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (... variable) is the variable that is changed or controlled in a scientific experiment.",
-"c": [
-"the variable a researcher is studying",
-"correlational study",
-"independent variable",
-"correlation coefficient"
-],
-"a": 2,
-"w": [
-"“the variable a researcher is studying” belongs to a different idea: The dependent variable is the variable a researcher is studying.",
-"“correlational study” belongs to a different idea: A correlational study is a type of research design that looks at the relationships between two or more variables.",
-"Correct. The independent variable is the variable that is changed or controlled in a scientific experiment. YouTube Link",
-"“correlation coefficient” belongs to a different idea: A correlation coefficient describes the linear relationship between two variables and describes the direction and strength of the relationship."
-],
-"h": [
-"Topic: Research in Psychology",
-"The answer has 2 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Research in Psychology",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The _____ (... variable) is the variable a researcher is studying.",
-"c": [
-"dependent variable",
-"correlational study",
-"social stratification",
-"correlation coefficient"
+"Caste: closed, ascribed; class: more open, achievable",
+"Both allow equal mobility",
+"Class systems are more stable than caste systems",
+"Caste: open, achieved; class: closed"
 ],
 "a": 0,
 "w": [
-"Correct. The dependent variable is the variable a researcher is studying. YouTube Link",
-"“correlational study” belongs to a different idea: A correlational study is a type of research design that looks at the relationships between two or more variables.",
-"“social stratification” belongs to a different idea: Spatial inequality is social stratification across territories.",
-"“correlation coefficient” belongs to a different idea: A correlation coefficient describes the linear relationship between two variables and describes the direction and strength of the relationship."
+"Why it's correct: Caste systems assign status at birth with little mobility (high stability). Class systems allow movement through education and work (achieved status), with more mobility but less social stability (Khan). Meritocracy is an idealized system where advancement is based purely on ability.",
+"Caste systems severely restrict mobility.",
+"Khan notes class systems have LESS stability.",
+"This is reversed."
 ],
 "h": [
-"Topic: Research in Psychology",
-"The answer has 2 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
+"Birth-assigned.",
+"Mobility vs stability."
 ]
 },
 {
-"t": "Research in Psychology",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... validity) refers to how well an experiment is done, especially whether it avoids confounding variables that affect the measurements.",
+"t": "Poverty",
+"s": "Khan Academy (MCAT Foundation 10)",
+"q": "A family earning $20/day in a country where the median income is $80/day may be considered poor under which definition?",
 "c": [
-"Internal validity",
-"Ecological validity",
-"External validity",
-"Social reproduction"
-],
-"a": 0,
-"w": [
-"Correct. Internal validity refers to how well an experiment is done, especially whether it avoids confounding variables that affect the measurements. YouTube Link",
-"“Ecological validity” belongs to a different idea: Ecological validity refers to the extent to which the findings of a research study are able to be generalized to real-life settings.",
-"“External validity” belongs to a different idea: External validity refers to the ability of a study to be generalized to the population that it describes.",
-"“Social reproduction” belongs to a different idea: Social reproduction is the passing on of social inequality, especially poverty, from one generation to the next."
-],
-"h": [
-"Topic: Research in Psychology",
-"The answer has 2 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Research in Psychology",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... validity) refers to the ability of a study to be generalized to the population that it describes.",
-"c": [
-"Internal validity",
-"External validity",
-"Prevalence",
-"Ecological validity"
-],
-"a": 1,
-"w": [
-"“Internal validity” belongs to a different idea: Internal validity refers to how well an experiment is done, especially whether it avoids confounding variables that affect the measurements.",
-"Correct. External validity refers to the ability of a study to be generalized to the population that it describes. YouTube Link",
-"“Prevalence” belongs to a different idea: Prevalence is the number of cases of a disease per population.",
-"“Ecological validity” belongs to a different idea: Ecological validity refers to the extent to which the findings of a research study are able to be generalized to real-life settings."
-],
-"h": [
-"Topic: Research in Psychology",
-"The answer has 2 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Statistics in Psychology",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The average of a set of numbers is called the _____.",
-"c": [
-"mode",
-"median",
-"territories",
-"mean"
-],
-"a": 3,
-"w": [
-"“mode” belongs to a different idea: The number which appears most often in a set of numbers is called the mode.",
-"“median” belongs to a different idea: In a data set, the median is the middle number; found by ordering all data points and picking out the one in the middle.",
-"“territories” belongs to a different idea: Spatial inequality is social stratification across territories.",
-"Correct. The average of a set of numbers is called the mean. If you have a skewed distribution, the median is often the best measure of central tendency. When you have ordinal data, the median or mode is usually the best choice. Khan Academy Link"
-],
-"h": [
-"Topic: Statistics in Psychology",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Statistics in Psychology",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: In a data set, the _____ is the middle number; found by ordering all data points and picking out the one in the middle.",
-"c": [
-"mean",
-"territories",
-"median",
-"mode"
-],
-"a": 2,
-"w": [
-"“mean” belongs to a different idea: The average of a set of numbers is called the mean.",
-"“territories” belongs to a different idea: Spatial inequality is social stratification across territories.",
-"Correct. In a data set, the median is the middle number; found by ordering all data points and picking out the one in the middle. Or, if there are two middle numbers, take the mean of those two numbers If you have a skewed distribution, the median is often the best measure of central tendency. When you have ordinal data, the median or mode is usually the best choice. Khan Academy Link",
-"“mode” belongs to a different idea: The number which appears most often in a set of numbers is called the mode."
-],
-"h": [
-"Topic: Statistics in Psychology",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Statistics in Psychology",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The number which appears most often in a set of numbers is called the _____.",
-"c": [
-"territories",
-"mode",
-"mean",
-"median"
-],
-"a": 1,
-"w": [
-"“territories” belongs to a different idea: Spatial inequality is social stratification across territories.",
-"Correct. The number which appears most often in a set of numbers is called the mode. If you have a skewed distribution, the median is often the best measure of central tendency. When you have ordinal data, the median or mode is usually the best choice. Khan Academy Link",
-"“mean” belongs to a different idea: The average of a set of numbers is called the mean.",
-"“median” belongs to a different idea: In a data set, the median is the middle number; found by ordering all data points and picking out the one in the middle."
-],
-"h": [
-"Topic: Statistics in Psychology",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Research in Psychology",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: The probability of a/an _____ event does not change based on the outcomes of other events.",
-"c": [
-"mode",
-"territories",
-"independent",
-"meritocracy"
-],
-"a": 2,
-"w": [
-"“mode” belongs to a different idea: The number which appears most often in a set of numbers is called the mode.",
-"“territories” belongs to a different idea: Spatial inequality is social stratification across territories.",
-"Correct. The probability of a/an independent event does not change based on the outcomes of other events. The independent variable belongs on the x-axis (horizontal line) of the graph and the dependent variable belongs on the y-axis (vertical line). Khan Academy Link",
-"“meritocracy” belongs to a different idea: Advancement up the social ladder based on intellectual talent and achievement occurs in a meritocracy."
-],
-"h": [
-"Topic: Research in Psychology",
-"The answer has 1 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Research in Psychology",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ use a known distribution to determine whether the null hypothesis can be rejected.",
-"c": [
-"Hypothesis tests",
-"Qualitative",
-"Intersectional theory",
-"Quantitative"
-],
-"a": 0,
-"w": [
-"Correct. Hypothesis tests use a known distribution to determine whether the null hypothesis can be rejected. Khan Academy Link",
-"“Qualitative” belongs to a different idea: Qualitative research gathers non-numerical data to analyze or determine patterns and themes.",
-"“Intersectional theory” belongs to a different idea: Intersectional theory asserts that people are often disadvantaged by multiple sources of oppression: their race, class, gender identity, sexual orientation, religion, and other identity markers.",
-"“Quantitative” belongs to a different idea: Quantitative research collects numerical data that can be analyzed statistically to determine relationships between variables."
-],
-"h": [
-"Topic: Research in Psychology",
-"The answer has 2 word(s) and starts with “H”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Stratification",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the system by which society ranks categories of people into a hierarchy.",
-"c": [
-"Social exclusion",
 "Relative poverty",
-"Social mobility",
-"Social stratification"
+"Absolute poverty",
+"Downward mobility",
+"Social exclusion"
 ],
-"a": 3,
+"a": 0,
 "w": [
-"“Social exclusion” belongs to a different idea: Social exclusion is a sense of powerlessness when individuals feel alienated from society.",
-"“Relative poverty” belongs to a different idea: Relative poverty is the condition in which people lack the minimum amount of income needed in order to maintain the average standard of living in the society in which they live.",
-"“Social mobility” belongs to a different idea: Social mobility is the movement of individuals, families, households, or other categories of people within or between social strata in a society.",
-"Correct. Social stratification is the system by which society ranks categories of people into a hierarchy. This is based on social class, social status, and power. Social class = primarily economically based, wealthiest at top and poorest at bottom Social status = prestige arising from certain careers or achievements, even if it does not lead to wealth Power = ability to influence others, may be increased via certain careers or achievements Khan Academy Link"
+"Why it's correct: Absolute poverty: below a fixed threshold needed for basic survival (e.g., ~$2/day globally). Relative poverty: lacking resources compared with others in the society (e.g., <60% of median income, per Khan), so a family can't fully participate (education, transport, social activities).",
+"$20/day is well above typical absolute thresholds.",
+"Mobility describes movement, not a poverty definition.",
+"Exclusion is broader marginalization; relative poverty is the income measure here."
 ],
 "h": [
-"Topic: Social Stratification",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Compared with others.",
+"60% of median."
 ]
 },
 {
-"t": "Social Stratification",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is a sense of powerlessness when individuals feel alienated from society.",
+"t": "Poverty",
+"s": "Khan Academy (MCAT Foundation 10)",
+"q": "Which describes the US wealth distribution figures Khan presents?",
 "c": [
-"Social mobility",
-"Social exclusion",
-"Social stratification",
-"Relative poverty"
+"Wealth is evenly split across quintiles",
+"Top 20% hold ~72%; bottom 20% ~3%",
+"The bottom 20% hold about 72%",
+"Income and wealth inequality are identical"
 ],
 "a": 1,
 "w": [
-"“Social mobility” belongs to a different idea: Social mobility is the movement of individuals, families, households, or other categories of people within or between social strata in a society.",
-"Correct. Social exclusion is a sense of powerlessness when individuals feel alienated from society. Khan Academy Link",
-"“Social stratification” belongs to a different idea: Social stratification is the system by which society ranks categories of people into a hierarchy.",
-"“Relative poverty” belongs to a different idea: Relative poverty is the condition in which people lack the minimum amount of income needed in order to maintain the average standard of living in the society in which they live."
+"Wealth is highly concentrated.",
+"Why it's correct: Wealth (assets) is far more unequal than income. Khan cites the top 20% holding ~72% and the bottom ~3% (figures vary by year, and recent estimates put the top 20% even higher). Inequality also shows up by gender (the pay gap and the glass ceiling).",
+"This is reversed.",
+"Wealth inequality exceeds income inequality."
 ],
 "h": [
-"Topic: Social Stratification",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Highly concentrated.",
+"Assets."
 ]
 },
 {
-"t": "Social Stratification",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the burden or degree of illness associated with a given disease.",
+"t": "Exclusion",
+"s": "Khan Academy (MCAT Foundation 10)",
+"q": "Which describes social exclusion as distinct from residential segregation?",
 "c": [
-"Morbidity",
-"Qualitative",
-"Incidence",
-"Prevalence"
-],
-"a": 0,
-"w": [
-"Correct. Morbidity is the burden or degree of illness associated with a given disease. YouTube Link",
-"“Qualitative” belongs to a different idea: Qualitative research gathers non-numerical data to analyze or determine patterns and themes.",
-"“Incidence” belongs to a different idea: Incidence is the number of new cases of a disease per population at risk.",
-"“Prevalence” belongs to a different idea: Prevalence is the number of cases of a disease per population."
-],
-"h": [
-"Topic: Social Stratification",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Stratification",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The _____ attempts to increase health insurance coverage rates and reduce the cost of health care.",
-"c": [
-"Maslow’s hierarchy of needs",
-"Relative deprivation theory",
-"Affordable Care Act (ACA)",
-"There's clustering of different groups"
+"Moving between social classes",
+"Groups voluntarily choosing to live near one another",
+"External forces push individuals to society's fringes",
+"Equal access to all institutions"
 ],
 "a": 2,
 "w": [
-"“Maslow’s hierarchy of needs” belongs to a different idea: Maslow’s hierarchy of needs states that people have certain needs, and these needs are arranged in a hierarchy, with some needs being more primitive or basic than others.",
-"“Relative deprivation theory” belongs to a different idea: Relative deprivation theory states that people seek to acquire something that others possess and which they believe they should have too.",
-"Correct. The Affordable Care Act (ACA) attempts to increase health insurance coverage rates and reduce the cost of health care. ex, - Americans with pre-existing conditions are protected against discrimination of coverage or renewal - Adult children can be covered to the age of 26 under their parents' policies - Higher premium rates based on gender are now prohibited Khan Academy Link",
-"“There's clustering of different groups” belongs to a different idea: What is Concentration segregation? There's clustering of different groups"
+"That's mobility.",
+"That's voluntary clustering, not exclusion.",
+"Why it's correct: Social exclusion: individuals are pushed to the margins by multiple external factors (poverty, discrimination by race, gender, sexuality, citizenship), linked to ill health and crime. Segregation: separating groups (often spatially) with separate resources within the same society (Khan).",
+"Exclusion means LACK of access."
 ],
 "h": [
-"Topic: Social Stratification",
-"The answer has 4 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
+"Pushed to the margins.",
+"Multiple factors."
 ]
 },
 {
-"t": "Social Stratification",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ covers patients in significant financial need.",
+"t": "Segregation",
+"s": "Khan Academy (MCAT Foundation 10)",
+"q": "On the dissimilarity index of residential segregation, what does a score of 0 mean?",
 "c": [
-"Quantitative",
-"Ethnography",
-"Qualitative",
-"Medicaid"
+"Half of residents are minorities",
+"The group lives entirely downtown",
+"Complete segregation",
+"Perfect integration (even distribution)"
 ],
 "a": 3,
 "w": [
-"“Quantitative” belongs to a different idea: Quantitative research collects numerical data that can be analyzed statistically to determine relationships between variables.",
-"“Ethnography” belongs to a different idea: Ethnography is the systematic study of people and cultures.",
-"“Qualitative” belongs to a different idea: Qualitative research gathers non-numerical data to analyze or determine patterns and themes.",
-"Correct. Medicaid covers patients in significant financial need. Examples include: children, pregnant women, the elderly, the disabled, parents with dependent children who have no other way to pay for health care. Khan Academy Link"
+"The index measures distribution, not group size.",
+"That's the centralization dimension.",
+"Complete segregation is 100.",
+"Why it's correct: The index runs 0–100: 0 = groups evenly distributed across neighborhoods; 100 = complete segregation, the % of one group that would have to move to achieve evenness. Correction: Khan's video says 100 means 'perfect distribution', which is backwards. Massey & Denton's dimensions: evenness, exposure, concentration (how small an area a group occupies), centralization (nearness to the city center) and clustering (adjacent enclaves). Khan also conflates concentration with clustering."
 ],
 "h": [
-"Topic: Social Stratification",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
+"0 vs 100.",
+"Evenness."
 ]
 },
 {
-"t": "Social Perception",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the systematic study of people and cultures.",
+"t": "Environmental justice",
+"s": "Khan Academy (MCAT Foundation 10)",
+"q": "Higher asthma rates in low-income and minority neighborhoods near highways and factories illustrate:",
 "c": [
-"Ethnography",
-"External validity",
-"Qualitative",
-"Ecological validity"
+"Environmental injustice",
+"Medicalization",
+"Cultural capital (tastes and credentials)",
+"Upward mobility"
 ],
 "a": 0,
 "w": [
-"Correct. Ethnography is the systematic study of people and cultures. Qualitative research methodology: uses observation and interview to understand a culture's behaviors and beliefs. Example: An anthropologist travels to an island and researches its people by living within the society and observing/participating in their culture. YouTube Link",
-"“External validity” belongs to a different idea: External validity refers to the ability of a study to be generalized to the population that it describes.",
-"“Qualitative” belongs to a different idea: Qualitative research gathers non-numerical data to analyze or determine patterns and themes.",
-"“Ecological validity” belongs to a different idea: Ecological validity refers to the extent to which the findings of a research study are able to be generalized to real-life settings."
+"Why it's correct: Environmental justice addresses the unequal distribution of environmental burdens (pollutants, particulates, ozone) on disadvantaged populations, which correlates with conditions like asthma and obesity (Khan). It's an example of how stratification shapes health.",
+"That's defining conditions as medical.",
+"Cultural capital is knowledge and tastes.",
+"Mobility concerns changing social position."
 ],
 "h": [
-"Topic: Social Perception",
-"The answer has 1 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
+"Pollution burden.",
+"Disadvantaged groups."
 ]
 },
 {
-"t": "Social Structure",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: What is Concentration segregation? _____",
+"t": "Global inequality",
+"s": "Khan Academy (MCAT Foundation 10)",
+"q": "Khan compares maternal mortality across regions. Which comparison is accurate?",
 "c": [
-"Segregation + Clustering in a central area",
-"Affordable Care Act (ACA)",
-"There's clustering of different groups",
-"Change in social class between generations"
+"Higher rates in Europe than Africa",
+"Equal rates worldwide",
+"~10/100k Europe vs >700/100k Africa",
+"~700 per 100,000 in Northern Europe"
 ],
 "a": 2,
 "w": [
-"“Segregation + Clustering in a central area” belongs to a different idea: What is Centralization segregation? Segregation + Clustering in a central area",
-"“Affordable Care Act (ACA)” belongs to a different idea: The Affordable Care Act (ACA) attempts to increase health insurance coverage rates and reduce the cost of health care.",
-"Correct. What is Concentration segregation? There's clustering of different groups Concentration of people into different residential groups Latinos, Blacks, Jewish",
-"“Change in social class between generations” belongs to a different idea: What is Intergenerational mobility? Change in social class between generations."
+"This is reversed.",
+"There are huge regional differences.",
+"Why it's correct: Maternal deaths: ~10 per 100,000 births in Europe vs ~700+ in Central and Western Africa, roughly a 70-fold difference (Khan). Globally, the richest fifth receive ~83% of income and the poorest fifth ~1.4%. Life expectancy can be ~51–52 years in the poorest countries.",
+"Northern Europe is ~10–20."
 ],
 "h": [
-"Topic: Social Structure",
-"The answer has 5 word(s) and starts with “T”",
-"Re-read the full card in the explanation after answering."
+"Seventy-fold difference.",
+"Per 100,000 births."
 ]
 },
 {
-"t": "Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Experimental studies involve _____.",
+"t": "Health disparities",
+"s": "Khan Academy (MCAT Foundation 10)",
+"q": "Which statement about US healthcare disparities matches Khan's discussion?",
 "c": [
-"significant financial need",
-"correlational study",
-"correlation coefficient",
-"manipulation of variables"
+"Disparities disappear once insurance is equal",
+"Rural areas have more high-quality services",
+"Occupation has no link to health",
+"Gaps persist after adjusting for income"
 ],
 "a": 3,
 "w": [
-"“significant financial need” belongs to a different idea: Medicaid covers patients in significant financial need.",
-"“correlational study” belongs to a different idea: A correlational study is a type of research design that looks at the relationships between two or more variables.",
-"“correlation coefficient” belongs to a different idea: A correlation coefficient describes the linear relationship between two variables and describes the direction and strength of the relationship.",
-"Correct. Experimental studies involve manipulation of variables. Independent and Dependent variables"
+"Disparities persist even with equal insurance.",
+"Quality services cluster in wealthy urban areas.",
+"Dangerous occupations raise disease risk.",
+"Why it's correct: Disparities persist after adjusting for economic factors: minorities are less likely to receive standard care and treatment for life-threatening conditions. High-quality services cluster in wealthy areas. Occupational risks (e.g., coal miners and black lung disease) and gender differences also matter."
 ],
 "h": [
-"Topic: Behavior",
-"The answer has 3 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
+"Even after adjustment.",
+"Access and quality."
 ]
 },
 {
-"t": "Statistics in Psychology",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: A _____ describes the linear relationship between two variables and describes the direction and strength of the relationship.",
+"t": "Intersectionality",
+"s": "Khan Academy (MCAT Foundation 10)",
+"q": "An African American Buddhist woman faces overlapping disadvantages from her race, religion and gender. Which concept captures this?",
 "c": [
-"social stratification",
-"correlation coefficient",
-"manipulation of variables",
-"correlational study"
+"False consciousness",
+"Intersectionality",
+"Social reproduction",
+"Double consciousness"
 ],
 "a": 1,
 "w": [
-"“social stratification” belongs to a different idea: Spatial inequality is social stratification across territories.",
-"Correct. A correlation coefficient describes the linear relationship between two variables and describes the direction and strength of the relationship. A correlation coefficient is also called an \"r value\" Ranges from -1 to 1",
-"“manipulation of variables” belongs to a different idea: Experimental studies involve manipulation of variables.",
-"“correlational study” belongs to a different idea: A correlational study is a type of research design that looks at the relationships between two or more variables."
+"That's a Marxist misperception of class interests.",
+"Why it's correct: Intersectionality (coined by Kimberlé Crenshaw in 1989 as a feminist theory) holds that multiple social identities interact to create compounded, unique experiences of oppression or privilege, not simply the sum of separate effects (Khan).",
+"That's inequality passing across generations.",
+"Du Bois's concept of seeing oneself through others' eyes."
 ],
 "h": [
-"Topic: Statistics in Psychology",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
+"Overlapping identities.",
+"Crenshaw."
 ]
 },
 {
-"t": "Research in Psychology",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: A _____ is a type of research design that looks at the relationships between two or more variables.",
+"t": "Class consciousness",
+"s": "Khan Academy (MCAT Foundation 10)",
+"q": "Workers who realize they share interests against factory owners and organize to resist exploitation have developed:",
 "c": [
-"manipulation of variables",
-"Quantitative",
-"correlation coefficient",
-"correlational study"
+"False consciousness",
+"Class consciousness",
+"Anomie",
+"Meritocracy"
 ],
-"a": 3,
+"a": 1,
 "w": [
-"“manipulation of variables” belongs to a different idea: Experimental studies involve manipulation of variables.",
-"“Quantitative” belongs to a different idea: Quantitative research collects numerical data that can be analyzed statistically to determine relationships between variables.",
-"“correlation coefficient” belongs to a different idea: A correlation coefficient describes the linear relationship between two variables and describes the direction and strength of the relationship.",
-"Correct. A correlational study is a type of research design that looks at the relationships between two or more variables. Important: while association between variables may be assessed, causal relationships cannot be determined by correlational studies."
+"False consciousness is the OPPOSITE: not recognizing class interests.",
+"Why it's correct: Marx: the bourgeoisie own the means of production; the proletariat sell labor. Class consciousness = awareness of shared class position and interests, leading to collective action. False consciousness = adopting beliefs that serve the ruling class against one's own interests.",
+"Anomie (Durkheim) is normlessness.",
+"Meritocracy is advancement by merit, not class solidarity."
 ],
 "h": [
-"Topic: Research in Psychology",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
+"Shared interests.",
+"Collective action."
 ]
 },
 {
-"t": "Research in Sociology",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ research collects numerical data that can be analyzed statistically to determine relationships between variables.",
+"t": "Discrimination",
+"s": "Khan Academy (MCAT Foundation 10)",
+"q": "71% of respondents in a national survey hid their gender identity to avoid discrimination. This finding best illustrates:",
 "c": [
-"Quantitative",
-"correlational study",
-"Qualitative",
-"Internal validity"
+"Upward social mobility",
+"Cultural relativism",
+"Anticipated discrimination shaping behavior",
+"Institutional discrimination being eliminated"
+],
+"a": 2,
+"w": [
+"This is about avoiding discrimination, not mobility.",
+"That's understanding cultures in context.",
+"Why it's correct: Khan's discrimination article cites the National Transgender Discrimination Survey (6,450 respondents; 71% hid their identity). Fear of discrimination leads people to conceal identities, with mental and physical health costs. Related to stigma and social exclusion.",
+"Concealment suggests discrimination persists."
+],
+"h": [
+"Concealment.",
+"Fear of mistreatment."
+]
+},
+{
+"t": "Prestige & power",
+"s": "Kaplan + Anki deck + Khan Academy (MCAT Foundation 10)",
+"q": "Which statement correctly distinguishes power, prestige and privilege?",
+"c": [
+"Influence; respect; unearned advantage",
+"Privilege is advantage earned by merit",
+"Power and prestige are identical concepts",
+"Prestige is the amount of money one has"
 ],
 "a": 0,
 "w": [
-"Correct. Quantitative research collects numerical data that can be analyzed statistically to determine relationships between variables. This is in contrast to qualitative research, which gathers non-numerical data (writing, cultural practices, etc.) to analyze patterns or themes. Examples of quantitative research would be the U.S. Census, or research around median incomes in a given area, life expectancy, etc.",
-"“correlational study” belongs to a different idea: A correlational study is a type of research design that looks at the relationships between two or more variables.",
-"“Qualitative” belongs to a different idea: Qualitative research gathers non-numerical data to analyze or determine patterns and themes.",
-"“Internal validity” belongs to a different idea: Internal validity refers to how well an experiment is done, especially whether it avoids confounding variables that affect the measurements."
+"Why it's correct: Weber's dimensions of stratification include class (economic), status (prestige: social honor attached to positions like physician) and power (the ability to achieve goals despite resistance). Privilege is unearned advantage held by dominant groups. These shape who faces prejudice (Khan).",
+"Privilege is UNEARNED by definition.",
+"One can have prestige without power and vice versa.",
+"That's wealth or income."
 ],
 "h": [
-"Topic: Research in Sociology",
-"The answer has 1 word(s) and starts with “Q”",
-"Re-read the full card in the explanation after answering."
+"Influence, respect, unearned advantage.",
+"Weber."
+]
+},
+{
+"t": "Poverty",
+"s": "Kaplan + Anki deck + Khan Academy (MCAT Foundation 10)",
+"q": "Which describes the poverty 'trap' or cycle?",
+"c": [
+"Poverty always ends within one generation",
+"Poverty is caused only by personal choices",
+"Education has no effect on mobility",
+"Poverty limits education, which perpetuates it"
+],
+"a": 3,
+"w": [
+"Poverty often persists across generations.",
+"Structural factors play major roles.",
+"Education is a key route to mobility.",
+"Why it's correct: Low income → poor schools, nutrition and health → fewer job opportunities → continued poverty across generations (a form of social reproduction). Spatial inequality (poor neighborhoods) and global inequality reinforce it."
+],
+"h": [
+"Self-reinforcing.",
+"Structural factors."
 ]
 }
 ]

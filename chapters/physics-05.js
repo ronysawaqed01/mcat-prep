@@ -602,6 +602,28 @@ window.CHAPTER_DATA["physics-05"]={
 "F = qE.",
 "a = F/m."
 ]
+},
+{
+"t": "Charging",
+"s": "Khan Academy gap check",
+"q": "Rubbing a balloon on hair leaves the balloon negatively charged. What happened?",
+"c": [
+"Electrons moved from hair to balloon",
+"Protons moved from the balloon to the hair",
+"The balloon became a conductor",
+"Charge was created by friction"
+],
+"a": 0,
+"w": [
+"Why it's correct: Charging by friction (triboelectric effect) moves electrons between materials with different electron affinities; protons don't move. The balloon gains electrons (−) and the hair loses them (+). Total charge is conserved. The same idea underlies static shocks.",
+"Protons are bound in nuclei; electrons transfer.",
+"The balloon stays an insulator; that's why the charge stays put.",
+"Charge is conserved; it's only transferred."
+],
+"h": [
+"Electrons move.",
+"Conservation of charge."
+]
 }
 ]
 };

@@ -2,7 +2,8 @@ window.CHAPTER_DATA=window.CHAPTER_DATA||{};
 window.CHAPTER_DATA["psych-soc-06"]={
 "P": {
 "P1": "Jordan, 15, is trying out different groups, styles and future careers and isn't sure who he is. His 70-year-old grandmother reflects on her life with satisfaction. His 2-year-old cousin insists on doing everything himself. Jordan's 10-year-old sister reasons that stealing is wrong 'because you'll get punished,' while his father says laws exist to protect people's rights, but some higher principles can override unjust laws.",
-"P2": "A psychologist describes four clients. Client A, angry at her boss, yells at her younger brother. Client B, who failed an exam, says the test was unfair anyway. Client C, who feels attracted to a coworker, accuses the coworker of flirting with him. Client D can't remember a traumatic childhood event."
+"P2": "A psychologist describes four clients. Client A, angry at her boss, yells at her younger brother. Client B, who failed an exam, says the test was unfair anyway. Client C, who feels attracted to a coworker, accuses the coworker of flirting with him. Client D can't remember a traumatic childhood event.",
+"K1": "A therapist describes four clients. Client 1, after failing an exam, gives a detailed lecture on the statistical flaws of the test, showing no emotion. Client 2, angry at her boss, yells at her younger brother at home. Client 3, stressed by a new baby sibling, starts wetting the bed again at age 6. Client 4 insists he has no drinking problem even after his third DUI."
 },
 "Q": [
 {
@@ -37,7 +38,7 @@ window.CHAPTER_DATA["psych-soc-06"]={
 "Internal vs external control; giving up after uncontrollable failure",
 "A brain region; frequently asking others for help",
 "A personality trait; asking for help often",
-"Internal locus means blaming luck; helplessness is a skill"
+"Internal locus means blaming luck; helplessness is a learned skill"
 ],
 "a": 0,
 "w": [
@@ -132,7 +133,7 @@ window.CHAPTER_DATA["psych-soc-06"]={
 "s": "Khan Academy notes + Anki deck",
 "q": "What is Vygotsky's zone of proximal development?",
 "c": [
-"Skills a child has already mastered",
+"Skills a child has already mastered on her own",
 "A specific area of the brain",
 "What a learner can do with guidance but not alone",
 "Skills that no one can learn"
@@ -157,7 +158,7 @@ window.CHAPTER_DATA["psych-soc-06"]={
 "q": "Which statement about Mead and Cooley is correct?",
 "c": [
 "Self-image comes from how we think others see us",
-"Cooley: the 'I' is the socialized self",
+"Cooley: the 'I' is the socialized, conforming self",
 "Mead: the self is innate at birth",
 "Cooley: the self is purely biological"
 ],
@@ -231,7 +232,7 @@ window.CHAPTER_DATA["psych-soc-06"]={
 "c": [
 "Jung: the inferiority complex",
 "Jung: collective unconscious and archetypes",
-"Adler: archetypes and persona",
+"Adler: the collective archetypes and persona",
 "Horney: agreed fully with Freud"
 ],
 "a": 1,
@@ -256,7 +257,7 @@ window.CHAPTER_DATA["psych-soc-06"]={
 "It emphasizes conscious growth and free will",
 "It emphasizes unconscious conflict",
 "It views people as instinct-driven",
-"It claims behavior is only learned"
+"It claims behavior is only learned through reinforcement"
 ],
 "a": 0,
 "w": [
@@ -345,739 +346,488 @@ window.CHAPTER_DATA["psych-soc-06"]={
 "_fixed": 1
 },
 {
-"t": "Identity",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the sum of ways we describe ourselves.",
+"t": "Self-concept",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "According to Rogers, a large gap between a person's self-image and ideal self produces:",
 "c": [
-"Ideal-self",
-"Incongruency",
-"Self-worth",
-"Self-concept"
+"Self-actualization",
+"An external locus of control",
+"Higher self-efficacy",
+"Incongruence and anxiety"
 ],
 "a": 3,
 "w": [
-"“Ideal-self” belongs to a different idea: Ideal-self is what we wish/aspire to be.",
-"“Incongruency” belongs to a different idea: Incongruency is when the ideal-self does not match the real-self.",
-"“Self-worth” belongs to a different idea: Self-worth is believing you are worthy, lovable, and necessary to life.",
-"Correct. Self-concept is the sum of ways we describe ourselves. Khan Academy Link"
+"Self-actualization requires congruence, not a gap.",
+"Locus of control concerns perceived control of outcomes.",
+"Efficacy is belief in one's capabilities, not this gap.",
+"Why it's correct: Self-concept includes the self-image (how you see yourself), self-esteem (how you value yourself) and the ideal self (who you want to be). A large gap between real and ideal self (incongruence) produces distress. Unconditional positive regard fosters congruence. A temporary state (e.g., 'I'm tired') isn't part of self-concept (Khan)."
 ],
 "h": [
-"Topic: Identity",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Real vs ideal self.",
+"Rogers."
 ]
 },
 {
-"t": "Identity",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the degree to which we see ourselves as being capable at a given skill or situation.",
+"t": "Social identity",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "According to Tajfel's social identity theory, which sequence leads to in-group favoritism?",
 "c": [
-"Neuroticism",
-"Psychoticism",
-"Self-efficacy",
-"Extroversion"
+"Attribution → prejudice → discrimination",
+"Comparison → categorization → identification",
+"Categorization → identification → comparison",
+"Identification → comparison → assimilation"
 ],
 "a": 2,
 "w": [
-"“Neuroticism” belongs to a different idea: Neuroticism is the degree of emotional instability.",
-"“Psychoticism” belongs to a different idea: Psychoticism is the degree to which reality is distorted",
-"Correct. Self-efficacy is the degree to which we see ourselves as being capable at a given skill or situation. .0, via Wikimedia Commons Khan Academy Link",
-"“Extroversion” belongs to a different idea: Extroversion is the degree of sociability."
+"That's a different chain, not social identity theory.",
+"Categorization comes first.",
+"Why it's correct: We first categorize people (including ourselves) into groups, then identify with our group (adopting its identity and norms), then compare it favorably with out-groups to boost self-esteem. This explains in-group favoritism and intergroup bias.",
+"Assimilation isn't a step in this theory."
 ],
 "h": [
-"Topic: Identity",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Three steps.",
+"Boost self-esteem via the group."
 ]
 },
 {
-"t": "Identity",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the degree to which people believe that they have control over the outcome of events in their lives, as opposed to external forces beyond their control.",
+"t": "Self-efficacy",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "Which source does Bandura consider the most powerful for building self-efficacy?",
 "c": [
-"Myers–Briggs type indicator",
-"Gordon Allport's trait",
-"George Herbert Mead",
-"Locus of control"
-],
-"a": 3,
-"w": [
-"“Myers–Briggs type indicator” belongs to a different idea: The Myers–Briggs type indicator is an introspective self-report questionnaire with the purpose of indicating differing psychological preferences in how people perceive the world around them and make decisions.",
-"“Gordon Allport's trait” belongs to a different idea: Gordon Allport's trait theory includes the following three basic traits: Cardinal traits Central traits Secondary traits",
-"“George Herbert Mead” belongs to a different idea: George Herbert Mead came up with the 3 Role Taking Stages: 1) Imitation Stage: Children start to mimic behaviors without comprehending their meaning. 2) Play Stage: Children engage in actions that they believe others would do. 3) Game Stage: Children predict the actions of others based on social norms and rules.",
-"Correct. Locus of control is the degree to which people believe that they have control over the outcome of events in their lives, as opposed to external forces beyond their control. Khan Academy Link"
-],
-"h": [
-"Topic: Identity",
-"The answer has 3 word(s) and starts with “L”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Erikson's 8 stages of psychosocial development stem from _____ throughout life.",
-"c": [
-"conflicts",
-"autonomy vs. shame",
-"trust vs. mistrust",
-"initiative vs. guilt"
-],
-"a": 0,
-"w": [
-"Correct. Erikson's 8 stages of psychosocial development stem from conflicts throughout life. Erikson's Stage Theory in its Final VersionAgeConflictResolution or \"Virtue\"Culmination in old ageInfancy (0 - 1 year)Basic trust vs. MistrustHopeAppreciation of interdependence and relatedness.Early childhood (1 - 3 years)Autonomy vs. ShameWillAcceptance of the cycle of life, from integration to disintegration.Play age (3 - 6 years)Initiative vs. GuiltPurposeHumor; empathy; resilience.School age (6 - 12…",
-"“autonomy vs. shame” belongs to a different idea: Erikson's autonomy vs. shame stage of psychosocial development is from age 1 to 3.",
-"“trust vs. mistrust” belongs to a different idea: Erikson's trust vs. mistrust stage of psychosocial development is from age 0 to 1.",
-"“initiative vs. guilt” belongs to a different idea: Erikson's initiative vs. guilt stage of psychosocial development is from age 3 to 6."
-],
-"h": [
-"Topic: Development",
-"The answer has 1 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Erikson's _____ stage of psychosocial development is from age 1 to 3.",
-"c": [
-"trust vs. mistrust",
-"industry vs. inferiority",
-"autonomy vs. shame",
-"initiative vs. guilt"
-],
-"a": 2,
-"w": [
-"“trust vs. mistrust” belongs to a different idea: Erikson's trust vs. mistrust stage of psychosocial development is from age 0 to 1.",
-"“industry vs. inferiority” belongs to a different idea: Erikson's industry vs. inferiority stage of psychosocial development is from age 6 to 12.",
-"Correct. Erikson's autonomy vs. shame stage of psychosocial development is from age 1 to 3. Erikson's Stage Theory in its Final VersionAgeConflictResolution or \"Virtue\"Culmination in old ageInfancy (0 - 1 year)Basic trust vs. MistrustHopeAppreciation of interdependence and relatedness.Early childhood (1 - 3 years)Autonomy vs. ShameWillAcceptance of the cycle of life, from integration to disintegration.Play age (3 - 6 years)Initiative vs. GuiltPurposeHumor; empathy; resilience.School age (6 - 12…",
-"“initiative vs. guilt” belongs to a different idea: Erikson's initiative vs. guilt stage of psychosocial development is from age 3 to 6."
-],
-"h": [
-"Topic: Development",
-"The answer has 3 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Erikson's _____ stage of psychosocial development is from age 12 to 20.",
-"c": [
-"autonomy vs. shame",
-"identity vs. role confusion",
-"intimacy vs. isolation",
-"industry vs. inferiority"
+"Hearing praise from others",
+"Mastery experiences",
+"Watching celebrities succeed",
+"Having high self-esteem"
 ],
 "a": 1,
 "w": [
-"“autonomy vs. shame” belongs to a different idea: Erikson's autonomy vs. shame stage of psychosocial development is from age 1 to 3.",
-"Correct. Erikson's identity vs. role confusion stage of psychosocial development is from age 12 to 20. Erikson's Stage Theory in its Final VersionAgeConflictResolution or \"Virtue\"Culmination in old ageInfancy (0 - 1 year)Basic trust vs. MistrustHopeAppreciation of interdependence and relatedness.Early childhood (1 - 3 years)Autonomy vs. ShameWillAcceptance of the cycle of life, from integration to disintegration.Play age (3 - 6 years)Initiative vs. GuiltPurposeHumor; empathy; resilience.School age (6 - 12…",
-"“intimacy vs. isolation” belongs to a different idea: Erikson's intimacy vs. isolation stage of psychosocial development is from age 20 to 40.",
-"“industry vs. inferiority” belongs to a different idea: Erikson's industry vs. inferiority stage of psychosocial development is from age 6 to 12."
+"Social persuasion helps but is weaker than mastery.",
+"Why it's correct: Bandura's four sources: mastery experiences (most powerful), vicarious experiences (seeing similar others succeed), social/verbal persuasion, and emotional/physiological states. Khan stresses that self-efficacy (task-specific confidence) differs from self-esteem: one can be high while the other is low.",
+"Vicarious experience works best with SIMILAR models.",
+"Self-esteem and self-efficacy are separate constructs."
 ],
 "h": [
-"Topic: Development",
-"The answer has 4 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
+"Doing it yourself.",
+"Four sources."
 ]
 },
 {
-"t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Erikson's _____ stage of psychosocial development is from age 40 to 65.",
+"t": "Locus of control",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "A student who fails says, 'The test was unfair and the teacher hates me.' She shows:",
 "c": [
-"intimacy vs. isolation",
-"integrity vs. despair",
-"generativity vs. stagnation",
-"autonomy vs. shame"
+"The self-serving bias toward success",
+"An internal locus of control",
+"An external locus of control",
+"High self-efficacy"
 ],
 "a": 2,
 "w": [
-"“intimacy vs. isolation” belongs to a different idea: Erikson's intimacy vs. isolation stage of psychosocial development is from age 20 to 40.",
-"“integrity vs. despair” belongs to a different idea: Erikson's integrity vs. despair stage of psychosocial development is from age 65 until death.",
-"Correct. Erikson's generativity vs. stagnation stage of psychosocial development is from age 40 to 65. Erikson's Stage Theory in its Final VersionAgeConflictResolution or \"Virtue\"Culmination in old ageInfancy (0 - 1 year)Basic trust vs. MistrustHopeAppreciation of interdependence and relatedness.Early childhood (1 - 3 years)Autonomy vs. ShameWillAcceptance of the cycle of life, from integration to disintegration.Play age (3 - 6 years)Initiative vs. GuiltPurposeHumor; empathy; resilience.School age (6 - 12…",
-"“autonomy vs. shame” belongs to a different idea: Erikson's autonomy vs. shame stage of psychosocial development is from age 1 to 3."
+"Blaming others is self-serving for FAILURE, but the question asks about locus.",
+"She doesn't credit her own actions.",
+"Why it's correct: External locus: outcomes are attributed to outside forces (luck, others, the environment). Internal locus: outcomes come from one's own effort and traits. Uncontrollable negative experiences can lead to learned helplessness (Seligman), with higher depression and stress.",
+"She expresses no belief in her own capability."
 ],
 "h": [
-"Topic: Development",
-"The answer has 3 word(s) and starts with “G”",
-"Re-read the full card in the explanation after answering."
+"Outside forces.",
+"Rotter."
 ]
 },
 {
-"t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... stages) are stages based on moral dilemmas and explain how children develop moral reasoning.",
+"t": "Freud's stages",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "According to Freud, an adult who smokes heavily and talks excessively may be fixated at which stage?",
 "c": [
-"Kohlberg's stages",
-"George Herbert Mead",
-"Fixation",
-"Adoption studies"
+"Oral",
+"Latency",
+"Phallic",
+"Anal"
 ],
 "a": 0,
 "w": [
-"Correct. Kohlberg's stages are stages based on moral dilemmas and explain how children develop moral reasoning. .0, via Wikimedia Commons Khan Academy Link",
-"“George Herbert Mead” belongs to a different idea: George Herbert Mead came up with the 3 Role Taking Stages: 1) Imitation Stage: Children start to mimic behaviors without comprehending their meaning. 2) Play Stage: Children engage in actions that they believe others would do. 3) Game Stage: Children predict the actions of others based on social norms and rules.",
-"“Fixation” belongs to a different idea: Fixation is when an adult is stuck in one of Freud’s developmental stages.",
-"“Adoption studies” belongs to a different idea: Adoption studies are used to compare adopted children to biological family and adopted family."
+"Why it's correct: Freud's psychosexual stages: oral (0–1; mouth), anal (1–3; toilet training), phallic (3–6; Oedipal/Electra conflict), latency (6–puberty; libido dormant), genital (puberty+). Fixation from unresolved conflict at a stage predicts adult traits (Khan): oral → smoking, overeating, talkativeness; anal → orderliness or messiness.",
+"Latency is a dormant period with no erogenous focus.",
+"Phallic fixation relates to the Oedipal conflict and vanity or recklessness.",
+"Anal fixation shows as excessive orderliness or messiness."
 ],
 "h": [
-"Topic: Development",
-"The answer has 2 word(s) and starts with “K”",
-"Re-read the full card in the explanation after answering."
+"Mouth.",
+"First stage."
 ]
 },
 {
-"t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Kohlberg's _____ stage is found in young children (~3-9).",
+"t": "Freud's drives",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "Freud's 'Eros' and 'Thanatos' refer to:",
 "c": [
-"post-conventional",
-"older children and adults",
-"adulthood",
-"preconventional"
+"The pleasure principle and the reality principle",
+"Conscious and unconscious mind",
+"The id and the superego",
+"The life drive and the death drive"
 ],
 "a": 3,
 "w": [
-"“post-conventional” belongs to a different idea: Kohlberg's post-conventional stage may be found in adulthood.",
-"“older children and adults” belongs to a different idea: Kohlberg's conventional stage is found in older children and adults.",
-"“adulthood” belongs to a different idea: Kohlberg's post-conventional stage may be found in adulthood.",
-"Correct. Kohlberg's preconventional stage is found in young children (~3-9). preconventional: Young children; ~3-9 conventional: Older children and adults post-conventional: Some adults .0, via Wikimedia Commons Khan Academy Link"
+"Those guide the id and ego, not the life/death drives.",
+"Those are levels of awareness.",
+"Those are personality structures, not drives.",
+"Why it's correct: Eros (life instinct) drives survival, reproduction and pleasure. Thanatos (death drive) drives aggression and self-destruction. The pleasure principle (id) seeks immediate gratification; the reality principle (ego) delays it until it can be satisfied realistically (Khan's Freud video)."
 ],
 "h": [
-"Topic: Development",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Life vs death.",
+"Greek names."
 ]
 },
 {
-"t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Kohlberg's _____ stage is found in older children and adults.",
+"t": "Defense mechanisms",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "Passage: which defense mechanisms do Clients 1–4 show, respectively?",
 "c": [
-"game",
-"conventional",
-"imitation",
-"actual-self"
+"Intellectualization, projection, regression, suppression",
+"Intellectualization, displacement, regression, denial",
+"Rationalization, projection, repression, sublimation",
+"Sublimation, displacement, reaction formation, denial"
 ],
 "a": 1,
 "w": [
-"“game” belongs to a different idea: After completion of the game stage, Mead believed we developed the \"I\" and \"Me\".",
-"Correct. Kohlberg's conventional stage is found in older children and adults. Preconventional: Young children; ~3-9 Conventional: Older children and adults Post-conventional: Some adults .0, via Wikimedia Commons Khan Academy Link",
-"“imitation” belongs to a different idea: George Mead's Stages of Social Behaviorism 1. Preparatory stage: focused on imitation. 2. Play stage: focused on pretend role play and awareness of social relationships. 3. Game stage: focused on understanding attitudes/beliefs of others and realizing that others can adopt multiple roles.",
-"“actual-self” belongs to a different idea: According to George Mead, the actual-self is the balance between the \"I\" and the \"Me\"."
+"Yelling at a brother is displacement; refusing reality is denial.",
+"Why it's correct: 1: intellectualization (focusing on abstract analysis to avoid emotion). 2: displacement (redirecting impulses to a safer target). 3: regression (reverting to earlier developmental behavior; Khan's 'whining or tantrum' example). 4: denial (refusing to accept reality; Khan calls it the most important 'immature' defense).",
+"None of these match the described behaviors.",
+"Client 1 isn't channeling impulses into useful work; Client 3 is regressing."
 ],
 "h": [
-"Topic: Development",
-"The answer has 1 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
+"Unemotional analysis.",
+"Safer target."
+],
+"p": "K1"
+},
+{
+"t": "Defense mechanisms",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "How does repression differ from suppression?",
+"c": [
+"Repression is unconscious; suppression is deliberate",
+"Both are fully conscious strategies",
+"They are identical terms",
+"Repression is deliberate; suppression is unconscious"
+],
+"a": 0,
+"w": [
+"Why it's correct: Repression unconsciously pushes threatening thoughts out of awareness. Suppression consciously and deliberately sets them aside (e.g., 'I'll worry about it after the exam'), which is considered a mature defense, like sublimation (channeling impulses into socially acceptable activities).",
+"Repression operates unconsciously.",
+"Khan notes they sound similar but differ importantly.",
+"These are reversed."
+],
+"h": [
+"Awareness.",
+"Deliberate vs automatic."
 ]
 },
 {
-"t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Kohlberg's post-conventional stage may be found in _____ (what age).",
+"t": "Humanistic theory",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "What is the main difference between Freud's psychoanalytic theory and the humanistic approach?",
 "c": [
-"self-interest",
-"preconventional",
-"adulthood",
-"older children and adults"
+"Freud stresses free will; humanism is strictly deterministic",
+"Both focus mainly on observable behavior",
+"Freud is deterministic; humanism stresses free will and growth",
+"Humanism ignores self-concept"
 ],
 "a": 2,
 "w": [
-"“self-interest” belongs to a different idea: Kohlberg's preconventional morality is based on self-interest and a child-like sense of right vs wrong.",
-"“preconventional” belongs to a different idea: Kohlberg's preconventional stage is found in young children (~3-9).",
-"Correct. Kohlberg's post-conventional stage may be found in adulthood. preconventional: Young children; ~3-9 conventional: Older children and adults post-conventional: Some adults .0, via Wikimedia Commons Khan Academy Link",
-"“older children and adults” belongs to a different idea: Kohlberg's conventional stage is found in older children and adults."
+"This is reversed.",
+"That describes behaviorism.",
+"Why it's correct: Freud: behavior is determined by unconscious drives and early experiences. Humanists (Maslow, Rogers) emphasize free will, the inherent drive toward growth and self-actualization, and the conscious self. Khan: 'the primary difference is that Freud's theory was deterministic.'",
+"Self-concept is central to Rogers."
 ],
 "h": [
-"Topic: Development",
-"The answer has 1 word(s) and starts with “A”",
-"Re-read the full card in the explanation after answering."
+"Determinism.",
+"Growth potential."
 ]
 },
 {
-"t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Kohlberg's _____ stage may be found in adulthood.",
+"t": "Biological theory",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "Which finding supports a biological theory of personality?",
 "c": [
-"preconventional",
-"postconventional",
-"self-interest",
-"post-conventional"
+"Children imitate aggressive models",
+"Unresolved childhood conflicts shape adult traits",
+"Rewarded behaviors become habitual personality",
+"Longer DRD4 gene linked to thrill-seeking"
 ],
 "a": 3,
 "w": [
-"“preconventional” belongs to a different idea: Kohlberg's preconventional stage is found in young children (~3-9).",
-"“postconventional” belongs to a different idea: Someone that displays Kohlberg's postconventional morality focuses on fundamental ethical principles to guide their behavior.",
-"“self-interest” belongs to a different idea: Kohlberg's preconventional morality is based on self-interest and a child-like sense of right vs wrong.",
-"Correct. Kohlberg's post-conventional stage may be found in adulthood. preconventional: Young children; ~3-9 conventional: Older children and adults post-conventional: Some adults .0, via Wikimedia Commons Khan Academy Link"
+"That supports social-cognitive (Bandura) theory.",
+"That's psychoanalytic theory.",
+"That's behavioral theory.",
+"Why it's correct: Biological theories link personality to genes, brain structure and neurochemistry, often using twin and adoption studies. Khan's example: people with a longer DRD4 (dopamine D4 receptor) gene variant are more likely to be novelty- and thrill-seekers. Eysenck tied extraversion to cortical arousal."
 ],
 "h": [
-"Topic: Development",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Genes and neurochemistry.",
+"Dopamine receptor."
 ]
 },
 {
-"t": "Development",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Someone that displays Kohlberg's _____ morality focuses on fundamental ethical principles to guide their behavior.",
+"t": "Trait theory",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "Raymond Cattell reduced thousands of trait words to how many core personality factors?",
 "c": [
-"postconventional",
-"post-conventional",
-"self-interest",
-"preconventional"
-],
-"a": 0,
-"w": [
-"Correct. Someone that displays Kohlberg's postconventional morality focuses on fundamental ethical principles to guide their behavior. .0, via Wikimedia Commons Khan Academy Link",
-"“post-conventional” belongs to a different idea: Kohlberg's post-conventional stage may be found in adulthood.",
-"“self-interest” belongs to a different idea: Kohlberg's preconventional morality is based on self-interest and a child-like sense of right vs wrong.",
-"“preconventional” belongs to a different idea: Kohlberg's preconventional morality is based on self-interest and a child-like sense of right vs wrong."
-],
-"h": [
-"Topic: Development",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Personality",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: In Freud’s theory of personality, the ego is the _____ between the id, the superego, and the conscious mind.",
-"c": [
-"constant",
-"mediator",
-"base urges of survival and reproduction",
-"idealist and perfectionist"
-],
-"a": 1,
-"w": [
-"“constant” belongs to a different idea: Personality is believed to be constant over a person's lifetime.",
-"Correct. In Freud’s theory of personality, the ego is the mediator between the id, the superego, and the conscious mind. Id: Base urges of survival and reproduction Superego: The idealist and perfectionist Ego: Mediator between the two and the conscious mind. The ego uses defense mechanisms to lower stress Id : unconscious Ego: unconscious and conscious Super ego: unconscious and conscious Khan Academy Link",
-"“base urges of survival and reproduction” belongs to a different idea: In Freud’s theory of personality, the id is in charge of our base urges of survival and reproduction.",
-"“idealist and perfectionist” belongs to a different idea: In Freud’s theory of personality, the superego is the idealist and perfectionist."
-],
-"h": [
-"Topic: Personality",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Personality",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Jung's theory of _____ states that personality is influenced by archetypes.",
-"c": [
-"desired goals",
-"social behaviorism",
-"collective unconscious",
-"biological perspective"
+"5",
+"4,500",
+"16",
+"3"
 ],
 "a": 2,
 "w": [
-"“desired goals” belongs to a different idea: In Jeffrey Alan Gray's Biopsychological Theory of Personality: A behavioral approach system (BAS) drives people towards their desired goals. A behavioral avoidance (or inhibition) system (BIS) is said to inhibit behavior and cause avoidance.",
-"“social behaviorism” belongs to a different idea: The theory of social behaviorism states that people develop self-images through interactions with other people. Our self-image is a product of social experience.",
-"Correct. Jung's theory of collective unconscious states that personality is influenced by archetypes. Links all humans together The Collective Unconscious It contains archetypes, emotionally charged . Archetypes cause us to respond in certain ways to common human experiences. Key archetype: Mandala (\"magic circle\"), an . YouTube Link",
-"“biological perspective” belongs to a different idea: The biological perspective of personality states that behavior can be explained as a result of genetic expression."
+"That's the Big Five (OCEAN).",
+"That's Allport's list of trait words.",
+"Why it's correct: Allport compiled ~4,500 trait words and classified traits as cardinal, central and secondary. Cattell used factor analysis to identify 16 source traits (16PF). Eysenck proposed 3 (PEN: psychoticism, extraversion, neuroticism). The Big Five (OCEAN) is the modern standard. Khan notes trait theory DESCRIBES behavior rather than explaining it.",
+"That's Eysenck's PEN model."
 ],
 "h": [
-"Topic: Personality",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
+"Personality factor questionnaire.",
+"Factor analysis."
 ]
 },
 {
-"t": "Personality",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ theory includes the following three basic traits: Cardinal traits Central traits Secondary traits",
+"t": "Trait theory",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "Which statement about trait theory is correct?",
 "c": [
-"preferences or attitudes",
-"dominate your personality",
-"Acquired traits",
-"Gordon Allport's trait"
+"It holds that situations fully determine behavior",
+"It denies any consistency in behavior",
+"It explains traits through unconscious conflicts",
+"It describes patterns more than causes"
 ],
 "a": 3,
 "w": [
-"“preferences or attitudes” belongs to a different idea: Secondary traits are preferences or attitudes.",
-"“dominate your personality” belongs to a different idea: Cardinal traits are traits that dominate your personality.",
-"“Acquired traits” belongs to a different idea: Acquired traits are learned and from experience with a person’s environment.",
-"Correct. Gordon Allport's trait theory includes the following three basic traits: Cardinal traits Central traits Secondary traits Gordon Allport's Trait Theory categorizes personality traits into three levels: Cardinal traits: Traits around which a person organizes their life. It dominates an individual's whole life to the point that they become known specifically for these traits. Central traits: Major characteristics used to describe another person and form the basic foundations of personality Secondary traits: More personal characteristics,…"
+"That's the situational approach.",
+"Trait theory assumes consistency.",
+"That's psychoanalytic theory.",
+"Why it's correct: Trait theories identify stable dimensions (e.g., OCEAN) that describe and predict behavior across situations, but generally don't explain WHY people have those traits. Khan contrasts this description-focused approach with explanatory theories (psychoanalytic, behavioral). The MBTI's 16 types are popular but less scientifically supported."
 ],
 "h": [
-"Topic: Personality",
-"The answer has 3 word(s) and starts with “G”",
-"Re-read the full card in the explanation after answering."
+"Description vs explanation.",
+"OCEAN."
 ]
 },
 {
-"t": "Stress",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ coping strategies relieve symptoms temporarily but don't address the root cause of the stress.",
+"t": "Behavioral theory",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "Why does Khan describe behavioral theory as the most opposite of psychoanalytic theory?",
 "c": [
-"Neustress",
-"Maladaptive",
-"Proactive coping",
-"Intellectualization"
+"It focuses only on genetic inheritance",
+"It studies observable behavior only",
+"It ignores the environment entirely",
+"It emphasizes unconscious drives even more"
 ],
 "a": 1,
 "w": [
-"“Neustress” belongs to a different idea: Neustress, is a type of stress that is neither positive nor negative. It refers to events that have no actual impact on a person.",
-"Correct. Maladaptive coping strategies relieve symptoms temporarily but don't address the root cause of the stress. While adaptive coping methods improve functioning, a maladaptive coping technique will just reduce symptoms and maintain or strengthen the disorder Examples of maladaptive coping: behavioral disengagement, denial, self-distraction, self-blame, substance use, venting Examples of adaptive coping: active coping, instrumental support, planning, acceptance, emotional support, humor, positive reframing, religion",
-"“Proactive coping” belongs to a different idea: Proactive coping is when one reduces the stress of a situation by anticipating a stressor and preparing for it.",
-"“Intellectualization” belongs to a different idea: Intellectualization is a defense mechanism by which reasoning is used to block confrontation with an unconscious conflict and its associated emotional stress – where thinking is used to avoid feeling."
+"That's the biological approach.",
+"Why it's correct: Behaviorism (Skinner) explains personality as learned patterns of behavior shaped by reinforcement and punishment, focusing on what's observable. Psychoanalytic theory focuses on unobservable mental processes. Cognitive theory treats thinking itself as a behavior and shares much with behaviorism.",
+"Behaviorism centers on environmental consequences.",
+"Behaviorism rejects unobservable drives."
 ],
 "h": [
-"Topic: Stress",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
+"Observable vs hidden.",
+"Skinner."
 ]
 },
 {
-"t": "Stress",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Maladaptive coping strategies relieve symptoms temporarily but don't address the _____ of the stress.",
+"t": "Social cognitive",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "According to Bandura's reciprocal determinism, personality results from:",
 "c": [
-"root cause",
-"distort reality",
-"emotional instability",
-"death instinct"
+"Interactions among person, behavior and environment",
+"Unconscious id–superego conflicts",
+"Behavior alone, shaped by reinforcement and punishment",
+"Fixed genetic traits"
 ],
 "a": 0,
 "w": [
-"Correct. Maladaptive coping strategies relieve symptoms temporarily but don't address the root cause of the stress. While adaptive coping methods improve functioning, a maladaptive coping technique will just reduce symptoms and maintain or strengthen the disorder Examples of maladaptive coping: behavioral disengagement, denial, self-distraction, self-blame, substance use, venting Examples of adaptive coping: active coping, instrumental support, planning, acceptance, emotional support, humor, positive reframing, religion",
-"“distort reality” belongs to a different idea: Pathological defense mechanisms are defense mechanisms that distort reality.",
-"“emotional instability” belongs to a different idea: Neuroticism is the degree of emotional instability.",
-"“death instinct” belongs to a different idea: The death instinct drives aggressive behaviors fueled by unconscious wish to die/hurt oneself or others."
+"Why it's correct: Reciprocal determinism: personal factors (cognitions, expectations), behavior and the environment all influence one another bidirectionally. It fits with observational learning (we learn by watching others and the consequences they receive).",
+"That's psychoanalytic.",
+"That's pure behaviorism, which ignores cognition.",
+"That's a strict biological view."
 ],
 "h": [
-"Topic: Stress",
-"The answer has 2 word(s) and starts with “R”",
-"Re-read the full card in the explanation after answering."
+"Three-way influence.",
+"Bandura."
 ]
 },
 {
-"t": "Personality",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is a psychological defense mechanism in which individuals attribute characteristics they find unacceptable in themselves to another person.",
+"t": "Situational approach",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "The situational approach to personality argues that:",
 "c": [
-"Repression",
-"Reaction formation",
-"Projection",
-"Regression"
+"Personality is fixed by age 5",
+"Traits predict behavior equally well in all situations",
+"Behavior depends heavily on the specific situation",
+"Only genes determine behavior"
 ],
 "a": 2,
 "w": [
-"“Repression” belongs to a different idea: Repression is a type of psychological defense mechanism that involves keeping certain thoughts, feelings, or urges out of conscious awareness.",
-"“Reaction formation” belongs to a different idea: Reaction formation is a kind of psychological defense mechanism in which a person perceives their true feelings or desires to be socially unacceptable, so they attempt to convince themselves or others that the opposite is true--often in a very exaggerated performance.",
-"Correct. Projection is a psychological defense mechanism in which individuals attribute characteristics they find unacceptable in themselves to another person. Example: Person A accuses their spouse (Person B) of cheating on them when Person A is the one cheating on Person B. Khan Academy Link",
-"“Regression” belongs to a different idea: Regression is a defense mechanism in which we perform behaviors as if we were at a much younger stage in our lives."
+"That's closer to Freudian determinism.",
+"That's a strong trait view, which situationists challenge.",
+"Why it's correct: Situationism (Mischel) argues that behavior varies across situations more than trait theory predicts. Khan's example: someone relaxed with a snake at the zoo may panic when the same snake is in her living room. The modern consensus is an interactionist view (person × situation).",
+"That ignores situations entirely."
 ],
 "h": [
-"Topic: Personality",
-"The answer has 1 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Same person, different setting.",
+"Mischel."
 ]
 },
 {
-"t": "Personality",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The _____ (... gene) is known to regulate traits such as motivation and thrill seeking, and is also associated with attention deficit hyperactivity disorder (ADHD) and addictive and risky behavior.",
+"t": "Development theories",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "Erikson's theory differs from Freud's because Erikson:",
 "c": [
-"dominate your personality",
-"external forces beyond their control",
-"young children (~3-9)",
-"dopamine receptor D4 (DRD4) gene"
+"Focused only on early childhood sexuality",
+"Proposed stages across the whole lifespan",
+"Rejected the idea of developmental stages",
+"Proposed exactly five stages ending at puberty"
+],
+"a": 1,
+"w": [
+"That describes Freud.",
+"Why it's correct: Erikson's 8 stages span infancy to old age and emphasize social relationships (e.g., identity vs role confusion in adolescence; integrity vs despair after 65). Freud's 5 psychosexual stages end at puberty and focus on libido. Erikson: 'plenty of room for growth throughout life' (Khan).",
+"Erikson's theory IS a stage theory.",
+"That's Freud's model."
+],
+"h": [
+"Lifespan.",
+"Social crises."
+]
+},
+{
+"t": "Erikson",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "A 50-year-old mentors younger colleagues and volunteers, feeling she's contributing to the next generation. Which Erikson stage is she successfully navigating?",
+"c": [
+"Industry vs inferiority",
+"Intimacy vs isolation",
+"Integrity vs despair",
+"Generativity vs stagnation"
 ],
 "a": 3,
 "w": [
-"“dominate your personality” belongs to a different idea: Cardinal traits are traits that dominate your personality.",
-"“external forces beyond their control” belongs to a different idea: Locus of control is the degree to which people believe that they have control over the outcome of events in their lives, as opposed to external forces beyond their control.",
-"“young children (~3-9)” belongs to a different idea: Kohlberg's preconventional stage is found in young children (~3-9).",
-"Correct. The dopamine receptor D4 (DRD4) gene is known to regulate traits such as motivation and thrill seeking, and is also associated with attention deficit hyperactivity disorder (ADHD) and addictive and risky behavior. Transmitting neuron releases dopamine in vesicles → dopamine binds to dopamine receptor on receiving neuron → good feelings - In those with DRD4 wanderlust gene (7R+), there is reduced binding of of dopamine so more dopamine is required to have same good feelings as those with normal DRD4 Khan Academy Link"
+"That's school age (6–12).",
+"That's young adulthood and focuses on close relationships.",
+"That's late adulthood (65+), reviewing one's life.",
+"Why it's correct: Generativity vs stagnation (~40–65): contributing to the next generation through parenting, work or mentoring. Intimacy vs isolation (~18–40): close relationships. Integrity vs despair (65+): reflecting on life with satisfaction or regret. Identity vs role confusion (12–18): forming a sense of self."
 ],
 "h": [
-"Topic: Personality",
-"The answer has 5 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
+"Middle adulthood.",
+"Next generation."
 ]
 },
 {
-"t": "Personality",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the refusal to accept reality or fact and acting as if a painful event, thought or feeling did not exist.",
+"t": "Vygotsky",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "A child can't solve a puzzle alone but succeeds when a parent gives hints. Vygotsky would say the puzzle lies in her:",
 "c": [
-"Denial",
-"Passive-aggressive",
-"Personality",
-"Psychoticism"
+"Zone of proximal development",
+"Concrete operational stage",
+"Latency stage",
+"Preconventional level"
 ],
 "a": 0,
 "w": [
-"Correct. Denial is the refusal to accept reality or fact and acting as if a painful event, thought or feeling did not exist. Example: Person A finds out that their best friend has a terminal illness. Person A continues to act as though their best friend is healthy and is going to live. Continual inability to accept a situation that has occurred is harmful Khan Academy Link",
-"“Passive-aggressive” belongs to a different idea: Passive-aggressive behaviors are those that involve acting indirectly aggressive rather than directly aggressive",
-"“Personality” belongs to a different idea: Personality is the unique combination of patterns that influence behavior, thought, motivation, and emotion in a human being.",
-"“Psychoticism” belongs to a different idea: Psychoticism is the degree to which reality is distorted"
+"Why it's correct: The ZPD is the gap between what a learner can do alone and what she can do with guidance from a 'more knowledgeable other'. Scaffolding is temporary support adjusted to the learner. Vygotsky (who died at ~37–38, leaving the theory unfinished) emphasized culture, social interaction and language in development.",
+"That's a Piagetian stage, not Vygotsky's concept.",
+"That's Freud's.",
+"That's Kohlberg's moral development."
 ],
 "h": [
-"Topic: Personality",
-"The answer has 1 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
+"With help.",
+"Scaffolding."
 ]
 },
 {
-"t": "Personality",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is a defense mechanism that involves taking out our frustrations, feelings, and impulses on people or objects that are less threatening.",
+"t": "Kohlberg",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "In the Heinz dilemma, a person argues Heinz should steal the drug because 'human life is more important than property laws; laws should serve justice.' Which level is this?",
 "c": [
-"Regression",
-"Displacement",
-"Repression",
-"Projection"
-],
-"a": 1,
-"w": [
-"“Regression” belongs to a different idea: Regression is a defense mechanism in which we perform behaviors as if we were at a much younger stage in our lives.",
-"Correct. Displacement is a defense mechanism that involves taking out our frustrations, feelings, and impulses on people or objects that are less threatening. Displacement of negative feelings onto another, less threatening subject Example: Person gets yelled at by their boss at work. Person goes home and yells at their spouse. Khan Academy Link",
-"“Repression” belongs to a different idea: Repression is a type of psychological defense mechanism that involves keeping certain thoughts, feelings, or urges out of conscious awareness.",
-"“Projection” belongs to a different idea: Projection is a psychological defense mechanism in which individuals attribute characteristics they find unacceptable in themselves to another person."
-],
-"h": [
-"Topic: Personality",
-"The answer has 1 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Identity",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The _____ self is the most basic part of our self-concept. It is the sense of being separate and distinct from others.",
-"c": [
-"existential",
-"self-interest",
-"preconventional",
-"categorical"
-],
-"a": 0,
-"w": [
-"Correct. The existential self is the most basic part of our self-concept. It is the sense of being separate and distinct from others. Existential self: self is separate from environment Categorical self: self exists as an individual with distinct properties/categories (ex. appearance, traits, roles) Khan Academy Link",
-"“self-interest” belongs to a different idea: Kohlberg's preconventional morality is based on self-interest and a child-like sense of right vs wrong.",
-"“preconventional” belongs to a different idea: Kohlberg's preconventional morality is based on self-interest and a child-like sense of right vs wrong.",
-"“categorical” belongs to a different idea: The categorical self is the ability to put the self into categories, such as age, gender, skill or size."
-],
-"h": [
-"Topic: Identity",
-"The answer has 1 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Identity",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: The _____ self is the ability to put the self into categories, such as age, gender, skill or size.",
-"c": [
-"actual-self",
-"existential",
-"categorical",
-"self-actualization"
-],
-"a": 2,
-"w": [
-"“actual-self” belongs to a different idea: According to George Mead, the actual-self is the balance between the \"I\" and the \"Me\".",
-"“existential” belongs to a different idea: The existential self is the most basic part of our self-concept. It is the sense of being separate and distinct from others.",
-"Correct. The categorical self is the ability to put the self into categories, such as age, gender, skill or size. Existential self: self is separate from environment - Categorical self: self exists as an individual with distinct properties/categories (ex. appearance, traits, roles) Khan Academy Link",
-"“self-actualization” belongs to a different idea: Humanists believe humans strive for self-actualization."
-],
-"h": [
-"Topic: Identity",
-"The answer has 1 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Stress",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is when one reduces the stress of a situation by anticipating a stressor and preparing for it.",
-"c": [
-"Social-identity theory",
-"Self-efficacy",
-"Social identity",
-"Proactive coping"
+"Preconventional",
+"Concrete operational",
+"Conventional",
+"Postconventional"
 ],
 "a": 3,
 "w": [
-"“Social-identity theory” belongs to a different idea: Social-identity theory splits self-concept into two parts: personal identity and social identity.",
-"“Self-efficacy” belongs to a different idea: Self-efficacy is the degree to which we see ourselves as being capable at a given skill or situation.",
-"“Social identity” belongs to a different idea: Social identity is the definition/evaluation of oneself based on groups you belong to in your community.",
-"Correct. Proactive coping is when one reduces the stress of a situation by anticipating a stressor and preparing for it."
+"Preconventional reasoning focuses on avoiding punishment or self-interest.",
+"That's Piaget's cognitive stage, not Kohlberg's moral level.",
+"Conventional reasoning upholds laws and social expectations.",
+"Why it's correct: Kohlberg: preconventional (punishment/obedience; individualism & exchange: self-interest), conventional (good interpersonal relationships; law & order: social approval and rules), postconventional (social contract; universal ethical principles: abstract principles above law). Each level has two stages, six in total. Gilligan criticized the model's male, justice-focused bias."
 ],
 "h": [
-"Topic: Stress",
-"The answer has 2 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Principles above law.",
+"Highest level."
 ]
 },
 {
-"t": "Personality",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the degree of emotional instability.",
+"t": "Mead",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "In Mead's theory, children learn to take the perspective of 'the generalized other' (society's expectations) in which stage?",
 "c": [
-"Self-efficacy",
-"Neuroticism",
-"Extroversion",
-"Psychoticism"
-],
-"a": 1,
-"w": [
-"“Self-efficacy” belongs to a different idea: Self-efficacy is the degree to which we see ourselves as being capable at a given skill or situation.",
-"Correct. Neuroticism is the degree of emotional instability.",
-"“Extroversion” belongs to a different idea: Extroversion is the degree of sociability.",
-"“Psychoticism” belongs to a different idea: Psychoticism is the degree to which reality is distorted"
-],
-"h": [
-"Topic: Personality",
-"The answer has 1 word(s) and starts with “N”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Personality",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is the interaction between a person's behaviors, personal factors, and environment, where each influences, and is influenced by, the others.",
-"c": [
-"Reciprocal determinism",
-"Personal identity",
-"Social-identity theory",
-"Acquired traits"
+"The game stage",
+"The play stage",
+"The preparatory stage",
+"The looking-glass stage"
 ],
 "a": 0,
 "w": [
-"Correct. Reciprocal determinism is the interaction between a person's behaviors, personal factors, and environment, where each influences, and is influenced by, the others. Part of the social cognitive theory.",
-"“Personal identity” belongs to a different idea: Personal identity is definition/evaluation of oneself in terms of things unique to each person like personal traits.",
-"“Social-identity theory” belongs to a different idea: Social-identity theory splits self-concept into two parts: personal identity and social identity.",
-"“Acquired traits” belongs to a different idea: Acquired traits are learned and from experience with a person’s environment."
+"Why it's correct: Mead's stages: preparatory (imitation), play (taking the role of specific others, like playing 'house'), game (understanding multiple roles and society's rules, the generalized other). The 'me' is the socialized self; the 'I' is the spontaneous, creative response (Khan's college example).",
+"Children take one specific role at a time.",
+"Children simply imitate others here.",
+"That's Cooley's concept, not a Mead stage."
 ],
 "h": [
-"Topic: Personality",
-"The answer has 2 word(s) and starts with “R”",
-"Re-read the full card in the explanation after answering."
+"Team sports.",
+"Multiple roles at once."
 ]
 },
 {
-"t": "Identity",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ is what we believe we are / the view we have of ourselves.",
+"t": "Looking-glass self",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "A student assumes her teacher thinks she's not smart, feels ashamed, and begins seeing herself as a poor student, even though the teacher actually thinks highly of her. This illustrates:",
 "c": [
-"Self-worth",
-"Self-image",
-"Incongruency",
-"self-actualization"
+"Social facilitation",
+"Cooley's looking-glass self",
+"Stereotype threat",
+"Mead's generalized other"
 ],
 "a": 1,
 "w": [
-"“Self-worth” belongs to a different idea: Self-worth is believing you are worthy, lovable, and necessary to life.",
-"Correct. Self-image is what we believe we are / the view we have of ourselves.",
-"“Incongruency” belongs to a different idea: Incongruency is when the ideal-self does not match the real-self.",
-"“self-actualization” belongs to a different idea: Humanists believe humans strive for self-actualization."
+"That's performance changing in the presence of others.",
+"Why it's correct: Cooley: we imagine how we appear to others, imagine their judgment, and develop self-feelings from that. Khan notes these perceptions can be INCORRECT, and later interactions can revise them. A related idea is the self-fulfilling prophecy.",
+"That's anxiety about confirming a group stereotype.",
+"That concerns society's general expectations, not imagined judgments."
 ],
 "h": [
-"Topic: Identity",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Imagined judgments.",
+"Mirror metaphor."
 ]
 },
 {
-"t": "Identity",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the definition/evaluation of oneself based on groups you belong to in your community.",
+"t": "Self-control",
+"s": "Khan Academy (MCAT Foundations 7–8)",
+"q": "In Mischel's marshmallow test, children who waited 15 minutes for a second marshmallow later showed:",
 "c": [
-"Personal identity",
-"Self identities",
-"Kohlberg's stages",
-"Social identity"
-],
-"a": 3,
-"w": [
-"“Personal identity” belongs to a different idea: Personal identity is definition/evaluation of oneself in terms of things unique to each person like personal traits.",
-"“Self identities” belongs to a different idea: Self identities are the individual components of our self-concept related to the group to which we belong.",
-"“Kohlberg's stages” belongs to a different idea: Kohlberg's stages are stages based on moral dilemmas and explain how children develop moral reasoning.",
-"Correct. Social identity is the definition/evaluation of oneself based on groups you belong to in your community. Social-identity theory splits self-concept into two parts: personal identity and social identity Personal identity → definition/evaluation of oneself in terms of things unique to each person like personal traits"
-],
-"h": [
-"Topic: Identity",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Identity",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ (... theory) splits self-concept into two parts: personal identity and social identity.",
-"c": [
-"Reciprocal determinism",
-"Self identities",
-"Social-identity theory",
-"Social potency"
+"Higher rates of impulsive behavior",
+"Worse academic outcomes",
+"Better academic and social outcomes",
+"No measurable differences of any kind"
 ],
 "a": 2,
 "w": [
-"“Reciprocal determinism” belongs to a different idea: Reciprocal determinism is the interaction between a person's behaviors, personal factors, and environment, where each influences, and is influenced by, the others.",
-"“Self identities” belongs to a different idea: Self identities are the individual components of our self-concept related to the group to which we belong.",
-"Correct. Social-identity theory splits self-concept into two parts: personal identity and social identity. Social identity → definition/evaluation of oneself based on groups you belong to in your community - Personal identity → definition/evaluation of oneself in terms of things unique to each person like personal traits",
-"“Social potency” belongs to a different idea: Social potency is defined as social dominance or interpersonal power and a desire to make an impact on others."
+"Waiting reflects LESS impulsivity.",
+"Waiting longer was associated with BETTER outcomes.",
+"Why it's correct: Delay of gratification in preschool predicted later SAT scores and coping (though later replications found smaller effects once family background was controlled). Ego-depletion studies (e.g., speaking against your beliefs → less persistence on puzzles) suggest self-control draws on a limited resource, though replication is debated.",
+"Original studies found meaningful correlations."
 ],
 "h": [
-"Topic: Identity",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Identity",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: After completion of the _____ stage, Mead believed we developed the \"I\" and \"Me\".",
-"c": [
-"game",
-"preconventional",
-"actual-self",
-"constant"
-],
-"a": 0,
-"w": [
-"Correct. After completion of the game stage, Mead believed we developed the \"I\" and \"Me\".",
-"“preconventional” belongs to a different idea: Kohlberg's preconventional stage is found in young children (~3-9).",
-"“actual-self” belongs to a different idea: According to George Mead, the actual-self is the balance between the \"I\" and the \"Me\".",
-"“constant” belongs to a different idea: Personality is believed to be constant over a person's lifetime."
-],
-"h": [
-"Topic: Identity",
-"The answer has 1 word(s) and starts with “G”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Identity",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: George Mead's Stages of Social Behaviorism 1. Preparatory stage: focused on _____. 2. Play stage: focused on pretend role play and awareness of social relationships. 3. Game stage: focused on understanding attitudes/beliefs of others and realizing that others can adopt multiple roles.",
-"c": [
-"preconventional",
-"post-conventional",
-"imitation",
-"actual-self"
-],
-"a": 2,
-"w": [
-"“preconventional” belongs to a different idea: Kohlberg's preconventional stage is found in young children (~3-9).",
-"“post-conventional” belongs to a different idea: Kohlberg's post-conventional stage may be found in adulthood.",
-"Correct. George Mead's Stages of Social Behaviorism 1. Preparatory stage: focused on imitation. 2. Play stage: focused on pretend role play and awareness of social relationships. 3. Game stage: focused on understanding attitudes/beliefs of others and realizing that others can adopt multiple roles. Examples Prep stage: A child plays with pots and pans, watching their parent cook. Play stage: A child plays \"house,\" pretending to be a parent and taking care of a doll. Game stage: A child playing soccer understands the different positions and responsibilities of each player, and recognizes that a teammate can be both a friend and a competitor in different contexts.",
-"“actual-self” belongs to a different idea: According to George Mead, the actual-self is the balance between the \"I\" and the \"Me\"."
-],
-"h": [
-"Topic: Identity",
-"The answer has 1 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
+"Delay of gratification.",
+"Later outcomes."
 ]
 }
 ]

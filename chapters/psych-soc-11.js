@@ -1,7 +1,9 @@
 window.CHAPTER_DATA=window.CHAPTER_DATA||{};
 window.CHAPTER_DATA["psych-soc-11"]={
 "P": {
-"P1": "A country's population pyramid has narrowed at the base over 40 years. The birth rate fell from 35 to 12 per 1,000; the death rate fell from 20 to 9 per 1,000. Many rural residents have moved to cities, and immigrants from neighboring countries now make up 15% of residents. Older adults increasingly live alone."
+"P1": "A country's population pyramid has narrowed at the base over 40 years. The birth rate fell from 35 to 12 per 1,000; the death rate fell from 20 to 9 per 1,000. Many rural residents have moved to cities, and immigrants from neighboring countries now make up 15% of residents. Older adults increasingly live alone.",
+"K1": "The country of Zed began the year with 1,000,000 residents. During the year there were 20,000 births, 15,000 deaths, 50,000 immigrants and 5,000 emigrants. Zed has low birth and death rates, high life expectancy, and most adults use contraception and choose small families.",
+"K2": "A sociologist studies a city hospital. She notes that it treats illness (its stated goal) but also employs thousands of residents and trains future doctors. She observes that wealthy patients get private rooms while uninsured patients wait longer. She also interviews patients about how their diagnosis changed how family members treat them."
 },
 "Q": [
 {
@@ -395,7 +397,7 @@ window.CHAPTER_DATA["psych-soc-11"]={
 "s": "Khan Academy notes + Anki deck",
 "q": "Which statement about language and culture is correct?",
 "c": [
-"Values define how to behave",
+"Values define exactly how to behave in situations",
 "Values define what's good; norms how to act",
 "Culture doesn't affect language",
 "Rituals weaken group identity"
@@ -415,670 +417,492 @@ window.CHAPTER_DATA["psych-soc-11"]={
 "_fixed": 1
 },
 {
-"t": "Identity",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Reference group is the group to which we _____.",
+"t": "Population",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Passage: what was Zed's population growth rate for the year?",
 "c": [
-"compare ourselves",
-"sect",
-"subculture",
-"forward"
+"5%",
+"4.5%",
+"0.5%",
+"7%"
 ],
 "a": 0,
 "w": [
-"Correct. Reference group is the group to which we compare ourselves. Types of reference groups: 1) Primary groups are intimate social groups that allow for unrestricted direct interaction, examples include family. 2) Secondary groups also have direct interaction, but it is less comprehensive and less influential in shaping thought and behavior, examples include professional associations or community organizations. 3) Formal groups are characterized by a defined structure and a known…",
-"“sect” belongs to a different idea: A/an sect is a religious group that arose from a split from a larger religion.",
-"“subculture” belongs to a different idea: A/an subculture is a group of people within a culture that distinguish themselves from the primary culture.",
-"“forward” belongs to a different idea: A Prospective Cohort Study follows a group of individuals looking forward in time."
+"Why it's correct: Growth = births − deaths + immigration − emigration = 20,000 − 15,000 + 50,000 − 5,000 = 50,000. 50,000 / 1,000,000 × 100 = 5% (Khan's worked example). Natural increase alone (births − deaths) = 0.5%; most growth here came from migration.",
+"This subtracts emigrants from immigrants but forgets the natural increase.",
+"That's only natural increase (births − deaths).",
+"This adds all four numbers without subtracting deaths and emigration."
 ],
 "h": [
-"Topic: Identity",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
+"Add births and immigrants; subtract deaths and emigrants.",
+"Divide by the start population."
+],
+"p": "K1"
 },
 {
-"t": "Identity",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the group to which we compare ourselves.",
+"t": "Demographic transition",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Passage: Zed is in which stage of the demographic transition?",
 "c": [
-"Cohort",
-"Primary group",
-"Internal Colonialism",
-"Reference group"
-],
-"a": 3,
-"w": [
-"“Cohort” belongs to a different idea: Cohort studies are observational studies that compare groups with a given exposure or risk factor to a group without such exposure.",
-"“Primary group” belongs to a different idea: Primary group are your core social groups (parents, close friends, childhood) and contain strong emotional bonds.",
-"“Internal Colonialism” belongs to a different idea: Internal Colonialism is when the minority group is segregated and exploited.",
-"Correct. Reference group is the group to which we compare ourselves. Types of reference groups: 1) Primary groups are intimate social groups that allow for unrestricted direct interaction, examples include family. 2) Secondary groups also have direct interaction, but it is less comprehensive and less influential in shaping thought and behavior, examples include professional associations or community organizations. 3) Formal groups are characterized by a defined structure and a known…"
-],
-"h": [
-"Topic: Identity",
-"The answer has 2 word(s) and starts with “R”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the process by which an immigrant or minority takes up elements of mainstream culture.",
-"c": [
-"Material culture",
-"Popular culture",
-"Cultural assimilation",
-"Internal Colonialism"
+"Stage 3: rapidly falling birth rate",
+"Stage 2: falling death rate, high birth rate",
+"Stage 4: low birth and death rates",
+"Stage 1: high birth and death rates"
 ],
 "a": 2,
 "w": [
-"“Material culture” belongs to a different idea: Material culture refers to the physical objects, resources, and spaces that people use to define their culture.",
-"“Popular culture” belongs to a different idea: Popular culture is patterns of experiences that exist within mainstream normative society.",
-"Correct. Cultural assimilation is the process by which an immigrant or minority takes up elements of mainstream culture. Assimilation is a specific type of socialization - To experience assimilation, a person must first have their own culture, then absorb elements of a new culture - An ethinic minority sacrifices its own culture for assimilation Khan Academy Link",
-"“Internal Colonialism” belongs to a different idea: Internal Colonialism is when the minority group is segregated and exploited."
+"Stage 3 still has moderate birth rates and growth.",
+"Zed's birth rate is already low.",
+"Why it's correct: Stage 1: high birth and death rates (pre-industrial; most countries until the 18th century). Stage 2: death rates fall (sanitation, food) while birth rates stay high, so population booms. Stage 3: birth rates fall (contraception, smaller families). Stage 4: both low, so population is stable (US, Australia; Khan). Some add stage 5 (birth < death).",
+"Zed has low birth and death rates."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
+"Both rates low.",
+"Industrialized."
+],
+"p": "K1"
 },
 {
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the encouragement of multiple cultures within a community to enhance diversity.",
+"t": "Population",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Why are demographic rates usually expressed per 1,000 people?",
 "c": [
-"Industrialization",
-"Collectivistic",
-"Individualistic",
-"Multiculturalism"
+"Because no country has more than 1,000 births",
+"It makes all countries' rates equal",
+"It counts only adults over 1,000 days old",
+"To compare populations of different sizes"
 ],
 "a": 3,
 "w": [
-"“Industrialization” belongs to a different idea: Industrialization is the process of development of industries and systems of production, typically based on increases in efficiency.",
-"“Collectivistic” belongs to a different idea: Collectivistic cultures emphasize the needs and goals of the group as a whole over the needs and desires of each individual.",
-"“Individualistic” belongs to a different idea: Individualistic cultures prioritize the individual over the entire group. These cultures are oriented around the self, being independent instead of identifying with a group mentality.",
-"Correct. Multiculturalism is the encouragement of multiple cultures within a community to enhance diversity. .0, via Wikimedia Commons YouTube Link"
+"Many countries have millions of births.",
+"Rates differ greatly between countries.",
+"Not a real convention.",
+"Why it's correct: Crude rates scale events to population size: the world birth rate is ~19 per 1,000. Mali has ~700,000 births but a rate of ~46 per 1,000, far higher than most countries (Khan). Age-specific rates (e.g., deaths among 20–24-year-olds) allow finer comparisons."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
+"Scaling.",
+"Compare Mali vs a large country."
 ]
 },
 {
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: A/an _____ is a group of people within a culture that distinguish themselves from the primary culture.",
+"t": "Dependency ratio",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "The dependency ratio compares:",
 "c": [
-"cultural lag",
-"non-material",
-"subculture",
-"symbolic culture"
-],
-"a": 2,
-"w": [
-"“cultural lag” belongs to a different idea: The term cultural lag refers to the notion that immaterial culture takes time to catch up with technological innovations (material culture).",
-"“non-material” belongs to a different idea: Sociologists sometimes refer to non-material culture as symbolic culture, because its central component is the symbols that people use.",
-"Correct. A/an subculture is a group of people within a culture that distinguish themselves from the primary culture. A subculture is a group of people within a cultural society that differentiates itself from the conservative and standard values to which it belongs, often maintaining some of its founding principles YouTube Link",
-"“symbolic culture” belongs to a different idea: Sociologists sometimes refer to non-material culture as symbolic culture, because its central component is the symbols that people use."
-],
-"h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Socialization",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the process of internalizing the social norms and values expected in one’s society.",
-"c": [
-"Religion",
-"Socialization",
-"Culture",
-"Social dysfunction"
+"Women with men in the labor force",
+"People aged 0–14 and 65+ with those aged 15–64",
+"Immigrants with native-born citizens of a country",
+"Retirees with children under 5"
 ],
 "a": 1,
 "w": [
-"“Religion” belongs to a different idea: Religion is a social institution that serves to address the spiritual needs of a society, as can provide a framework for norms and values.",
-"Correct. Socialization is the process of internalizing the social norms and values expected in one’s society. The agents or institutions responsible for socialisation include family, school, peers, mass media, religious institutions etc Khan Academy Link",
-"“Culture” belongs to a different idea: Culture is defined as the social behavior and norms found in human societies.",
-"“Social dysfunction” belongs to a different idea: Social dysfunction is a process that has undesireable consequences and may reduce the stability of society."
+"That's a sex ratio of labor-force participation.",
+"Why it's correct: Dependency ratio = (dependents: ≤14 + ≥65) / working-age (15–64). An aging baby-boom population raises it. Note: Khan's projections that ~25% of North Americans would be 65+ by 2025 (or that the share would 'double') overshot; the US was ~18% in 2024. About 10% of US elderly live below the poverty line (Khan).",
+"That's a migration ratio.",
+"It includes all of ages 0–14 and 65+."
 ],
 "h": [
-"Topic: Socialization",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
+"Non-working ages / working ages.",
+"Aging population."
 ]
 },
 {
-"t": "Social Interaction",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: In a/an consanguineous kinship, individuals are related by _____.",
+"t": "Urbanization",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Which statement about urbanization is supported by the Khan article?",
 "c": [
-"blood",
-"marriage",
-"affinal kinship",
-"fictive kinship"
-],
-"a": 0,
-"w": [
-"Correct. In a/an consanguineous kinship, individuals are related by blood. Affinal Kinship: Individuals that are related by choice such as in a marriage. Doesn't have to be your own choice Consanguineous Kinship: Related through blood",
-"“marriage” belongs to a different idea: In a/an affinal kinship, individuals are related by marriage.",
-"“affinal kinship” belongs to a different idea: In a/an affinal kinship, individuals are related by marriage.",
-"“fictive kinship” belongs to a different idea: In a/an fictive kinship, individuals are related through relationships other than genetics or marriage."
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 1 word(s) and starts with “B”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Primary group are your core social groups (parents, close friends, childhood) and contain _____ emotional bonds.",
-"c": [
-"strong",
-"Secondary",
-"subculture",
-"weaker"
-],
-"a": 0,
-"w": [
-"Correct. Primary group are your core social groups (parents, close friends, childhood) and contain strong emotional bonds. Primary Groups Secondary Groups Small, intimate, close-knit Large, impersonal, formal Long-lasting relationships Short-term, task-oriented interactions Emotional support and belonging Goal-oriented and instrumental Informal social control Formal rules and authority Personal, specific identity General, role-based identity Khan Academy Link",
-"“Secondary” belongs to a different idea: Secondary groups are based on a limited purpose/goal and contain weaker emotional bonds overall.",
-"“subculture” belongs to a different idea: A/an subculture is a group of people within a culture that distinguish themselves from the primary culture.",
-"“weaker” belongs to a different idea: Secondary groups are based on a limited purpose/goal and contain weaker emotional bonds overall."
-],
-"h": [
-"Topic: Social Interaction",
-"The answer has 1 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Interaction",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Secondary groups are based on a limited purpose/goal and contain _____ emotional bonds overall.",
-"c": [
-"strong",
-"Primary group",
-"weaker",
-"dictatorship"
+"About 20% of Americans live in cities",
+"Urbanization reduces the division of labor",
+"In 2008, more people lived in cities than in rural areas",
+"Most of the world's population already lived in cities in 1800"
 ],
 "a": 2,
 "w": [
-"“strong” belongs to a different idea: Primary group are your core social groups (parents, close friends, childhood) and contain strong emotional bonds.",
-"“Primary group” belongs to a different idea: Primary group are your core social groups (parents, close friends, childhood) and contain strong emotional bonds.",
-"Correct. Secondary groups are based on a limited purpose/goal and contain weaker emotional bonds overall. Primary Groups Secondary Groups Small, intimate, close-knit Large, impersonal, formal Long-lasting relationships Short-term, task-oriented interactions Emotional support and belonging Goal-oriented and instrumental Informal social control Formal rules and authority Personal, specific identity General, role-based identity Khan Academy Link",
-"“dictatorship” belongs to a different idea: A/an dictatorship is an authoritarian form of government, characterized by a single leader or group of leaders with either no party or a weak party, little mass mobilization, and limited political pluralism."
+"About 80% do.",
+"Cities INCREASE specialization.",
+"Why it's correct: In 1800, only ~3% of the world lived in cities. 2008 was the tipping point when over half of humanity became urban. About 80% of Americans are urban today. Cities offer specialized goods and services through the division of labor. Gentrification can raise property values and displace poorer residents (Harlem example).",
+"Only ~3% was urban in 1800."
 ],
 "h": [
-"Topic: Social Interaction",
-"The answer has 1 word(s) and starts with “W”",
-"Re-read the full card in the explanation after answering."
+"Tipping point.",
+"~3% in 1800."
 ]
 },
 {
-"t": "Social Structure",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Manifest functions are _____ that serve to help a given system.",
+"t": "Urbanization",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "According to conflict theory, cities primarily:",
+"c": [
+"Serve the interests of the wealthy",
+"Promote equal access to resources for all",
+"Develop naturally toward stable equilibrium",
+"Exist only through shared symbolic meanings"
+],
+"a": 0,
+"w": [
+"Why it's correct: Conflict theory sees urban development as shaped by powerful interests (e.g., real estate developers who profit when property values rise), with cities as amenity and entertainment centers for the wealthy while the poor are displaced (gentrification). Functionalists stress cities' efficiency and specialization.",
+"Conflict theory emphasizes unequal access.",
+"That's a functionalist view.",
+"That's symbolic interactionism."
+],
+"h": [
+"Who benefits?",
+"Gentrification."
+]
+},
+{
+"t": "Globalization",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Which theory argues that poor 'periphery' countries remain poor because of their position in a global economy dominated by 'core' countries?",
+"c": [
+"Functionalism",
+"Modernization theory",
+"Demographic transition theory",
+"Dependency theory"
+],
+"a": 3,
+"w": [
+"Functionalism focuses on stability within a society.",
+"Modernization says poor countries are simply at an earlier stage.",
+"That models birth and death rates.",
+"Why it's correct: Dependency theory, a reaction to modernization theory, uses world-systems ideas (core, semi-periphery, periphery from Wallerstein) to argue that peripheral countries are kept underdeveloped by exploitation. Modernization theory says every country follows the same path from traditional to modern. World-systems theory treats the world as a single unit."
+],
+"h": [
+"Reaction to modernization.",
+"Core exploits periphery."
+]
+},
+{
+"t": "Globalization",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Which is a commonly cited POSITIVE effect of globalization and free trade?",
+"c": [
+"Elimination of all worker exploitation",
+"Lower prices and better resource allocation",
+"Reduced cultural diffusion",
+"Guaranteed job growth in every core country"
+],
+"a": 1,
+"w": [
+"Exploitation is a cited NEGATIVE effect.",
+"Why it's correct: Khan notes benefits (better allocation of resources, lower prices, more global employment, higher output) and costs (job losses in core countries, worker exploitation, corporate political influence). Technology has exponentially sped up the diffusion of ideas compared with historical trade routes (the Silk Road).",
+"Globalization INCREASES diffusion.",
+"Core countries often LOSE jobs to outsourcing."
+],
+"h": [
+"Economic efficiency.",
+"Trade-offs."
+]
+},
+{
+"t": "Social movements",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Which theory says social movements succeed only when they can gather money, members and publicity?",
+"c": [
+"Relative deprivation theory",
+"Mass society theory",
+"Rational choice theory",
+"Resource mobilization theory"
+],
+"a": 3,
+"w": [
+"That focuses on perceived deprivation, not resources.",
+"That focuses on alienated individuals.",
+"That models individual cost–benefit decisions.",
+"Why it's correct: Resource mobilization: grievances alone aren't enough; success requires resources (funding, organization, media access). Relative deprivation: movements form when people feel deprived relative to others or to expectations (Khan's bistro owner vs frustrated $100k earner). Mass society theory: movements attract isolated individuals seeking belonging."
+],
+"h": [
+"Money, members, media.",
+"Organization."
+]
+},
+{
+"t": "Social theories",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Passage: noting that the hospital also employs residents and trains doctors (beyond treating illness) identifies its:",
 "c": [
 "Latent functions",
-"deliberate actions",
-"manifest actions",
-"unexpected, unintended, or unrecognized consequences"
-],
-"a": 1,
-"w": [
-"“Latent functions” belongs to a different idea: Latent functions are unexpected, unintended, or unrecognized consequences of manifest actions.",
-"Correct. Manifest functions are deliberate actions that serve to help a given system. vs latent function = unexpected, unintended, or unrecognized consequences of manifest actions Manifest and latent functions are part of the functionalist perspective Khan Academy Link",
-"“manifest actions” belongs to a different idea: Latent functions are unexpected, unintended, or unrecognized consequences of manifest actions.",
-"“unexpected, unintended, or unrecognized consequences” belongs to a different idea: Latent functions are unexpected, unintended, or unrecognized consequences of manifest actions."
-],
-"h": [
-"Topic: Social Structure",
-"The answer has 2 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Structure",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: Latent functions are unexpected, unintended, or unrecognized consequences of _____.",
-"c": [
-"deliberate actions",
-"gender scripts",
-"fictive kinship",
-"manifest actions"
-],
-"a": 3,
-"w": [
-"“deliberate actions” belongs to a different idea: Manifest functions are deliberate actions that serve to help a given system.",
-"“gender scripts” belongs to a different idea: Men should offer to take a woman's coat, pay the dinner check, etc. These are examples of gender scripts.",
-"“fictive kinship” belongs to a different idea: In a/an fictive kinship, individuals are related through relationships other than genetics or marriage.",
-"Correct. Latent functions are unexpected, unintended, or unrecognized consequences of manifest actions. vs manifest function = deliberate actions that serve to help a given system Manifest and latent functions are part of the functionalist perspective Ex: In the education system, the latent functions of the education system can be socialization, networking, or childcare, while the manifest function of schools is educate students. Khan Academy Link"
-],
-"h": [
-"Topic: Social Structure",
-"The answer has 2 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the activity undertaken, for the purpose of getting well, by those who consider themselves ill.",
-"c": [
-"Secondary",
-"Sick-role behavior",
-"Pull factors",
-"Push factors"
-],
-"a": 1,
-"w": [
-"“Secondary” belongs to a different idea: Secondary groups are based on a limited purpose/goal and contain weaker emotional bonds overall.",
-"Correct. Sick-role behavior is the activity undertaken, for the purpose of getting well, by those who consider themselves ill. Individual who has fallen ill is both physically sick and adherent to the social pattern of the sick role - Includes social norms surrounding \"being sick\" (rights and obligations - ie. exempt from performing normal social roles, exempt from responsibility for current state, obligated to get better as soon as possible, expected to seek medical help/treatment) YouTube Link",
-"“Pull factors” belongs to a different idea: Pull factors in migration describe reasons that drive people to move to a new country.",
-"“Push factors” belongs to a different idea: Push factors in migration describe reasons that drive people to move away from their country of origin."
-],
-"h": [
-"Topic: Social Behavior",
-"The answer has 2 word(s) and starts with “S”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Structure",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: _____ are those people born worldwide between 1946 and 1964, the time frame most commonly used to define them",
-"c": [
-"Moving across gender",
-"Material culture",
-"Fertility rate",
-"Baby boomers"
-],
-"a": 3,
-"w": [
-"“Moving across gender” belongs to a different idea: Define Gender fluid: Moving across gender",
-"“Material culture” belongs to a different idea: Material culture refers to the physical objects, resources, and spaces that people use to define their culture.",
-"“Fertility rate” belongs to a different idea: Fertility rate is the average number of children born to a woman during her lifetime in a population.",
-"Correct. Baby boomers are those people born worldwide between 1946 and 1964, the time frame most commonly used to define them Baby Boomers (1946-1964): care about health, wealth, quality Generation X (1965-1980): busy, cynical Generation Y (1980-1996): technology growing up Generation Z (1997-2015): born digital Khan Academy Link"
-],
-"h": [
-"Topic: Social Structure",
-"The answer has 2 word(s) and starts with “B”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Structure",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: A/an _____, is a part of a city in which members of a minority group live, typically as a result of social, legal, or economic pressure.",
-"c": [
-"ghetto",
-"more",
-"strong",
-"cult"
+"Dysfunctions",
+"Manifest functions",
+"Social facts"
 ],
 "a": 0,
 "w": [
-"Correct. A/an ghetto, is a part of a city in which members of a minority group live, typically as a result of social, legal, or economic pressure. Ghettos are often known for being more impoverished than other areas of the city - Restricted by economics or discrimination - Ghetto means \"foundry\" or \"iron works\" - Used by the Nazi regime as the first step in exterminating Jews in Eastern Europe",
-"“more” belongs to a different idea: A metropolis has more people than a city.",
-"“strong” belongs to a different idea: Primary group are your core social groups (parents, close friends, childhood) and contain strong emotional bonds.",
-"“cult” belongs to a different idea: A cult is a loose organization, typically formed around a charismatic leader."
+"Why it's correct: Manifest functions are intended and recognized (treating illness). Latent functions are unintended or unrecognized consequences (jobs, training). These are functionalist concepts (Merton), building on Durkheim's view of society as interconnected structures and social facts.",
+"Dysfunctions are harmful consequences.",
+"Treating illness is the manifest function.",
+"Social facts are external norms and structures that constrain people."
 ],
 "h": [
-"Topic: Social Structure",
-"The answer has 1 word(s) and starts with “G”",
-"Re-read the full card in the explanation after answering."
-]
+"Unintended consequences.",
+"Merton."
+],
+"p": "K2"
 },
 {
-"t": "Social Structure",
-"s": "Anki deck (Kaplan/Khan/MileDown)",
-"q": "Fill in the blank: What is a Megalopolis? _____.",
+"t": "Social theories",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Passage: the sociologist's focus on wealthy vs uninsured patients reflects which perspective?",
 "c": [
-"Core Periphery Semi-Periphery",
-"Moving across gender",
-"Many connected metropolises",
-"GI (Greatest) Generation"
-],
-"a": 2,
-"w": [
-"“Core Periphery Semi-Periphery” belongs to a different idea: The World-Systems Theory divides the world into 3 types of countries: Core Periphery Semi-Periphery",
-"“Moving across gender” belongs to a different idea: Define Gender fluid: Moving across gender",
-"Correct. What is a Megalopolis? Many connected metropolises. i.e. entire NE from Boston to NYC to DC",
-"“GI (Greatest) Generation” belongs to a different idea: GI (Greatest) Generation is from 1901-1924"
-],
-"h": [
-"Topic: Social Structure",
-"The answer has 3 word(s) and starts with “M”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: A cohort study follows a subset of population with risk factor exposure over a _____.",
-"c": [
-"forward",
-"structural oppression and inequality",
-"compete for resources",
-"defined period of time"
-],
-"a": 3,
-"w": [
-"“forward” belongs to a different idea: A Prospective Cohort Study follows a group of individuals looking forward in time.",
-"“structural oppression and inequality” belongs to a different idea: According to feminist theory, women's structural oppression and inequality stem from capitalism, patriarchy, and racism.",
-"“compete for resources” belongs to a different idea: Conflict sociology is the study of the way that distinct groups compete for resources.",
-"Correct. A cohort study follows a subset of population with risk factor exposure over a defined period of time. Ex. Whether smoking associates with developing lung cancer. Cohort studies sort patients into groups based on risk factor exposure and then follow them to see if they develop a certain outcome over time. Cohort studies are longitudinal, cross-sectional are a snapshot at one moment in time."
-],
-"h": [
-"Topic: Behavior",
-"The answer has 4 word(s) and starts with “D”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ studies are observational studies that compare groups with a given exposure or risk factor to a group without such exposure.",
-"c": [
-"Cohort",
-"Reference group",
-"Religiosity",
-"Ethnicity"
-],
-"a": 0,
-"w": [
-"Correct. Cohort studies are observational studies that compare groups with a given exposure or risk factor to a group without such exposure. Ex. Female nurses who smoke and ones who do not smoke when looking at lung cancer. Cohort studies sort patients into groups based on risk factor exposure and then follow them to see if they develop a certain outcome over time. Cohort studies are longitudinal, cross-sectional are a snapshot at one moment in time.",
-"“Reference group” belongs to a different idea: Reference group is the group to which we compare ourselves.",
-"“Religiosity” belongs to a different idea: Religiosity refers to the extent to which a given religion, or religious doctrine, is incorporated into aspects of an individual's life.",
-"“Ethnicity” belongs to a different idea: Ethnicity refers to groups of people who share cultural beliefs, language, as well as history."
-],
-"h": [
-"Topic: Behavior",
-"The answer has 1 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Behavior",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: A Prospective Cohort Study follows a group of individuals looking _____ in time.",
-"c": [
-"compare ourselves",
-"forward",
-"blood",
-"defined period of time"
-],
-"a": 1,
-"w": [
-"“compare ourselves” belongs to a different idea: Reference group is the group to which we compare ourselves.",
-"Correct. A Prospective Cohort Study follows a group of individuals looking forward in time. Versus Retrospective Cohort Study that follows a group looking back in time Ex. Follow a cohort of middle-aged truck drivers who vary in terms of smoking habits, to test the hypothesis that the 20-year incidence rate of lung cancer (CA) will be highest among heavy smokers, followed by moderate smokers, and then nonsmokers.",
-"“blood” belongs to a different idea: In a/an consanguineous kinship, individuals are related by blood.",
-"“defined period of time” belongs to a different idea: A cohort study follows a subset of population with risk factor exposure over a defined period of time."
-],
-"h": [
-"Topic: Behavior",
-"The answer has 1 word(s) and starts with “F”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Culture",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ describes the passing of cultural elements from one generation to the next.",
-"c": [
-"Always-On Generation",
-"Cultural assimilation",
-"Cultural transmission",
-"Cultural diffusion"
-],
-"a": 2,
-"w": [
-"“Always-On Generation” belongs to a different idea: Always-On Generation is from 2004+.",
-"“Cultural assimilation” belongs to a different idea: Cultural assimilation is the process by which an immigrant or minority takes up elements of mainstream culture.",
-"Correct. Cultural transmission describes the passing of cultural elements from one generation to the next. The components of culture that are transmitted are done via education, socialization, etc. An example would be learning the national anthem in school. This is in contrast to cultural diffusion, which is the spreading of culture from one group to another.",
-"“Cultural diffusion” belongs to a different idea: Cultural diffusion is the spread of cultural elements from one society to another."
-],
-"h": [
-"Topic: Culture",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Culture",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the spread of cultural elements from one society to another.",
-"c": [
-"Social dysfunction",
-"Cultural transmission",
-"Cultural diffusion",
-"Cultural assimilation"
-],
-"a": 2,
-"w": [
-"“Social dysfunction” belongs to a different idea: Social dysfunction is a process that has undesireable consequences and may reduce the stability of society.",
-"“Cultural transmission” belongs to a different idea: Cultural transmission describes the passing of cultural elements from one generation to the next.",
-"Correct. Cultural diffusion is the spread of cultural elements from one society to another. This functions to expand the scope of culture via interactions between different societies. An example would be the global spread of culture surrounding food, or food customs, that are no longer tied to a specific group. This is in contrast to cultural transmission, which is the spreading of culture from one generation to another.",
-"“Cultural assimilation” belongs to a different idea: Cultural assimilation is the process by which an immigrant or minority takes up elements of mainstream culture."
-],
-"h": [
-"Topic: Culture",
-"The answer has 2 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Institutions",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is when a teacher's beliefs about a student, positive or negative, result in the student meeting those expectations.",
-"c": [
-"Pull factors",
-"Push factors",
-"Educational stratification",
-"Teacher expectancy"
-],
-"a": 3,
-"w": [
-"“Pull factors” belongs to a different idea: Pull factors in migration describe reasons that drive people to move to a new country.",
-"“Push factors” belongs to a different idea: Push factors in migration describe reasons that drive people to move away from their country of origin.",
-"“Educational stratification” belongs to a different idea: Educational stratification refers to the mechanisms that produce inequality in educational access (available schools, graduation rates, etc.).",
-"Correct. Teacher expectancy is when a teacher's beliefs about a student, positive or negative, result in the student meeting those expectations. I.e. a teacher believing that a student is smart leads to that student excelling, or conversely believing that a student is lazy leading to that student underachieving. Is thought to occur as the beliefs of the teacher unconsciously influence their actions, which lead to them treating students in differing manners."
-],
-"h": [
-"Topic: Social Institutions",
-"The answer has 2 word(s) and starts with “T”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Institutions",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ refers to the mechanisms that produce inequality in educational access (available schools, graduation rates, etc.).",
-"c": [
-"Educational stratification",
-"Hidden curriculum",
-"Gender script",
-"Material culture"
-],
-"a": 0,
-"w": [
-"Correct. Educational stratification refers to the mechanisms that produce inequality in educational access (available schools, graduation rates, etc.). Students may be stratified within an educational system due to social inequalities related to class, gender, race, etc. Example: students with high social standing, or from more affluent socioeconomic backgrounds, may have a greater number, or greater quality, of options (well-funded schools, private schools) that are less available, or unavailable to students from less privileged backgrounds.",
-"“Hidden curriculum” belongs to a different idea: Hidden curriculum refers to the unwritten, unofficial, and often unintended lessons, values, and perspectives that students learn in school.",
-"“Gender script” belongs to a different idea: Gender script refers to a society's rules/guidelines for each gender.",
-"“Material culture” belongs to a different idea: Material culture refers to the physical objects, resources, and spaces that people use to define their culture."
-],
-"h": [
-"Topic: Social Institutions",
-"The answer has 2 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Institutions",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is a social institution that serves to address the spiritual needs of a society, as can provide a framework for norms and values.",
-"c": [
-"Socialization",
-"Religion",
-"Culture",
-"Collectivistic"
-],
-"a": 1,
-"w": [
-"“Socialization” belongs to a different idea: Socialization is the process of internalizing the social norms and values expected in one’s society.",
-"Correct. Religion is a social institution that serves to address the spiritual needs of a society, as can provide a framework for norms and values. Specific beliefs and rituals may support the understanding of morality, as well as the meaning of life and death.",
-"“Culture” belongs to a different idea: Culture is defined as the social behavior and norms found in human societies.",
-"“Collectivistic” belongs to a different idea: Collectivistic cultures emphasize the needs and goals of the group as a whole over the needs and desires of each individual."
-],
-"h": [
-"Topic: Social Institutions",
-"The answer has 1 word(s) and starts with “R”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Institutions",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: A _____ is a loose organization, typically formed around a charismatic leader.",
-"c": [
-"cult",
-"ghetto",
-"dictatorship",
-"bourgeoisie"
-],
-"a": 0,
-"w": [
-"Correct. A cult is a loose organization, typically formed around a charismatic leader. The term “cult” can be negative, however it can also be used within sociology to describe any new religious group, without necessarily evaluating or judging that group.",
-"“ghetto” belongs to a different idea: A/an ghetto, is a part of a city in which members of a minority group live, typically as a result of social, legal, or economic pressure.",
-"“dictatorship” belongs to a different idea: A/an dictatorship is an authoritarian form of government, characterized by a single leader or group of leaders with either no party or a weak party, little mass mobilization, and limited political pluralism.",
-"“bourgeoisie” belongs to a different idea: The bourgeoisie is defined as the middle class, typically used with reference to feelings of materialism when describing the middle class."
-],
-"h": [
-"Topic: Social Institutions",
-"The answer has 1 word(s) and starts with “C”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Demographic Structure of Society",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is a demographic category that groups individuals based on shared physical traits (eg, hair texture, skin color, etc.) as well as a presumed shared ancestry.",
-"c": [
-"Secondary",
+"Functionalism",
 "Symbolic interactionism",
-"Race",
-"Ethnicity"
+"Conflict theory",
+"Rational choice theory"
 ],
 "a": 2,
 "w": [
-"“Secondary” belongs to a different idea: Secondary groups are based on a limited purpose/goal and contain weaker emotional bonds overall.",
-"“Symbolic interactionism” belongs to a different idea: Symbolic interactionism is the study of the way individuals interact through a shared understanding of words, gestures, and other symbols.",
-"Correct. Race is a demographic category that groups individuals based on shared physical traits (eg, hair texture, skin color, etc.) as well as a presumed shared ancestry. Race was previously assumed to reflect specific biological differences between groups of people, though there are no clear genetic markers that characteristically define any given racial category.",
-"“Ethnicity” belongs to a different idea: Ethnicity refers to groups of people who share cultural beliefs, language, as well as history."
+"Functionalism focuses on how institutions maintain stability.",
+"That's the family-interview part (meanings).",
+"Why it's correct: Conflict theory (Marx; feminist theory is an offshoot) focuses on inequality and competition for scarce resources between groups (here, by wealth and insurance). Applied to medicine: stratified access and care (Khan's 'Relating social theories to medicine').",
+"That models individual self-interested decisions."
 ],
 "h": [
-"Topic: Demographic Structure of Society",
-"The answer has 1 word(s) and starts with “R”",
-"Re-read the full card in the explanation after answering."
-]
+"Inequality.",
+"Haves vs have-nots."
+],
+"p": "K2"
 },
 {
-"t": "Demographic Structure of Society",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ refers to groups of people who share cultural beliefs, language, as well as history.",
+"t": "Social theories",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Passage: interviewing patients about how a diagnosis changed family members' treatment of them reflects:",
 "c": [
-"Cultural transmission",
-"Ethnicity",
-"Cultural diffusion",
-"Agender"
+"World-systems theory",
+"Symbolic interactionism",
+"Conflict theory",
+"Functionalism"
 ],
 "a": 1,
 "w": [
-"“Cultural transmission” belongs to a different idea: Cultural transmission describes the passing of cultural elements from one generation to the next.",
-"Correct. Ethnicity refers to groups of people who share cultural beliefs, language, as well as history. Ethnicities are social constructs; as such the definition and significance of ethnic groups can vary. An example of this would be Irish, Polish, and Italian American groups in the United States during the 19th century which were broadly considered to be important categories, though have comparatively assimilated into mainstream US culture current day.",
-"“Cultural diffusion” belongs to a different idea: Cultural diffusion is the spread of cultural elements from one society to another.",
-"“Agender” belongs to a different idea: Agender refers to people who don't identify themselves with any particular gender"
+"That analyzes the global economy.",
+"Why it's correct: Symbolic interactionism (Mead): people act based on the meanings they assign to things, and meanings arise and change through interaction (Khan's tree example). It's a micro-level perspective, criticized as not addressing large-scale structures.",
+"Conflict theory is macro-level and focuses on inequality.",
+"Functionalism is macro-level and focuses on stability."
 ],
 "h": [
-"Topic: Demographic Structure of Society",
-"The answer has 1 word(s) and starts with “E”",
-"Re-read the full card in the explanation after answering."
-]
+"Meanings in interaction.",
+"Micro level."
+],
+"p": "K2"
 },
 {
-"t": "Social Change",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ is the process of development of industries and systems of production, typically based on increases in efficiency.",
+"t": "Social theories",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Money has value only because people collectively agree it does. Which theory emphasizes this?",
 "c": [
-"Globalization",
-"Socialization",
-"Capitalism",
-"Industrialization"
-],
-"a": 3,
-"w": [
-"“Globalization” belongs to a different idea: Globalization is the process of integrating a global economy with free trade and tapping into foreign labor markets.",
-"“Socialization” belongs to a different idea: Socialization is the process of internalizing the social norms and values expected in one’s society.",
-"“Capitalism” belongs to a different idea: Capitalism is an economic system based on the private ownership of the means of production and their operation for profit",
-"Correct. Industrialization is the process of development of industries and systems of production, typically based on increases in efficiency. Historically, this involves a transition away from agrarian economies (farms, crops) toward urban and industrial economies (manufacturing, production, etc.). This often also involves population transfer toward urban environments, as a result."
-],
-"h": [
-"Topic: Social Change",
-"The answer has 1 word(s) and starts with “I”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Change",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ in migration describe reasons that drive people to move away from their country of origin.",
-"c": [
-"Push factors",
-"Material culture",
-"Pull factors",
-"Baby boomers"
-],
-"a": 0,
-"w": [
-"Correct. Push factors in migration describe reasons that drive people to move away from their country of origin. This is in contrast to pull factors, which drive people to move to a given country.",
-"“Material culture” belongs to a different idea: Material culture refers to the physical objects, resources, and spaces that people use to define their culture.",
-"“Pull factors” belongs to a different idea: Pull factors in migration describe reasons that drive people to move to a new country.",
-"“Baby boomers” belongs to a different idea: Baby boomers are those people born worldwide between 1946 and 1964, the time frame most commonly used to define them"
-],
-"h": [
-"Topic: Social Change",
-"The answer has 2 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
-]
-},
-{
-"t": "Social Change",
-"s": "Anki deck (UWorld Books)",
-"q": "Fill in the blank: _____ in migration describe reasons that drive people to move to a new country.",
-"c": [
-"Push factors",
-"Baby boomers",
-"Pull factors",
-"Material culture"
+"Rational choice theory",
+"Functionalism",
+"Social constructionism",
+"Exchange theory"
 ],
 "a": 2,
 "w": [
-"“Push factors” belongs to a different idea: Push factors in migration describe reasons that drive people to move away from their country of origin.",
-"“Baby boomers” belongs to a different idea: Baby boomers are those people born worldwide between 1946 and 1964, the time frame most commonly used to define them",
-"Correct. Pull factors in migration describe reasons that drive people to move to a new country. This is in contrast to push factors, which drive people to move away from a given country, often their country of origin.",
-"“Material culture” belongs to a different idea: Material culture refers to the physical objects, resources, and spaces that people use to define their culture."
+"That models self-interested decisions.",
+"That's about how parts maintain stability.",
+"Why it's correct: Social constructionism: many aspects of reality (money, race, gender) exist through social agreement rather than inherently. Brute facts exist independently of agreement. Criticism: it can underweight natural phenomena's effects on society (Khan).",
+"That applies rational choice to social interactions."
 ],
 "h": [
-"Topic: Social Change",
-"The answer has 2 word(s) and starts with “P”",
-"Re-read the full card in the explanation after answering."
+"Agreed-upon value.",
+"Race and gender too."
+]
+},
+{
+"t": "Social theories",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Exchange theory predicts that a social interaction resulting in approval is more likely to be repeated because:",
+"c": [
+"People maximize rewards, minimize costs",
+"Groups compete for scarce resources",
+"Society seeks equilibrium",
+"Meanings are negotiated symbolically"
+],
+"a": 0,
+"w": [
+"Why it's correct: Exchange theory applies rational choice theory to social interaction: people repeat rewarded interactions and avoid punished ones. Rational choice assumes complete, transitive preferences (if A > B and B > C, then A > C) and full information, which are criticized as unrealistic.",
+"That's conflict theory.",
+"That's functionalism.",
+"That's symbolic interactionism."
+],
+"h": [
+"Rewards vs costs.",
+"Rational choice."
+]
+},
+{
+"t": "Institutions",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Defining childbirth as a medical event managed by doctors (e.g., planned C-sections) is an example of:",
+"c": [
+"Secularization",
+"Bureaucratization",
+"The sick role",
+"Medicalization"
+],
+"a": 3,
+"w": [
+"That's religion's declining influence.",
+"That's increasing formal rules and hierarchy.",
+"The sick role concerns the expectations of ill people.",
+"Why it's correct: Medicalization: human conditions become defined and treated as medical problems, subject to diagnosis and treatment (Khan's birth example). The 'sick role' (Parsons) describes the rights and obligations of the ill: exemption from normal duties, but the obligation to seek help and try to get well. (Khan's transcript says 'sick rule'; the term is sick ROLE.)"
+],
+"h": [
+"Becomes a medical issue.",
+"Birth example."
+]
+},
+{
+"t": "Institutions",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Which statement about education as an institution matches Khan's discussion?",
+"c": [
+"Schools transmit only academic content",
+"Funding is equal across all US districts",
+"Property-tax funding reproduces inequality",
+"Teachers treat every student identically"
+],
+"a": 2,
+"w": [
+"Schools also transmit norms (the hidden curriculum).",
+"Property-tax funding creates disparities.",
+"Why it's correct: Education transmits knowledge but also socializes inequality: teacher expectations differ by student (girls vs boys treated differently), and funding by local property taxes creates gaps between rich and poor districts. The 'hidden curriculum' teaches norms such as obedience and punctuality.",
+"Khan notes differential expectations."
+],
+"h": [
+"Funding source.",
+"Hidden curriculum."
+]
+},
+{
+"t": "Race & ethnicity",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "In the 1800s, a person with any Black ancestor could be classified as Black even if they appeared white. This illustrates:",
+"c": [
+"Race as a social construct",
+"Ethnicity as shared ancestry and culture",
+"Assimilation",
+"Race as a purely biological category"
+],
+"a": 0,
+"w": [
+"Why it's correct: Racial categories are socially defined and change over time (the 'one-drop' rule; Irish, Italian and Jewish immigrants weren't considered 'white' in the early 1900s). Humans are ~99.9% genetically identical, so racial categories don't reflect clear genetic divisions. Racial formation theory (Omi & Winant) examines the economic, social and political forces that create races.",
+"Ethnicity is about culture; this example concerns racial classification rules.",
+"Assimilation is a minority group adopting the majority culture.",
+"The shifting definitions show social construction."
+],
+"h": [
+"One-drop rule.",
+"Definitions change."
+]
+},
+{
+"t": "Immigration",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "The 1986 Immigration Reform and Control Act did which two things?",
+"c": [
+"Established open borders",
+"Ended all immigration and deported everyone",
+"Created the first green card",
+"Employer sanctions plus amnesty"
+],
+"a": 3,
+"w": [
+"It added enforcement, not open borders.",
+"It did neither.",
+"Green cards predate 1986.",
+"Why it's correct: IRCA (1986) made it illegal to knowingly hire undocumented immigrants (employer sanctions) and gave legal status to many undocumented immigrants already in the US (Khan). After September 11, 2001, immigration scrutiny increased worldwide. People migrate due to push factors (war, famine) and pull factors (jobs)."
+],
+"h": [
+"Employer sanctions + amnesty.",
+"1986."
+]
+},
+{
+"t": "Culture",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "A small group within a society that practices polygamy in violation of the law is best described as a:",
+"c": [
+"Dominant culture",
+"Counterculture",
+"Subculture",
+"Culture lag"
+],
+"a": 1,
+"w": [
+"The group opposes the dominant culture.",
+"Why it's correct: Subculture: a group with distinct norms that still coexists with the dominant culture (regional subcultures, college subcultures). Counterculture: a group whose norms seriously conflict with the larger culture, sometimes violating its laws (Khan's polygamy example).",
+"Subcultures differ but don't fundamentally oppose dominant norms.",
+"That's culture failing to keep up with technology."
+],
+"h": [
+"Opposes the mainstream.",
+"Violates laws."
+]
+},
+{
+"t": "Culture",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Society struggles to create norms and laws about privacy after smartphones spread rapidly. This illustrates:",
+"c": [
+"Cultural diffusion",
+"Culture shock",
+"Culture lag",
+"Cultural relativism"
+],
+"a": 2,
+"w": [
+"Diffusion is spread between cultures.",
+"Culture shock is a personal experience in a foreign environment.",
+"Why it's correct: Culture lag (Ogburn): non-material culture (norms, values, laws) takes time to catch up with technological (material) change, producing social problems. Culture shock is disorientation when entering an unfamiliar culture. Diffusion is the spread of cultural elements (McDonald's in Asia).",
+"That's judging cultures on their own terms."
+],
+"h": [
+"Technology outpaces norms.",
+"Ogburn."
+]
+},
+{
+"t": "Culture",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "Northern Europeans descended from cattle-herding cultures are far more likely to digest milk as adults. This is an example of:",
+"c": [
+"Gene–culture coevolution",
+"Pure genetic drift with no cultural cause",
+"Culture lag",
+"Cultural relativism"
+],
+"a": 0,
+"w": [
+"Why it's correct: Cultural practices (dairying, ~6,000+ years ago) created selection pressure favoring lactase persistence, so culture shaped genetic evolution (Khan's 'Evolution and human culture'). Agriculture (~10,000 years ago) similarly transformed human societies.",
+"The cultural practice created the selection pressure.",
+"That's norms lagging behind technology.",
+"That's an attitude toward other cultures."
+],
+"h": [
+"Dairying.",
+"Culture → genes."
+]
+},
+{
+"t": "Mass media",
+"s": "Khan Academy (MCAT Foundation 9)",
+"q": "From a conflict or feminist perspective, mass media primarily:",
+"c": [
+"Has no influence on attitudes",
+"Reinforces the dominant ideology and stereotypes",
+"Provides entertainment that maintains stability",
+"Creates meaning only through individual interactions"
+],
+"a": 1,
+"w": [
+"Media strongly influence attitudes and norms.",
+"Why it's correct: Functionalists see media as providing entertainment, socialization and information. Conflict and feminist theorists argue media misrepresents groups and reinforces the dominant ideology. Khan cites children seeing ~20,000 TV commercials a year. Gatekeeping controls which content reaches the public.",
+"That's functionalism.",
+"That's symbolic interactionism."
+],
+"h": [
+"Dominant ideology.",
+"Stereotypes."
 ]
 }
 ]

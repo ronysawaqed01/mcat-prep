@@ -417,6 +417,28 @@ window.CHAPTER_DATA["biochemistry-06"]={
 "No introns."
 ],
 "_fixed": 1
+},
+{
+"t": "Biotechnology",
+"s": "Khan Academy gap check",
+"q": "A researcher wants to compare the expression of thousands of genes between tumor and normal tissue at once. Which technique fits best?",
+"c": [
+"Sanger sequencing of one gene",
+"Southern blot",
+"A DNA microarray",
+"Western blot"
+],
+"a": 2,
+"w": [
+"That reads one sequence, not genome-wide expression.",
+"Southern blots detect a specific DNA sequence, one probe at a time.",
+"Why it's correct: Microarrays contain thousands of known DNA probes on a chip. Fluorescently labeled cDNA from each sample hybridizes to them, and relative fluorescence shows expression levels genome-wide. Southern blot detects specific DNA sequences, Northern blot specific RNA, Western blot specific proteins. RNA-seq is the modern sequencing-based alternative.",
+"Western blots detect specific proteins."
+],
+"h": [
+"Thousands of probes.",
+"Hybridization chip."
+]
 }
 ]
 };
