@@ -360,7 +360,20 @@ function startExam(p,n,keepOrder){
     for(let i=groups.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[groups[i],groups[j]]=[groups[j],groups[i]];}
     list=groups.flat();
   }
-  exam={qs:list.slice(0,n),ans:{},flag:{},i:0,start:Date.now()};
+  // Shuffle answer choices on every attempt (no letter correct more than 3 times in a row)
+  const run=[];
+  const qs=list.slice(0,n).map(q=>{
+    let perm;
+    for(let t=0;t<20;t++){
+      perm=[0,1,2,3];
+      for(let i=3;i>0;i--){const j=Math.floor(Math.random()*(i+1));[perm[i],perm[j]]=[perm[j],perm[i]];}
+      const na=perm.indexOf(q.a);
+      if(!(run.length>=3&&run.slice(-3).every(x=>x===na)))break;
+    }
+    const na=perm.indexOf(q.a);run.push(na);
+    return Object.assign({},q,{c:perm.map(k=>q.c[k]),w:perm.map(k=>q.w[k]),a:na});
+  });
+  exam={qs,ans:{},flag:{},i:0,start:Date.now()};
   clearInterval(timer);
   timer=setInterval(()=>{const el=document.getElementById("clock");if(el)el.textContent=fmt(Date.now()-exam.start);},1000);
   renderQ();
