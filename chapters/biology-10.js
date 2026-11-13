@@ -1064,6 +1064,28 @@ window.CHAPTER_DATA["biology-10"]={
 "Whole cell lost.",
 "Sebum."
 ]
+},
+{
+"t": "Skin",
+"s": "Khan Academy F1–5 review",
+"q": "The epidermis is classified as which type of epithelium?",
+"c": [
+"Pseudostratified ciliated columnar",
+"Stratified squamous, keratinized",
+"Transitional (urothelium)",
+"Simple squamous, keratinized"
+],
+"a": 1,
+"w": [
+"This lines the airways (with cilia).",
+"Why it's correct: The epidermis is keratinized stratified squamous epithelium: basale → spinosum → granulosum → (lucidum, thick skin) → corneum. The stratum corneum is 15–30 layers of dead, flattened, keratin-filled cells. (Khan's epidermis video calls them 'simple squamous'; 'simple' means one layer, so that's wrong.) Simple squamous lines alveoli and capillaries (endothelium).",
+"This lines the bladder and ureters.",
+"'Simple' means a single layer; the epidermis is many layers."
+],
+"h": [
+"Many layers.",
+"Dead keratinocytes on top."
+]
 }
 ],
 "F": [

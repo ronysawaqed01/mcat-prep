@@ -941,6 +941,50 @@ window.CHAPTER_DATA["biology-12"]={
 "H-W requires random."
 ],
 "_fixed": 1
+},
+{
+"t": "Genetics Basics",
+"s": "Khan Academy F1–5 review",
+"q": "Two genes are 20 map units apart. In roughly what fraction of meioses does a crossover occur between them?",
+"c": [
+"About 20%",
+"About 10%",
+"About 80%",
+"About 40%"
+],
+"a": 3,
+"w": [
+"That's the recombinant-gamete frequency, not the meiosis frequency.",
+"This halves instead of doubling; each crossover makes only half the products recombinant.",
+"That would give 40 map units.",
+"Why it's correct: Map units = % recombinant GAMETES. A single crossover involves only 2 of the 4 chromatids, so a meiosis with a crossover yields 50% recombinant products. 20% recombinant gametes ÷ 0.5 ≈ 40% of meioses with a crossover in that interval. (Khan's gene-mapping video equates map units with the % of meioses; that's a common slip.)"
+],
+"h": [
+"2 of 4 chromatids.",
+"Gametes vs meioses."
+]
+},
+{
+"t": "Evolution",
+"s": "Khan Academy F1–5 review",
+"q": "Two species split 10 million years ago and now differ at 100 sites in a gene. What is the substitution rate per lineage?",
+"c": [
+"5 per million years",
+"20 per million years",
+"10 per million years",
+"1 per million years"
+],
+"a": 0,
+"w": [
+"Why it's correct: Differences accumulate along BOTH branches since the split, so the total time of evolution is 2 × 10 = 20 million years. 100 ÷ 20 = 5 substitutions per million years per lineage. (Khan's evolutionary-time article divides by 10, giving 10/My, which double-counts.) This is the logic of the molecular clock.",
+"This multiplies instead of dividing by the total branch length.",
+"This forgets that both lineages evolved for 10 My.",
+"That would produce only 20 differences."
+],
+"h": [
+"Two branches.",
+"Molecular clock."
+]
 }
 ]
 };

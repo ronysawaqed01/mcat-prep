@@ -490,6 +490,28 @@ window.CHAPTER_DATA["biochemistry-10"]={
 "O₂ → H₂O."
 ],
 "_fixed": 1
+},
+{
+"t": "Citric Acid Cycle",
+"s": "Khan Academy F1–5 review",
+"q": "Acetyl-CoA labeled with ¹⁴C in both acetyl carbons enters the citric acid cycle. Where are the two CO₂ released in that FIRST turn derived from?",
+"c": [
+"The carboxyl carbon of pyruvate",
+"Carbons that came from oxaloacetate",
+"The two labeled acetyl carbons",
+"One acetyl carbon and one oxaloacetate carbon"
+],
+"a": 1,
+"w": [
+"That carbon was already lost as CO₂ by PDH, before the cycle.",
+"Why it's correct: Both decarboxylations (isocitrate DH and α-ketoglutarate DH) remove carbons that entered the cycle as oxaloacetate. The labeled acetyl carbons stay in the regenerated oxaloacetate (scrambled by symmetric succinate) and are only lost as CO₂ in later turns. (Khan's citric acid cycle article says the CO₂ come from the same carbons as the pyruvate; that's wrong. Only PDH's CO₂ comes directly from pyruvate's carboxyl.) The net count per turn is still 2 C in, 2 CO₂ out.",
+"Acetyl carbons are retained in the first turn and lost in later turns.",
+"Neither CO₂ in the first turn comes from the acetyl group."
+],
+"h": [
+"Follow the label.",
+"Isocitrate DH, α-KG DH."
+]
 }
 ]
 };

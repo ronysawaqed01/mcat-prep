@@ -1480,6 +1480,28 @@ window.CHAPTER_DATA["biology-02"]={
 "So mitochondrial inheritance is maternal (Chapter 1 pedigree)."
 ],
 "_fixed": 1
+},
+{
+"t": "Cell Cycle",
+"s": "Khan Academy F1–5 review",
+"q": "Which pairing correctly describes human telomeres and replicative senescence?",
+"c": [
+"TTAGGG repeats; about 40–60 divisions",
+"TTAGGG repeats; telomerase in all cells",
+"AATCCC repeats; unlimited divisions",
+"TATA repeats; about 500 divisions"
+],
+"a": 0,
+"w": [
+"Why it's correct: Human telomeres are thousands of 5′-TTAGGG-3′ repeats (written GGTTAG in one Khan video, which is the same repeat shifted). Without telomerase, the end-replication problem shortens them each division, and normal somatic cells stop dividing after about 40–60 doublings (the Hayflick limit; one Khan video says ~60–70). Stem, germ and most cancer cells express telomerase.",
+"Most somatic cells lack telomerase, which is why telomeres shorten.",
+"AATCCC is the complementary strand read the other way, and somatic cells have limits.",
+"TATA is a promoter element, not the telomere repeat."
+],
+"h": [
+"Hayflick limit.",
+"End-replication problem."
+]
 }
 ]
 };

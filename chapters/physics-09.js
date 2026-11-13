@@ -516,6 +516,28 @@ window.CHAPTER_DATA["physics-09"]={
 "E = mc².",
 "c² = 9 × 10¹⁶."
 ]
+},
+{
+"t": "Half-life",
+"s": "Khan Academy F1–5 review",
+"q": "Radiocarbon (¹⁴C, t½ ≈ 5,730 yr) dating is practical for samples up to roughly:",
+"c": [
+"About 4.5 billion years old",
+"About 1 million years old",
+"About 50,000 years old",
+"About 5,000 years old"
+],
+"a": 2,
+"w": [
+"That's Earth's age, dated with U-Pb, not carbon.",
+"After ~175 half-lives no measurable ¹⁴C remains.",
+"Why it's correct: After ~9 half-lives (≈ 50,000 yr) less than 0.2% of the original ¹⁴C remains, too little to measure reliably. Older samples need isotopes with longer half-lives (K-40/Ar-40, U-Pb). (Khan's decay-graphs article quotes a ~5,000-yr half-life and a 100,000-yr fossil dated by carbon; that age is beyond carbon dating's range.)",
+"That's about one half-life; much older samples can be dated."
+],
+"h": [
+"~9 half-lives.",
+"Too little ¹⁴C left."
+]
 }
 ]
 };

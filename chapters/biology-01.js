@@ -2169,6 +2169,50 @@ window.CHAPTER_DATA["biology-01"]={
 "Lacto-BACILLUS → rod. Staphylo-COCCUS → sphere.",
 "(Bonus: Treponema pallidum, which causes syphilis, is spiral and is treated with penicillin G.)"
 ]
+},
+{
+"t": "Microbiome",
+"s": "Khan Academy F1–5 review",
+"q": "What is the current best estimate for bacteria in the human body?",
+"c": [
+"About 10% of body mass is bacteria",
+"Fewer than a million bacteria in total",
+"About 10 bacteria for every human cell",
+"Roughly equal to human cells (~1:1)"
+],
+"a": 3,
+"w": [
+"Bacteria weigh only ~0.2 kg, well under 1% of body mass.",
+"Tens of trillions of bacteria live mainly in the colon.",
+"This old 10:1 estimate has been revised to roughly 1:1.",
+"Why it's correct: Sender, Fuchs & Milo (2016) estimate ~30–37 trillion human cells (most of them RBCs) and ~38 trillion bacteria, weighing about 0.2 kg (≈0.3% of body mass). The old '10 bacteria per human cell' and '100 trillion human cells' figures (repeated in Khan's bacteria and cell videos) come from a 1970s back-of-envelope estimate."
+],
+"h": [
+"Sender et al. 2016.",
+"Ratio near 1."
+]
+},
+{
+"t": "Organelles",
+"s": "Khan Academy F1–5 review",
+"q": "Which components carry electrons from Complexes I and II to Complex III in the electron transport chain?",
+"c": [
+"ATP synthase, which relays electrons",
+"NAD⁺, which picks electrons up again",
+"Cytochrome c, a soluble heme protein",
+"Coenzyme Q (ubiquinone)"
+],
+"a": 3,
+"w": [
+"ATP synthase uses the H⁺ gradient and carries no electrons.",
+"NADH is oxidized at Complex I; NAD⁺ doesn't shuttle to III.",
+"Cytochrome c shuttles electrons from III to IV, not into III.",
+"Why it's correct: Ubiquinone (CoQ) diffuses in the inner membrane, accepting electrons from Complex I (NADH) and Complex II (succinate/FADH₂) and delivering them to Complex III. Cytochrome c (a water-soluble protein in the intermembrane space) then carries them from III to IV. CoQ isn't a cytochrome (Khan's mitochondria video calls it 'cytochrome Q')."
+],
+"h": [
+"Lipid-soluble mobile carrier.",
+"Q → III, cyt c → IV."
+]
 }
 ]
 };

@@ -669,6 +669,65 @@ window.SHEET_DATA["biochemistry-equations"]={
      "src": "Review sheet appendix"
     }
    ]
+  },
+  {
+   "label": "Khan Academy corrections (what the videos got wrong)",
+   "items": [
+    {
+     "n": "ATP per glucose",
+     "eq": "~30–32 (2.5 per NADH, 1.5 per FADH₂)",
+     "note": "Khan's cellular respiration, Krebs and ETC videos use 38 (3 and 2); Khan's own later video gives 30–32.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "TCA carbon fate",
+     "eq": "First-turn CO₂ come from oxaloacetate carbons; acetyl carbons are lost in later turns",
+     "note": "Khan's citric acid cycle article says they're 'the same carbons that came from' pyruvate.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Pentose phosphate (non-oxidative)",
+     "eq": "Transketolase: X5P + R5P → S7P (7C) + G3P (3C); transaldolase: S7P + G3P → F6P + E4P",
+     "note": "Khan's article describes two R5P making a 10-carbon molecule.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Palmitate oxidation",
+     "eq": "8 × 10 + 7 × 2.5 + 7 × 1.5 = 108 gross − 2 = 106 net ATP",
+     "note": "Khan's video totals 107; old values give 129.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "5′ cap",
+     "eq": "7-methylguanosine joined 5′→5′ by a triphosphate (no free 5′ end)",
+     "note": "Khan: capping 'converts this end to a 3′ end'.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Standard amino acids",
+     "eq": "20 (MCAT); selenocysteine (UGA recoding) is the 21st; pyrrolysine only in some archaea/bacteria",
+     "note": "Khan's translation video says 22 standard, 21 in eukaryotes.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Phosphoryl donor",
+     "eq": "ATP transfers a phosphate to drive coupled reactions",
+     "note": "Khan's ATP-transfer video says 'ADP' donates the phosphate.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Aldolase",
+     "eq": "Mammalian class I: lysine Schiff base; Zn²⁺ is class II (bacteria/fungi)",
+     "note": "Khan's aldol-in-metabolism article shows the Zn²⁺ mechanism.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "D-amino acids",
+     "eq": "Proteins use L; free D-serine and D-aspartate act in the brain",
+     "note": "Khan: the L form is 'the only form' in the body.",
+     "src": "Khan Academy F1–5 review"
+    }
+   ]
   }
  ]
 };

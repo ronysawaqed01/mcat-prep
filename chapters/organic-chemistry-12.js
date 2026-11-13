@@ -420,6 +420,28 @@ window.CHAPTER_DATA["organic-chemistry-12"]={
 "Reverse extraction."
 ],
 "_fixed": 1
+},
+{
+"t": "Distillation",
+"s": "Khan Academy F1–5 review",
+"q": "Why can't fractional distillation of an ethanol–water mixture give 100% ethanol?",
+"c": [
+"Their boiling points differ by only 2 °C",
+"They form an azeotrope at ~95.6% ethanol",
+"Ethanol decomposes at its boiling point",
+"Water and ethanol are immiscible"
+],
+"a": 1,
+"w": [
+"They differ by ~22 °C (78 vs 100 °C).",
+"Why it's correct: Ethanol and water form a minimum-boiling azeotrope (~95.6% ethanol, bp 78.2 °C) whose vapor has the same composition as the liquid, so distillation can't enrich past it. Absolute ethanol needs drying agents or azeotropic distillation (e.g., with benzene or cyclohexane). (Khan's distillation video implies two clean plateaus at 78 °C and 100 °C.)",
+"Ethanol distills intact.",
+"They're fully miscible."
+],
+"h": [
+"Constant-boiling mixture.",
+"Vapor = liquid composition."
+]
 }
 ]
 };

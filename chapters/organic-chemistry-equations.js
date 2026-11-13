@@ -474,6 +474,29 @@ window.SHEET_DATA["organic-chemistry-equations"]={
      "src": "Anki deck + Review sheet"
     }
    ]
+  },
+  {
+   "label": "Khan Academy corrections (what the videos got wrong)",
+   "items": [
+    {
+     "n": "NMR shift scale",
+     "eq": "Hz from TMS = ppm × spectrometer MHz (7 ppm at 400 MHz = 2,800 Hz)",
+     "note": "Khan's MRI article shows a 900 → 906 MHz shift (~6,700 ppm).",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Ethanol–water distillation",
+     "eq": "Azeotrope at ~95.6% ethanol (bp 78.2 °C)",
+     "note": "Khan's distillation video implies clean plateaus at 78 °C and 100 °C.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Benzene ¹H shift",
+     "eq": "~7.3 ppm (aromatic 6.5–8)",
+     "note": "Khan says 'benzyne'; benzyne is a different, reactive species.",
+     "src": "Khan Academy F1–5 review"
+    }
+   ]
   }
  ]
 };

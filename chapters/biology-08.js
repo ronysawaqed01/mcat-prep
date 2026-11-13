@@ -1091,6 +1091,50 @@ window.CHAPTER_DATA["biology-08"]={
 "Pre-existing receptors.",
 "Selection, not instruction."
 ]
+},
+{
+"t": "Innate Defenses",
+"s": "Khan Academy F1–5 review",
+"q": "Which molecule mainly signals viral infection to innate receptors such as TLR3 and RIG-I?",
+"c": [
+"Double-stranded RNA",
+"Double-stranded DNA in the nucleus",
+"Lipopolysaccharide",
+"Peptidoglycan"
+],
+"a": 0,
+"w": [
+"Why it's correct: dsRNA is a viral PAMP: host cells don't normally make long dsRNA in the cytosol, so TLR3 (endosomes) and RIG-I/MDA5 (cytosol) detect it and trigger type I interferons. (Khan's immune-response video says 'only viruses have double-stranded DNA'; human cells have dsDNA, so that's wrong; it's dsRNA that marks viruses.) Other PAMPs: LPS (TLR4), flagellin (TLR5), unmethylated CpG DNA (TLR9).",
+"All human cells have dsDNA in their nucleus.",
+"LPS is a Gram-negative bacterial PAMP (TLR4).",
+"Peptidoglycan is a bacterial cell-wall PAMP (TLR2/NOD)."
+],
+"h": [
+"Interferon trigger.",
+"Not made by host cells."
+]
+},
+{
+"t": "T Cells",
+"s": "Khan Academy F1–5 review",
+"q": "Which cells are 'professional' antigen-presenting cells that display peptides on MHC II?",
+"c": [
+"All nucleated cells",
+"Dendritic cells, macrophages, B cells",
+"Neutrophils, eosinophils and basophils",
+"CD8⁺ T cells and NK cells"
+],
+"a": 1,
+"w": [
+"All nucleated cells use MHC I, not MHC II.",
+"Why it's correct: Professional APCs express MHC II and costimulatory molecules (B7) and can activate naive CD4⁺ helper T cells; dendritic cells are the most potent. All NUCLEATED cells express MHC I and present internal (e.g., viral) peptides to CD8⁺ T cells, but that doesn't make them professional APCs. (Khan's APC video suggests most cells are professional APCs.)",
+"Granulocytes aren't classic professional APCs.",
+"These kill target cells; they don't present to helper T cells."
+],
+"h": [
+"MHC II + B7.",
+"Activate CD4⁺ T cells."
+]
 }
 ]
 };

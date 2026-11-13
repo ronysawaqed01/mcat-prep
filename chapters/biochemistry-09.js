@@ -517,6 +517,50 @@ window.CHAPTER_DATA["biochemistry-09"]={
 "Fat."
 ],
 "_fixed": 1
+},
+{
+"t": "Pentose Phosphate Pathway",
+"s": "Khan Academy F1–5 review",
+"q": "In the non-oxidative pentose phosphate pathway, transketolase acts on xylulose-5-P and ribose-5-P. What does it produce?",
+"c": [
+"Two 6-carbon sugars and CO₂",
+"A single 10-carbon sugar intermediate",
+"A 7-carbon and a 3-carbon sugar",
+"Glucose-6-P and NADPH"
+],
+"a": 2,
+"w": [
+"CO₂ is released only in the oxidative phase (6-phosphogluconate DH).",
+"No 10-carbon intermediate forms; carbons are transferred in 2C/3C units.",
+"Why it's correct: Transketolase (TPP/thiamine-dependent) moves a 2-carbon unit from xylulose-5-P (5C) to ribose-5-P (5C), giving sedoheptulose-7-P (7C) + glyceraldehyde-3-P (3C). Transaldolase then moves 3 carbons, giving fructose-6-P (6C) + erythrose-4-P (4C). (Khan's PPP article describes two ribose-5-P combining into a 10-carbon molecule; there's no 10-C intermediate.) The oxidative phase makes 2 NADPH + 1 CO₂ per glucose-6-P.",
+"NADPH comes from the oxidative phase, not transketolase."
+],
+"h": [
+"2-carbon transfer.",
+"TPP enzyme."
+]
+},
+{
+"t": "Glycolysis",
+"s": "Khan Academy F1–5 review",
+"q": "Mammalian fructose-1,6-bisphosphate aldolase (class I) stabilizes its carbanion intermediate using:",
+"c": [
+"An active-site Zn²⁺ ion",
+"A lysine Schiff base (imine)",
+"Thiamine pyrophosphate (TPP) cofactor",
+"Covalent biotin carrier"
+],
+"a": 1,
+"w": [
+"That's class II aldolase in bacteria and fungi, not the human enzyme.",
+"Why it's correct: Class I aldolase (animals and plants) forms a protonated Schiff base (iminium) between the substrate carbonyl and a lysine, which acts as an electron sink for the retro-aldol cleavage into DHAP + G3P. Class II aldolases (bacteria, fungi) use Zn²⁺ instead. (Khan's aldol-in-metabolism article describes the Zn²⁺ version, which isn't the human enzyme.)",
+"TPP is used by transketolase and PDH, not aldolase.",
+"Biotin carries CO₂ for carboxylases (pyruvate carboxylase, ACC)."
+],
+"h": [
+"Lysine.",
+"Imine = electron sink."
+]
 }
 ]
 };

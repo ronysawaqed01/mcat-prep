@@ -413,6 +413,125 @@ window.SHEET_DATA["biology-equations"]={
      "src": "Anki deck + Review sheet"
     }
    ]
+  },
+  {
+   "label": "Khan Academy corrections (what the videos got wrong)",
+   "items": [
+    {
+     "n": "Human cells vs bacteria",
+     "eq": "~30–37 trillion human cells; ~38 trillion bacteria (≈1:1, ~0.2 kg)",
+     "note": "Khan: '100 trillion cells' and '10 bacteria per cell / 10% of mass' — 1970s estimates, revised by Sender et al. 2016.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Coenzyme Q",
+     "eq": "Ubiquinone: lipid-soluble carrier, Complexes I/II → III. Cytochrome c: III → IV.",
+     "note": "Khan's mitochondria video calls it 'cytochrome Q' and Complex I 'NADH reductase'.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Hayflick limit / telomeres",
+     "eq": "~40–60 divisions; human repeat 5′-TTAGGG-3′",
+     "note": "One Khan video says ~60–70 divisions and writes the repeat as GGTTAG (same cycle, shifted).",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Gene mapping",
+     "eq": "1 map unit = 1% recombinant GAMETES; crossover meiosis frequency ≈ 2 × RF",
+     "note": "Khan's video equates map units with % of meioses.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Molecular clock",
+     "eq": "rate per lineage = differences ÷ (2 × divergence time)",
+     "note": "Khan's evolutionary-time article divides by the divergence time once.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Viral PAMP",
+     "eq": "dsRNA (TLR3, RIG-I) → type I interferon",
+     "note": "Khan: 'only viruses have double-strand DNA' — every human nucleus has dsDNA.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Professional APCs",
+     "eq": "Dendritic cells, macrophages, B cells (MHC II + B7)",
+     "note": "Khan suggests 'most cells' are professional APCs; all nucleated cells only use MHC I.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Adaptive immunity",
+     "eq": "Present in all jawed vertebrates",
+     "note": "Khan calls the specific immune system 'particular to humans'.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Skeletal EC coupling",
+     "eq": "DHP receptor mechanically opens RyR1; CICR is cardiac",
+     "note": "Khan's NMJ video calls skeletal release 'calcium-induced calcium release'.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Resting potential",
+     "eq": "Vm ≈ −70 mV; E_K ≈ −90 mV; E_Na ≈ +60 mV",
+     "note": "One Khan video gives E_K ≈ −70 mV; Khan neuron videos use −60 mV rest (MCAT: −70).",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Stomach digestion",
+     "eq": "Protein (pepsin) + some fat (gastric lipase); salivary amylase continues in bolus",
+     "note": "Khan: protein is 'the only nutrient broken down' in the stomach.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "GI water absorption",
+     "eq": "Small intestine ~80% (mainly jejunum); colon most of the rest",
+     "note": "Khan's colon video names the kidney as most responsible.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Epidermis",
+     "eq": "Keratinized STRATIFIED squamous",
+     "note": "Khan's epidermis video calls stratum corneum cells 'simple squamous'.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Fatty acid synthesis",
+     "eq": "FAS makes palmitate; elongases/desaturases make others; linoleic and α-linolenic are essential",
+     "note": "Khan: palmitate is 'the only fatty acid the body can synthesize'.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Insulin Nobel (1923)",
+     "eq": "Banting and Macleod (shared with Best and Collip)",
+     "note": "Khan names Banting and Best as the laureates.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Lymph drainage",
+     "eq": "Thoracic duct → left subclavian/internal jugular junction; right lymphatic duct → right side",
+     "note": "Khan says 'left thoracic duct'.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "GPCRs",
+     "eq": "~800 human genes (about half olfactory); target of ~1/3 of drugs",
+     "note": "Khan says 'more than 1,000'.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Gap junctions",
+     "eq": "Widespread: cardiac muscle, smooth muscle, neurons, epithelia",
+     "note": "Khan's article says they're 'most commonly found in the skin'.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Appendicular skeleton",
+     "eq": "All four limbs + pectoral and pelvic girdles; femur = thigh",
+     "note": "Khan's skeleton video lists 'forelimbs and pelvis' and puts the femur in the 'lower leg'.",
+     "src": "Khan Academy F1–5 review"
+    }
+   ]
   }
  ]
 };

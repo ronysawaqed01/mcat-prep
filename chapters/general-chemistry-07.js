@@ -778,6 +778,28 @@ window.CHAPTER_DATA["general-chemistry-07"]={
 "ΔG = 0."
 ],
 "_fixed": 1
+},
+{
+"t": "Systems & Processes",
+"s": "Khan Academy F1–5 review",
+"q": "Which statement describes a thermodynamically REVERSIBLE process?",
+"c": [
+"It always raises the entropy of the universe",
+"It occurs quickly and spontaneously with friction",
+"It stays near equilibrium; ΔS_univ = 0",
+"It can occur only at absolute zero"
+],
+"a": 2,
+"w": [
+"Irreversible processes raise S_univ; reversible ones leave it unchanged.",
+"That describes a real irreversible process.",
+"Why it's correct: A reversible process is an idealization: infinitely slow, frictionless, always infinitesimally close to equilibrium, so it can be reversed by an infinitesimal change and ΔS_universe = 0. Real (spontaneous) processes are irreversible and ΔS_universe > 0. (A Khan Gibbs-energy video says 'irreversible' when describing this idealized case; it means reversible.)",
+"Reversibility is about quasi-static change, not temperature."
+],
+"h": [
+"Idealization.",
+"ΔS_univ = 0."
+]
 }
 ]
 };

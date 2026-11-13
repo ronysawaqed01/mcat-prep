@@ -368,6 +368,28 @@ window.CHAPTER_DATA["biochemistry-07"]={
 "Post-transcriptional.",
 "RISC."
 ]
+},
+{
+"t": "Genetic Code",
+"s": "Khan Academy F1–5 review",
+"q": "Humans incorporate selenocysteine, the '21st amino acid,' into a few proteins. How is it encoded?",
+"c": [
+"By modifying cysteine after translation",
+"By a four-base codon read by a special tRNA",
+"By an AUG codon in a special context",
+"A recoded UGA codon"
+],
+"a": 3,
+"w": [
+"It's built on its own tRNA, from serine, during translation.",
+"The code stays triplet; a UGA stop codon is reinterpreted.",
+"AUG encodes methionine (start).",
+"Why it's correct: A SECIS element in the mRNA plus a dedicated tRNA^Sec lets the ribosome read UGA (normally stop) as selenocysteine, which is built on its tRNA from serine. Pyrrolysine (the 22nd) is used only by some archaea and bacteria. For the MCAT, the standard set is 20 amino acids encoded by 61 sense codons. (Khan's translation video lists 22 standard amino acids with 21 in eukaryotes, which muddles this.)"
+],
+"h": [
+"A stop codon.",
+"SECIS element."
+]
 }
 ]
 };

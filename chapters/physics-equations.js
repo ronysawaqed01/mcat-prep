@@ -1032,6 +1032,31 @@ window.SHEET_DATA["physics-equations"]={
      "n": "Exam-coverage opinions",
      "eq": "Mirrors, Snell's law and Doppler math ARE on the AAMC outline; don't skip them",
      "src": "Ace the MCAT"
+    },
+    {
+     "n": "1 atm",
+     "eq": "101,325 Pa = 760 mm Hg (Khan's barometer video: 103,000 Pa → 0.77 m)",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Specific gravity > 1",
+     "eq": "the object SINKS; fraction submerged = SG only when SG < 1 (Khan: SG 2.7 → '270% submerged')",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Carbon dating",
+     "eq": "t½ ≈ 5,730 yr; limit ≈ 50,000 yr (Khan: ~5,000 yr and a 100,000-yr fossil)",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Energy units",
+     "eq": "v = √200 ≈ 14.1 m/s, not m/s² (a units slip in Khan's conservation-of-energy video)",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Magnetic poles",
+     "eq": "Earth's geographic North is near a magnetic SOUTH pole (it attracts compass north ends)",
+     "src": "Khan Academy F1–5 review"
     }
    ]
   },

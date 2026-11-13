@@ -635,6 +635,28 @@ window.CHAPTER_DATA["general-chemistry-10"]={
 "Ratio changes a little."
 ],
 "_fixed": 1
+},
+{
+"t": "Conjugate Base Stability",
+"s": "Khan Academy F1–5 review",
+"q": "Acetic acid (Ka = 1.8 × 10⁻⁵) is a weak acid. Its conjugate base, acetate, is best described as:",
+"c": [
+"Neutral, with no basic properties",
+"A strong base, since acetic acid is weak",
+"A weak base (Kb ≈ 5.6 × 10⁻¹⁰)",
+"An acid stronger than acetic acid"
+],
+"a": 2,
+"w": [
+"Acetate solutions are slightly basic (pH ≈ 9 at 0.1 M).",
+"Kb ≈ 10⁻¹⁰ is weak; 'weak acid → strong base' is a myth.",
+"Why it's correct: Ka × Kb = Kw, so Kb = 1.0 × 10⁻¹⁴ ÷ 1.8 × 10⁻⁵ ≈ 5.6 × 10⁻¹⁰, which is weak. The real rule: the conjugate base of a weak acid is a WEAK base (stronger than the negligible conjugate base of a strong acid, but still weak). Only extremely weak acids (H₂O, NH₃, alkanes) have strong conjugate bases. (Khan's titration-curve article states 'weak acids have strong conjugate bases,' which overstates this.)",
+"Acetate has no acidic proton to give."
+],
+"h": [
+"Ka × Kb = Kw.",
+"Relative, not absolute."
+]
 }
 ]
 };

@@ -1039,6 +1039,50 @@ window.CHAPTER_DATA["biology-09"]={
 "Gut lining is the innermost tube.",
 "Liver and pancreas bud from it."
 ]
+},
+{
+"t": "Stomach",
+"s": "Khan Academy F1–5 review",
+"q": "Besides protein digestion by pepsin, what other digestion occurs in the stomach?",
+"c": [
+"Nucleic acid digestion by gastric nucleases",
+"Lactose digestion by brush-border lactase",
+"Starch digestion by pepsin",
+"Some fat digestion by gastric lipase"
+],
+"a": 3,
+"w": [
+"Nucleases come from the pancreas into the duodenum.",
+"Lactase is on the small-intestinal brush border.",
+"Pepsin is a protease.",
+"Why it's correct: Chief cells secrete pepsinogen AND gastric lipase, which digests a modest share of triglycerides (more important in infants). Salivary amylase also keeps working inside the swallowed bolus until stomach acid penetrates it. (Khan's stomach video says protein is the only nutrient broken down there.) Most digestion and absorption occurs in the small intestine."
+],
+"h": [
+"Chief cells.",
+"Lipase."
+]
+},
+{
+"t": "Small Intestine",
+"s": "Khan Academy F1–5 review",
+"q": "Where is most of the water in the GI tract (food, drink and secretions) absorbed?",
+"c": [
+"Large intestine",
+"Esophagus",
+"Small intestine",
+"Stomach"
+],
+"a": 2,
+"w": [
+"The colon absorbs only what the small intestine leaves.",
+"The esophagus is a transport tube with no absorption.",
+"Why it's correct: About 8–9 L enters the gut each day; the small intestine (mainly jejunum) absorbs ~80% of it, following Na⁺ and nutrient uptake. The colon absorbs most of the rest (~1–1.5 L), leaving ~100–200 mL in feces. (Khan's colon video says the kidney is most responsible; the kidney regulates body water, but it's not the GI site of absorption.)",
+"The stomach absorbs little water (some alcohol and aspirin)."
+],
+"h": [
+"Largest surface area.",
+"~80% of fluid."
+]
 }
 ]
 };

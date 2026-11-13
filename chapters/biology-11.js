@@ -845,6 +845,28 @@ window.CHAPTER_DATA["biology-11"]={
 "Myofibril = sarcomeres end to end."
 ],
 "_fixed": 1
+},
+{
+"t": "Contraction",
+"s": "Khan Academy F1–5 review",
+"q": "In SKELETAL muscle, what opens the ryanodine receptors (RyR1) of the sarcoplasmic reticulum?",
+"c": [
+"Troponin C binding Ca²⁺ on the SR",
+"Ca²⁺ entering through L-type channels (CICR)",
+"Acetylcholine binding the SR directly",
+"A direct mechanical link to DHP receptors"
+],
+"a": 3,
+"w": [
+"Troponin acts on thin filaments after Ca²⁺ is released.",
+"That's the cardiac mechanism.",
+"ACh acts at the motor end plate, not the SR.",
+"Why it's correct: In skeletal muscle, the T-tubule DHP receptor (a voltage sensor) is physically coupled to RyR1. Depolarization changes its shape, which pulls RyR1 open, so no extracellular Ca²⁺ is needed. In CARDIAC muscle, Ca²⁺ entering through L-type (DHP) channels triggers RyR2: calcium-induced calcium release. (Khan's NMJ video applies CICR to skeletal muscle.)"
+],
+"h": [
+"Skeletal ≠ cardiac.",
+"Mechanical coupling."
+]
 }
 ]
 };

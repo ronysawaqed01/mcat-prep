@@ -939,6 +939,28 @@ window.CHAPTER_DATA["general-chemistry-01"]={
 "24 ÷ 12 = 2 mol.",
 "× Avogadro's number."
 ]
+},
+{
+"t": "Quantum Numbers",
+"s": "Khan Academy F1–5 review",
+"q": "How many electrons can a single 2p ORBITAL hold, and how many can the whole 2p SUBSHELL hold?",
+"c": [
+"2 and 8",
+"6 and 6",
+"3 and 6",
+"2 and 6"
+],
+"a": 3,
+"w": [
+"8 is the full n = 2 shell (2s + 2p).",
+"One orbital holds only 2; 6 is the whole subshell.",
+"No orbital holds 3 electrons (Pauli).",
+"Why it's correct: Every orbital holds at most 2 electrons of opposite spin (Pauli). The 2p subshell has three orbitals (mℓ = −1, 0, +1), so it holds 6. Capacities: s 2, p 6, d 10, f 14; a shell holds 2n². (Khan's electron-configuration article says six electrons 'living in an orbital of type p,' confusing orbital with subshell.)"
+],
+"h": [
+"Pauli exclusion.",
+"Three p orbitals."
+]
 }
 ]
 };

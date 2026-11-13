@@ -1127,6 +1127,28 @@ window.CHAPTER_DATA["biology-04"]={
 "Relative = the cell is hyperpolarized, but a big enough stimulus works."
 ],
 "_fixed": 1
+},
+{
+"t": "Action Potential",
+"s": "Khan Academy F1–5 review",
+"q": "Why is the resting potential of a neuron (≈ −70 mV) less negative than K⁺'s equilibrium potential (≈ −90 mV)?",
+"c": [
+"The Na⁺/K⁺ pump makes the inside positive",
+"K⁺ leak channels are closed at rest",
+"Cl⁻ is pumped out and makes Vm positive",
+"A small Na⁺ leak pulls Vm toward E_Na"
+],
+"a": 3,
+"w": [
+"The pump is electrogenic in the NEGATIVE direction and small.",
+"K⁺ leak channels are open; they dominate resting Vm.",
+"Cl⁻ in most neurons sits near rest and doesn't explain this.",
+"Why it's correct: At rest the membrane is mostly permeable to K⁺, but a small Na⁺ permeability pulls Vm a little toward E_Na (≈ +60 mV); the GHK equation weights each ion by its permeability. The Na⁺/K⁺ pump contributes only a few mV directly (electrogenic, 3 Na⁺ out : 2 K⁺ in). (Khan quotes E_K ≈ −70 mV in one video; the standard value is about −90 mV.)"
+],
+"h": [
+"Permeability-weighted average.",
+"GHK."
+]
 }
 ]
 };

@@ -669,6 +669,50 @@ window.CHAPTER_DATA["physics-04"]={
 "½ρv².",
 "Bernoulli application."
 ]
+},
+{
+"t": "Pressure",
+"s": "Khan Academy F1–5 review",
+"q": "At sea level, a mercury barometer reads about:",
+"c": [
+"770 mm Hg (1 atm ≈ 103 kPa)",
+"10.3 m Hg (1 atm ≈ 101 kPa)",
+"76 mm Hg (1 atm ≈ 10 kPa)",
+"760 mm Hg (1 atm ≈ 101 kPa)"
+],
+"a": 3,
+"w": [
+"103 kPa is a misremembered value; 1 atm = 101.3 kPa.",
+"About 10.3 m is the height of a WATER column, not mercury.",
+"That is 1/10 of an atmosphere.",
+"Why it's correct: 1 atm = 101,325 Pa = 760 mm Hg = 760 torr ≈ 14.7 psi. h = P/(ρg) = 101,325 ÷ (13,600 × 9.8) ≈ 0.76 m. (Khan's barometer video says 1 atm = 103,000 Pa and gets 0.77 m; the standard value is 101.3 kPa.) A water barometer would need ~10.3 m."
+],
+"h": [
+"ρ_Hg = 13.6 g/cm³.",
+"h = P/ρg."
+]
+},
+{
+"t": "Buoyancy",
+"s": "Khan Academy F1–5 review",
+"q": "A solid aluminum block (specific gravity 2.7) is placed in water. What happens?",
+"c": [
+"It floats with 27% submerged",
+"It floats with 73% submerged",
+"It sinks and is fully submerged",
+"It floats with 270% of its volume submerged"
+],
+"a": 2,
+"w": [
+"That would need SG 0.27.",
+"That would need SG 0.73.",
+"Why it's correct: An object floats only if its average density is less than the fluid's. With SG 2.7 > 1, the maximum buoyant force (ρ_water·V·g) is less than its weight, so it sinks; it can't be more than 100% submerged. For a floating object, fraction submerged = SG_object ÷ SG_fluid (e.g., ice 0.92). (Khan's specific-gravity article says SG 2.7 means '270% submerged,' which is meaningless.)",
+"Nothing can be more than fully submerged; SG > 1 sinks."
+],
+"h": [
+"Compare to 1.",
+"Fraction = SG (if floating)."
+]
 }
 ]
 };

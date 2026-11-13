@@ -442,6 +442,28 @@ window.CHAPTER_DATA["organic-chemistry-11"]={
 "Broad singlet."
 ],
 "_fixed": 1
+},
+{
+"t": "NMR",
+"s": "Khan Academy F1–5 review",
+"q": "On a 400 MHz ¹H NMR spectrometer, an aromatic proton at 7.0 ppm resonates how far from TMS?",
+"c": [
+"400 Hz",
+"7.0 MHz",
+"57,000 Hz",
+"2,800 Hz"
+],
+"a": 3,
+"w": [
+"That's 1 ppm on a 400 MHz instrument.",
+"That's ~17,500 ppm; real shifts are millionths of the field.",
+"Dividing 400 MHz by 7 isn't how ppm works.",
+"Why it's correct: δ (ppm) = (shift in Hz ÷ spectrometer frequency in MHz). So 7.0 ppm × 400 MHz = 2,800 Hz. The whole ¹H range (0–12 ppm) spans only ~5 kHz at 400 MHz. Chemical shifts are parts-per-MILLION effects. (Khan's MRI article describes a shift from 900 to 906 MHz, which is ~6,700 ppm and far too large.)"
+],
+"h": [
+"ppm × MHz = Hz.",
+"Millionths."
+]
 }
 ]
 };

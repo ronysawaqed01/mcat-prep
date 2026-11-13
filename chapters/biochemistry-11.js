@@ -467,6 +467,28 @@ window.CHAPTER_DATA["biochemistry-11"]={
 "Protein last."
 ],
 "_fixed": 1
+},
+{
+"t": "β-Oxidation",
+"s": "Khan Academy F1–5 review",
+"q": "Using 2.5 ATP per NADH and 1.5 per FADH₂, about how much NET ATP does complete oxidation of one palmitate (16:0) yield?",
+"c": [
+"129 ATP",
+"108 ATP",
+"32 ATP",
+"106 ATP"
+],
+"a": 3,
+"w": [
+"That uses the outdated 3 ATP/NADH and 2 ATP/FADH₂ values.",
+"That's gross; subtract 2 for activation (ATP → AMP + PPi).",
+"That's roughly one glucose, not a 16-carbon fatty acid.",
+"Why it's correct: Seven rounds of β-oxidation give 8 acetyl-CoA, 7 NADH, 7 FADH₂. 8 × 10 (per acetyl-CoA in the TCA/ETC) = 80; 7 × 2.5 = 17.5; 7 × 1.5 = 10.5 → 108 gross. Activation to palmitoyl-CoA costs 2 ATP equivalents (ATP → AMP + PPi) → 106 net. (Khan's video gives 107; older textbooks using 3 and 2 ATP give 129.)"
+],
+"h": [
+"8 acetyl-CoA, 7 rounds.",
+"Minus 2 for activation."
+]
 }
 ]
 };

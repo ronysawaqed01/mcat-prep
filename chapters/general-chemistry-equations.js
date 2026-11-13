@@ -887,6 +887,41 @@ window.SHEET_DATA["general-chemistry-equations"]={
      "src": "Lecture"
     }
    ]
+  },
+  {
+   "label": "Khan Academy corrections (what the videos got wrong)",
+   "items": [
+    {
+     "n": "Conjugate strength",
+     "eq": "Weak acid → WEAK conjugate base (Ka·Kb = Kw); only very weak acids give strong bases",
+     "note": "Khan's titration-curve article: 'weak acids have strong conjugate bases'.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Orbital vs subshell",
+     "eq": "Each orbital holds 2 e⁻; p subshell (3 orbitals) holds 6",
+     "note": "Khan's article: six electrons 'living in an orbital of type p'.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Reversible process",
+     "eq": "Quasi-static, near equilibrium, ΔS_univ = 0",
+     "note": "A Khan Gibbs video calls this idealization 'irreversible'.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "1 atm",
+     "eq": "101,325 Pa = 760 mm Hg",
+     "note": "Khan's barometer video: 103,000 Pa → 0.77 m.",
+     "src": "Khan Academy F1–5 review"
+    },
+    {
+     "n": "Alcohol oxidation by dichromate",
+     "eq": "Cr(VI) (orange) → Cr(III) (green)",
+     "note": "One Khan video says chromium goes from '4+' to 3+.",
+     "src": "Khan Academy F1–5 review"
+    }
+   ]
   }
  ]
 };
