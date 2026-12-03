@@ -167,6 +167,7 @@ a.chap .ct{font-weight:600;color:var(--accent)}
 <body>
 <div class="wrap" id="app"></div>
 <div class="dialog hidden" id="dlg" role="dialog" aria-modal="true"><div class="card"><div id="dlgText"></div><div class="row" style="justify-content:flex-end"><button class="btn ghost" id="dlgNo">Cancel</button><button class="btn primary" id="dlgYes">Confirm</button></div></div></div>
+<script src="plan.js"></script>
 <script>
 /* ---------- Course map ---------- */
 const SUBJECTS=[
@@ -213,7 +214,7 @@ function route(){
   clearInterval(timer);exam=null;
   const h=location.hash.slice(1);
   const ch=h&&findChap(h);
-  if(SHEET_BUILT[h]) openSheet(h); else if(ch&&BUILT[h]) openChapter(h,ch); else courseHome();
+  if(h==="plan"||h.startsWith("plan/")) openPlan(h.slice(5)); else if(SHEET_BUILT[h]) openSheet(h); else if(ch&&BUILT[h]) openChapter(h,ch); else courseHome();
   window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",route);
@@ -229,6 +230,10 @@ function courseHome(){
     <p class="sub">One practice exam per chapter, in study order. Every question sorts itself into Learning, Reviewing or Mastered as you go, and every miss comes with a full walkthrough. Your progress is saved in this browser and is yours alone.</p>
     <p class="sub mono" style="margin-top:8px">${built} of ${total} chapters ready</p>
   </header>
+  <a class="card" href="#plan" style="display:flex;gap:14px;align-items:center;text-decoration:none;color:inherit;border-color:var(--accent)">
+    <span style="font-size:28px" aria-hidden="true">📅</span>
+    <span style="flex:1"><span class="label">New</span><h2 style="color:var(--accent)">Study Plan &amp; daily calendar</h2><span class="sub" style="display:block">Enter your test date and hours: get a day-by-day calendar with an hour-by-hour checklist, built from the SDN schedule and 520+ scorer plans.</span></span>
+    <span class="soon" style="color:var(--accent)">Open</span></a>
   ${SUBJECTS.map((s,si)=>{
     const ready=s.chapters.filter((c,i)=>BUILT[chapId(s,i)]).length;
     return `<section class="card" style="display:flex;flex-direction:column;gap:10px">
