@@ -2332,6 +2332,268 @@ window.CHAPTER_DATA["biology-01"]={
 "Spirochetes: Treponema (syphilis), Borrelia (Lyme), Leptospira.",
 "Shape roots: -coccus = sphere, -bacillus = rod, spir- = spiral."
 ]
+},
+{
+"type": "sort",
+"t": "Prokaryotes",
+"s": "Lecture + review",
+"q": "Sort every organism or cell: is it a prokaryote, a eukaryote, or neither (not a cell)?",
+"buckets": [
+"Prokaryote",
+"Eukaryote",
+"Neither (not a cell)"
+],
+"items": [
+{
+"x": "Escherichia coli",
+"b": 0,
+"why": "Gram-negative rod (bacillus); the classic lab bacterium. Bacteria are prokaryotes."
+},
+{
+"x": "Staphylococcus aureus",
+"b": 0,
+"why": "Gram-positive cocci in grape-like clusters. Bacterium → prokaryote."
+},
+{
+"x": "Streptococcus pneumoniae",
+"b": 0,
+"why": "Gram-positive cocci in chains (pairs/diplococci for pneumoniae). Bacterium → prokaryote."
+},
+{
+"x": "Treponema pallidum (syphilis)",
+"b": 0,
+"why": "A spirochete (spiral bacterium). Bacterium → prokaryote."
+},
+{
+"x": "Lactobacillus",
+"b": 0,
+"why": "Gram-positive rod (bacillus) in yogurt and the gut. Bacterium → prokaryote."
+},
+{
+"x": "Mycobacterium tuberculosis",
+"b": 0,
+"why": "Acid-fast rod with a waxy mycolic-acid wall. Still a bacterium → prokaryote."
+},
+{
+"x": "Cyanobacteria",
+"b": 0,
+"why": "Photosynthetic BACTERIA: they do photosynthesis on internal membranes but have NO chloroplasts or nucleus. They're the ancestors of chloroplasts (endosymbiosis)."
+},
+{
+"x": "Archaea (e.g., halophiles, thermophiles)",
+"b": 0,
+"why": "Archaea have no nucleus or membrane-bound organelles, so they're prokaryotes, even though some of their genes and machinery (histone-like proteins, introns in some genes) look more eukaryotic."
+},
+{
+"x": "Yeast (Saccharomyces cerevisiae)",
+"b": 1,
+"why": "A single-celled FUNGUS. Fungi are eukaryotes: nucleus, mitochondria, 80S ribosomes, chitin cell wall."
+},
+{
+"x": "Candida albicans",
+"b": 1,
+"why": "A yeast-type fungus (causes thrush). Fungus → eukaryote."
+},
+{
+"x": "Penicillium mold",
+"b": 1,
+"why": "A multicellular fungus (the source of penicillin). Fungus → eukaryote, which is why penicillin doesn't hurt it."
+},
+{
+"x": "Plasmodium falciparum (malaria)",
+"b": 1,
+"why": "A protist (protozoan parasite) spread by mosquitoes. Protists are eukaryotes."
+},
+{
+"x": "Amoeba",
+"b": 1,
+"why": "A single-celled protist that moves with pseudopodia. Eukaryote."
+},
+{
+"x": "Paramecium",
+"b": 1,
+"why": "A single-celled ciliated protist. Eukaryote."
+},
+{
+"x": "Green algae",
+"b": 1,
+"why": "Photosynthetic protists/plants WITH chloroplasts and a nucleus. Don't confuse with cyanobacteria (blue-green 'algae'), which are prokaryotes."
+},
+{
+"x": "Plant cell",
+"b": 1,
+"why": "Nucleus, chloroplasts, large central vacuole, cellulose cell wall. Eukaryote."
+},
+{
+"x": "Human neuron",
+"b": 1,
+"why": "All animal cells are eukaryotic."
+},
+{
+"x": "Mature human red blood cell",
+"b": 1,
+"why": "Trap: mature RBCs lose their nucleus and mitochondria, but they're still EUKARYOTIC cells (they came from a nucleated precursor in a eukaryotic organism). 'No nucleus' ≠ prokaryote."
+},
+{
+"x": "Human sperm cell",
+"b": 1,
+"why": "A haploid eukaryotic cell with a nucleus, mitochondria in the midpiece, and a 9+2 microtubule flagellum."
+},
+{
+"x": "Influenza virus",
+"b": 2,
+"why": "Viruses are not cells: no cytoplasm, ribosomes or metabolism; they replicate only inside a host cell. Neither prokaryote nor eukaryote."
+},
+{
+"x": "HIV",
+"b": 2,
+"why": "A retrovirus (RNA genome, reverse transcriptase). Not a cell, so neither."
+},
+{
+"x": "Bacteriophage",
+"b": 2,
+"why": "A virus that infects bacteria. Not a cell."
+},
+{
+"x": "Prion",
+"b": 2,
+"why": "A misfolded protein that converts normal proteins; no nucleic acid at all. Not a cell."
+},
+{
+"x": "Viroid",
+"b": 2,
+"why": "A tiny circular RNA with no protein coat that infects plants. Not a cell."
+}
+],
+"h": [
+"Bacteria and archaea = prokaryotes. Fungi (yeast, molds), protists (Plasmodium, amoeba, Paramecium, algae), plants and animals = eukaryotes.",
+"Name clues: '-coccus', '-bacillus', spirochetes and anything called 'bacteria' are prokaryotes. Cyanobacteria are bacteria even though they photosynthesize.",
+"Viruses, prions and viroids aren't cells at all, so they're neither.",
+"Trap: a mature red blood cell has no nucleus but is still a eukaryotic cell."
+]
+},
+{
+"type": "sort",
+"t": "Prokaryotes",
+"s": "Lecture + review",
+"q": "Sort each feature: prokaryotes only, eukaryotes only, or both?",
+"buckets": [
+"Prokaryotes only",
+"Eukaryotes only",
+"Both"
+],
+"items": [
+{
+"x": "Membrane-bound nucleus",
+"b": 1,
+"why": "Defining feature of eukaryotes ('eu' = true, 'karyon' = kernel/nucleus)."
+},
+{
+"x": "Nucleoid region (DNA not enclosed by a membrane)",
+"b": 0,
+"why": "Prokaryotic DNA sits in the cytoplasm in an irregular region with no nuclear envelope."
+},
+{
+"x": "Single circular chromosome",
+"b": 0,
+"why": "Prokaryotes usually have one circular chromosome with one origin of replication and no telomeres."
+},
+{
+"x": "Linear chromosomes with telomeres",
+"b": 1,
+"why": "Eukaryotic chromosomes are linear, so they need telomeres (and telomerase) to protect their ends."
+},
+{
+"x": "70S ribosomes (30S + 50S)",
+"b": 0,
+"why": "Prokaryotic ribosomes; antibiotics like tetracycline and streptomycin target them. (Mitochondria also have 70S ribosomes, a clue to their bacterial origin.)"
+},
+{
+"x": "80S ribosomes (40S + 60S)",
+"b": 1,
+"why": "Eukaryotic cytoplasmic and rough-ER ribosomes."
+},
+{
+"x": "Ribosomes (some kind)",
+"b": 2,
+"why": "Every cell needs ribosomes to make protein, so both have them; they differ in size (70S vs 80S)."
+},
+{
+"x": "Peptidoglycan cell wall",
+"b": 0,
+"why": "Bacterial cell walls are peptidoglycan (penicillin's target). Plant walls are cellulose and fungal walls are chitin, never peptidoglycan."
+},
+{
+"x": "A cell wall (in some species)",
+"b": 2,
+"why": "Bacteria have cell walls, and so do plants (cellulose) and fungi (chitin). Animal cells have none. So 'has a cell wall' fits both groups."
+},
+{
+"x": "Mitochondria",
+"b": 1,
+"why": "Membrane-bound organelle found only in eukaryotes. Prokaryotes run the electron transport chain on their plasma membrane instead."
+},
+{
+"x": "Endoplasmic reticulum and Golgi apparatus",
+"b": 1,
+"why": "The endomembrane system is eukaryotic only."
+},
+{
+"x": "Plasma membrane (phospholipid bilayer)",
+"b": 2,
+"why": "Every cell has a plasma membrane."
+},
+{
+"x": "DNA is the genetic material",
+"b": 2,
+"why": "All cells store their genome as double-stranded DNA."
+},
+{
+"x": "Glycolysis in the cytoplasm",
+"b": 2,
+"why": "Glycolysis happens in the cytosol of every cell, prokaryote or eukaryote."
+},
+{
+"x": "Divides by binary fission",
+"b": 0,
+"why": "Prokaryotes divide by binary fission: no spindle, no mitosis."
+},
+{
+"x": "Mitosis and meiosis",
+"b": 1,
+"why": "Only eukaryotes use a spindle apparatus to divide by mitosis or meiosis."
+},
+{
+"x": "Transcription and translation happen at the same time",
+"b": 0,
+"why": "With no nuclear envelope, ribosomes start translating mRNA while it's still being transcribed (coupled)."
+},
+{
+"x": "mRNA gets a 5′ cap, poly-A tail and introns spliced out",
+"b": 1,
+"why": "Eukaryotic mRNA processing happens in the nucleus before export."
+},
+{
+"x": "Flagella made of flagellin that rotate",
+"b": 0,
+"why": "Bacterial flagella are hollow flagellin filaments turned by a motor in the membrane (powered by the H⁺ gradient)."
+},
+{
+"x": "Flagella made of microtubules (9+2) that whip",
+"b": 1,
+"why": "Eukaryotic flagella and cilia are microtubules in a 9+2 arrangement, bent by dynein (uses ATP)."
+},
+{
+"x": "First amino acid is formyl-methionine (fMet)",
+"b": 0,
+"why": "Bacteria start translation with N-formylmethionine; eukaryotes use plain methionine."
+}
+],
+"h": [
+"Eukaryote-only = anything membrane-bound inside the cell (nucleus, mitochondria, ER, Golgi) plus mitosis/meiosis and mRNA processing.",
+"Prokaryote-only = nucleoid, circular chromosome, 70S ribosomes, peptidoglycan, binary fission, coupled transcription–translation, fMet, flagellin flagella.",
+"Both = what every living cell needs: plasma membrane, DNA, ribosomes, glycolysis in the cytoplasm (and a cell wall in some of each)."
+]
 }
 ],
 "F": [

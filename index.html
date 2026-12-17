@@ -88,6 +88,12 @@ button{cursor:pointer}
 .pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600;white-space:nowrap}
 .pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
 .pill.new{background:var(--new-soft);color:var(--new)}
+.sortpool,.sortbin .drop{display:flex;flex-wrap:wrap;gap:8px;min-height:52px;padding:10px;border:2px dashed var(--line);border-radius:10px}
+.sortbins{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.sortbin h3{margin:0 0 6px;font-size:14px}.sortbin .drop.over{border-color:var(--accent);background:var(--accent-soft)}
+.chipx{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;cursor:grab;touch-action:manipulation}
+.chipx.picked{outline:2px solid var(--accent);background:var(--accent-soft)}.chipx.ok{border-color:var(--master);background:var(--master-soft)}.chipx.no{border-color:var(--learn);background:var(--learn-soft)}
+.sortkey{display:flex;flex-direction:column;gap:6px}.sortkey div{font-size:14px;line-height:1.45}
 .pill.learning{background:var(--learn-soft);color:var(--learn)}
 .pill.reviewing{background:var(--review-soft);color:var(--review)}
 .pill.mastered{background:var(--master-soft);color:var(--master)}
@@ -180,7 +186,7 @@ const SUBJECTS=[
  {id:"psych-soc",name:"Psychology and Sociology",chapters:["Biology and Behavior","Sensation and Perception","Learning and Memory","Cognition, Consciousness, and Language","Motivation, Emotion, and Stress","Identity and Personality","Psychological Disorders","Social Processes, Attitudes, and Behavior","Social Interaction","Social Thinking","Social Structure and Demographics","Social Stratification"]}
 ];
 /* Chapters that are built: id -> number of questions */
-const BUILT={"biology-01":88,"biology-02":63,"biology-03":49,"biology-04":48,"biology-05":43,"biology-06":43,"biology-07":49,"biology-08":47,"biology-09":45,"biology-10":45,"biology-11":36,"biology-12":41,"general-chemistry-01":40,"general-chemistry-02":34,"general-chemistry-03":54,"general-chemistry-04":38,"general-chemistry-05":31,"general-chemistry-06":31,"general-chemistry-07":33,"general-chemistry-08":32,"general-chemistry-09":27,"general-chemistry-10":27,"general-chemistry-11":17,"general-chemistry-12":22,"organic-chemistry-01":31,"organic-chemistry-02":27,"organic-chemistry-03":23,"organic-chemistry-04":29,"organic-chemistry-05":18,"organic-chemistry-06":17,"organic-chemistry-07":15,"organic-chemistry-08":16,"organic-chemistry-09":17,"organic-chemistry-10":14,"organic-chemistry-11":19,"organic-chemistry-12":18,"biochemistry-01":23,"biochemistry-02":25,"biochemistry-04":19,"biochemistry-05":16,"biochemistry-03":12,"biochemistry-06":18,"biochemistry-07":16,"biochemistry-08":15,"biochemistry-09":23,"biochemistry-10":21,"biochemistry-11":20,"biochemistry-12":17,"psych-soc-01":52,"psych-soc-02":42,"psych-soc-03":42,"psych-soc-04":43,"psych-soc-05":36,"psych-soc-06":36,"psych-soc-07":38,"psych-soc-08":38,"psych-soc-09":40,"psych-soc-10":31,"psych-soc-11":39,"psych-soc-12":36,"physics-01":39,"physics-02":26,"physics-03":30,"physics-04":32,"physics-05":28,"physics-06":25,"physics-07":26,"physics-08":29,"physics-09":24,"physics-10":22,"physics-11":23,"physics-12":22};
+const BUILT={"biology-01":90,"biology-02":63,"biology-03":49,"biology-04":48,"biology-05":43,"biology-06":43,"biology-07":49,"biology-08":47,"biology-09":45,"biology-10":45,"biology-11":36,"biology-12":41,"general-chemistry-01":40,"general-chemistry-02":34,"general-chemistry-03":54,"general-chemistry-04":38,"general-chemistry-05":31,"general-chemistry-06":31,"general-chemistry-07":33,"general-chemistry-08":32,"general-chemistry-09":27,"general-chemistry-10":27,"general-chemistry-11":17,"general-chemistry-12":22,"organic-chemistry-01":31,"organic-chemistry-02":27,"organic-chemistry-03":23,"organic-chemistry-04":29,"organic-chemistry-05":18,"organic-chemistry-06":17,"organic-chemistry-07":15,"organic-chemistry-08":16,"organic-chemistry-09":17,"organic-chemistry-10":14,"organic-chemistry-11":19,"organic-chemistry-12":18,"biochemistry-01":23,"biochemistry-02":25,"biochemistry-04":19,"biochemistry-05":16,"biochemistry-03":12,"biochemistry-06":18,"biochemistry-07":16,"biochemistry-08":15,"biochemistry-09":23,"biochemistry-10":21,"biochemistry-11":20,"biochemistry-12":17,"psych-soc-01":52,"psych-soc-02":42,"psych-soc-03":42,"psych-soc-04":43,"psych-soc-05":36,"psych-soc-06":36,"psych-soc-07":38,"psych-soc-08":38,"psych-soc-09":40,"psych-soc-10":31,"psych-soc-11":39,"psych-soc-12":36,"physics-01":39,"physics-02":26,"physics-03":30,"physics-04":32,"physics-05":28,"physics-06":25,"physics-07":26,"physics-08":29,"physics-09":24,"physics-10":22,"physics-11":23,"physics-12":22};
 
 /* ---------- helpers ---------- */
 const STATUSES=["new","learning","reviewing","mastered"];
@@ -360,6 +366,9 @@ function home(){
   bindSelects(home);
 }
 
+const isSort=q=>q.type==="sort";
+function isRight(q){const a=exam.ans[q.id];if(isSort(q))return !!a&&q.items.every((it,k)=>a[k]===it.b);return a===q.a;}
+function sortScore(q){const a=exam.ans[q.id]||{};return q.items.filter((it,k)=>a[k]===it.b).length;}
 function startExam(p,n,keepOrder){
   let list=[...p];
   if(C.store.shuffle&&!keepOrder){
@@ -371,6 +380,7 @@ function startExam(p,n,keepOrder){
   // Shuffle answer choices on every attempt (no letter correct more than 3 times in a row)
   const run=[];
   const qs=list.slice(0,n).map(q=>{
+    if(isSort(q)){const order=q.items.map((_,k)=>k);for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}return Object.assign({},q,{order});}
     let perm;
     for(let t=0;t<20;t++){
       perm=[0,1,2,3];
@@ -401,7 +411,7 @@ function renderQ(){
     ${q.p?`<div class="passage"><div class="label" style="margin-bottom:6px">Passage</div>${esc(C.P[q.p])}</div>`:""}
     <div class="stem">${esc(q.q)}</div>
     ${q.fig?`<div class="fig-body" style="max-width:560px">${q.fig}</div>`:""}
-    <div class="choices" role="radiogroup" aria-label="Answer choices">${q.c.map((c,k)=>`<button class="choice" role="radio" aria-checked="${sel===k}" data-k="${k}" id="ch-${k}"><span class="ltr">${L[k]}</span><span>${esc(c)}</span></button>`).join("")}</div>
+    ${isSort(q)?sortUI(q):`<div class="choices" role="radiogroup" aria-label="Answer choices">${q.c.map((c,k)=>`<button class="choice" role="radio" aria-checked="${sel===k}" data-k="${k}" id="ch-${k}"><span class="ltr">${L[k]}</span><span>${esc(c)}</span></button>`).join("")}</div>`}
     <div class="row between">
       <button class="btn ghost" id="flag">${exam.flag[q.id]?"Unflag":"Flag for review"}</button>
       <div class="row"><button class="btn" id="prev"${exam.i===0?" disabled":""}>Previous</button>
@@ -409,6 +419,7 @@ function renderQ(){
     </div>
   </section>`;
   app.querySelectorAll(".choice").forEach(b=>b.onclick=()=>{exam.ans[q.id]=+b.dataset.k;renderQ();});
+  if(isSort(q))bindSort(q);
   app.querySelectorAll(".pal").forEach(b=>b.onclick=()=>{exam.i=+b.dataset.k;renderQ();});
   document.getElementById("flag").onclick=()=>{exam.flag[q.id]=!exam.flag[q.id];renderQ();};
   document.getElementById("prev").onclick=()=>{exam.i--;renderQ();};
@@ -422,23 +433,53 @@ document.addEventListener("keydown",e=>{
   if(!exam||exam.done||!document.getElementById("dlg").classList.contains("hidden"))return;
   if(e.target.tagName==="SELECT"||e.target.tagName==="INPUT")return;
   const k=e.key.toUpperCase();
-  if(k.length===1&&"ABCD".includes(k)){exam.ans[exam.qs[exam.i].id]=L.indexOf(k);renderQ();}
+  if(k.length===1&&"ABCD".includes(k)&&!isSort(exam.qs[exam.i])){exam.ans[exam.qs[exam.i].id]=L.indexOf(k);renderQ();}
   else if(e.key==="ArrowRight"&&exam.i<exam.qs.length-1){exam.i++;renderQ();}
   else if(e.key==="ArrowLeft"&&exam.i>0){exam.i--;renderQ();}
 });
 
+function sortUI(q){
+  const a=exam.ans[q.id]||{};const chip=k=>`<button class="chipx" draggable="true" data-it="${k}">${esc(q.items[k].x)}</button>`;
+  const left=q.order.filter(k=>a[k]===undefined);
+  return `<p class="sub">Drag each item into the right box, or tap an item and then tap a box. Tap a placed item to send it back.</p>
+  <div class="sortpool drop" data-b="-1" aria-label="Unsorted items">${left.map(chip).join("")||`<span class="src">All items placed. Check your boxes, then go on.</span>`}</div>
+  <div class="sortbins">${q.buckets.map((b,i)=>`<div class="sortbin"><h3>${esc(b)} <span class="src">(${q.order.filter(k=>a[k]===i).length})</span></h3><div class="drop" data-b="${i}">${q.order.filter(k=>a[k]===i).map(chip).join("")}</div></div>`).join("")}</div>`;
+}
+function bindSort(q){
+  let picked=null;
+  const put=(k,b)=>{const a=Object.assign({},exam.ans[q.id]||{});if(b<0)delete a[k];else a[k]=b;exam.ans[q.id]=Object.keys(a).length?a:undefined;renderQ();};
+  app.querySelectorAll(".chipx").forEach(c=>{
+    c.ondragstart=e=>{e.dataTransfer.setData("text/plain",c.dataset.it);};
+    c.onclick=e=>{e.stopPropagation();const k=+c.dataset.it,box=+c.parentElement.dataset.b,inPool=box===-1;
+      if(!inPool&&picked!==null&&picked!==k){put(picked,box);return;}
+      if(!inPool&&picked===null){put(k,-1);return;}
+      picked=(picked===k)?null:k;app.querySelectorAll(".chipx").forEach(x=>x.classList.toggle("picked",+x.dataset.it===picked));};
+  });
+  app.querySelectorAll(".drop").forEach(d=>{
+    d.ondragover=e=>{e.preventDefault();d.classList.add("over");};d.ondragleave=()=>d.classList.remove("over");
+    d.ondrop=e=>{e.preventDefault();const k=+e.dataTransfer.getData("text/plain");put(k,+d.dataset.b);};
+    d.onclick=()=>{if(picked!==null)put(picked,+d.dataset.b);};
+  });
+}
+function sortReview(q){
+  const a=exam.ans[q.id]||{},n=sortScore(q);
+  return `<div class="ans ${n===q.items.length?"good":"bad"}"><span class="h">You placed ${n} of ${q.items.length} correctly${n===q.items.length?" — perfect.":". Every item has to be right to count the question as correct."}</span></div>
+  <div class="sortbins">${q.buckets.map((b,i)=>`<div class="sortbin"><h3>${esc(b)}</h3><div class="drop" style="border-style:solid">${q.items.map((it,k)=>it.b===i?`<span class="chipx ${a[k]===i?"ok":"no"}" style="cursor:default">${a[k]===i?"✓":"✗"} ${esc(it.x)}</span>`:"").join("")}</div></div>`).join("")}</div>
+  ${q.items.some((it,k)=>a[k]!==it.b)?`<div><h3 style="margin-bottom:6px">What you missed</h3><div class="sortkey">${q.items.map((it,k)=>a[k]===it.b?"":`<div><strong>${esc(it.x)}</strong>: ${a[k]===undefined?"left unsorted":"you put it in "+esc(q.buckets[a[k]])}. It's <strong>${esc(q.buckets[it.b])}</strong>. ${esc(it.why)}</div>`).join("")}</div></div>`:""}
+  <details><summary>Why every item goes where it goes</summary><div class="sortkey" style="margin-top:8px">${q.items.map(it=>`<div><strong>${esc(it.x)}</strong> → ${esc(q.buckets[it.b])}. ${esc(it.why)}</div>`).join("")}</div></details>`;
+}
 function results(){
   clearInterval(timer);exam.done=true;
   const took=Date.now()-exam.start,moves={learning:0,reviewing:0,mastered:0};
   exam.qs.forEach(q=>{
-    const ok=exam.ans[q.id]===q.a,prev=C.st(q.id);
+    const ok=isRight(q),prev=C.st(q.id);
     const next=ok?(prev==="reviewing"||prev==="mastered"?"mastered":"reviewing"):"learning";
     C.store.status[q.id]=next;if(next!==prev)moves[next]++;
   });
   C.save();
-  const right=exam.qs.filter(q=>exam.ans[q.id]===q.a),wrong=exam.qs.filter(q=>exam.ans[q.id]!==q.a);
+  const right=exam.qs.filter(q=>isRight(q)),wrong=exam.qs.filter(q=>!isRight(q));
   const pct=Math.round(100*right.length/exam.qs.length);
-  const byT=C.TOPICS.map(t=>{const qs=exam.qs.filter(q=>q.t===t);return {t,n:qs.length,r:qs.filter(q=>exam.ans[q.id]===q.a).length};}).filter(x=>x.n);
+  const byT=C.TOPICS.map(t=>{const qs=exam.qs.filter(q=>q.t===t);return {t,n:qs.length,r:qs.filter(q=>isRight(q)).length};}).filter(x=>x.n);
   const cls=v=>v<60?"lo":v<80?"mid":"hi";
   app.innerHTML=`
   <nav><a href="#" class="back">← All chapters</a></nav>
@@ -467,6 +508,7 @@ function results(){
   window.scrollTo(0,0);
 }
 function reviewCard(q,ok){
+  if(isSort(q))return `<article class="card review${ok?" ok":""}" style="display:flex;flex-direction:column;gap:12px"><div class="row between"><span class="label">Q${exam.qs.indexOf(q)+1} · ${esc(q.t)} · drag and drop</span>${statusSelect(q)}</div><div class="stem" style="font-size:16px">${esc(q.q)}</div>${sortReview(q)}${q.h&&q.h.length?`<div><h3 style="margin-bottom:6px">How to sort them</h3><ol class="steps">${q.h.map(s=>`<li>${esc(s)}</li>`).join("")}</ol></div>`:""}</article>`;
   const your=exam.ans[q.id],num=exam.qs.indexOf(q)+1;
   const others=[0,1,2,3].filter(k=>k!==q.a&&k!==your);
   return `<article class="card review${ok?" ok":""}" style="display:flex;flex-direction:column;gap:12px">
