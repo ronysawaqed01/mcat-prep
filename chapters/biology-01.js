@@ -2213,6 +2213,50 @@ window.CHAPTER_DATA["biology-01"]={
 "Lipid-soluble mobile carrier.",
 "Q → III, cyt c → IV."
 ]
+},
+{
+"t": "Tissues",
+"s": "Lecture",
+"q": "Which statement about the basement membrane under an epithelium is correct?",
+"c": [
+"Epithelium secretes its basal lamina and anchors to it",
+"It sits on the apical side, facing the lumen",
+"Fibroblasts make all of it; epithelium only sits on it",
+"It's a layer of living cells between tissues"
+],
+"a": 0,
+"w": [
+"Correct. The basement membrane is extracellular matrix, not cells. Its top layer, the basal lamina (type IV collagen, laminin), is secreted by the epithelial cells themselves. Its lower layer, the reticular lamina (type III collagen), comes from fibroblasts in the connective tissue below. Epithelial cells hold onto it with hemidesmosomes (integrins), and the side touching it is the cell's basal side.",
+"It's on the BASAL side; the apical side faces the lumen or outside.",
+"Fibroblasts make only the reticular lamina; epithelial cells secrete the basal lamina.",
+"It's acellular extracellular matrix."
+],
+"h": [
+"Basal lamina vs reticular lamina.",
+"Hemidesmosomes."
+]
+},
+{
+"t": "Tissues",
+"s": "Lecture",
+"q": "Epithelial tissue has no blood vessels. How do epithelial cells get O₂ and nutrients?",
+"c": [
+"Diffusion across the basement membrane",
+"Glycolysis alone, without needing O₂",
+"Gap junctions to nearby muscle cells",
+"Capillaries that run between the epithelial cells"
+],
+"a": 0,
+"w": [
+"Correct. Epithelium is avascular. Capillaries run in the connective tissue underneath, and O₂ and nutrients diffuse across the basement membrane to reach the cells. That's also why a carcinoma that hasn't broken through the basement membrane ('in situ') can't yet reach vessels to spread; once it crosses, it's invasive.",
+"Epithelial cells still need O₂; they get it by diffusion.",
+"Gap junctions link neighboring cells' cytoplasm; they don't bring in blood-borne nutrients.",
+"Epithelium has no capillaries running between its cells."
+],
+"h": [
+"Avascular.",
+"Carcinoma in situ."
+]
 }
 ]
 };
