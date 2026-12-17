@@ -2162,12 +2162,13 @@ window.CHAPTER_DATA["biology-01"]={
 "w": [
 "Neither name has 'spir' in it.",
 "Reversed.",
-"Correct. '-bacillus' means rod and '-coccus' means sphere. Lecture's tip: use name roots like these to work out shapes in passages.",
+"Correct. '-bacillus' means rod and '-coccus' means sphere. In 'Staphylococcus aureus', the 'S.' is the genus Staphylococcus and 'aureus' (Latin for golden, from its gold-colored colonies) is the species. The prefix also tells you how the spheres group: staphylo- = grape-like clusters, strepto- = chains, diplo- = pairs. So Staphylococcus = spheres in clusters, Streptococcus = spheres in chains. Lecture's tip: use name roots like these to work out shapes in passages.",
 "'Staphylo-COCCUS' points to a sphere."
 ],
 "h": [
 "Look for the root in each name: -bacillus = rod, -coccus = sphere, spir- = spiral.",
 "Lacto-BACILLUS → rod. Staphylo-COCCUS → sphere.",
+"Prefixes give the grouping: staphylo- = clusters (like grapes), strepto- = chains, diplo- = pairs.",
 "(Bonus: Treponema pallidum, which causes syphilis, is spiral and is treated with penicillin G.)"
 ]
 },
