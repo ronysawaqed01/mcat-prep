@@ -358,7 +358,8 @@ window.CHAPTER_DATA["biology-03"]={
 "Mesoderm = middle = muscle, bone, blood vessels, heart, kidneys, gonads.",
 "The trap: adrenal CORTEX = mesoderm, adrenal MEDULLA = ectoderm.",
 "Steroid-making tissue (cortex, gonads) = mesoderm."
-]
+],
+"wfig": "<svg viewBox=\"0 0 820 425\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Adrenal gland cross-section: capsule, cortex with zona glomerulosa, fasciculata and reticularis (mesoderm, steroid hormones), and medulla (neural crest ectoderm, epinephrine and norepinephrine)\" font-family=\"IBM Plex Sans, system-ui, sans-serif\">\n<defs><marker id=\"adA\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#b42318\"/></marker></defs>\n<rect width=\"820\" height=\"425\" fill=\"#fff\"/>\n<circle cx=\"230\" cy=\"205\" r=\"175\" fill=\"#6b5a3e\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"168\" fill=\"#f6c9a5\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"140\" fill=\"#f3dc9c\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"96\" fill=\"#eab9a8\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"70\" fill=\"#c9b7e8\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"200\" cy=\"185\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"200\" cy=\"185\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"235\" cy=\"170\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"235\" cy=\"170\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"260\" cy=\"200\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"260\" cy=\"200\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"215\" cy=\"225\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"215\" cy=\"225\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"250\" cy=\"235\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"250\" cy=\"235\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"190\" cy=\"215\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"190\" cy=\"215\" r=\"3\" fill=\"#5d4a9c\"/>\n<ellipse cx=\"232\" cy=\"207\" rx=\"12\" ry=\"7\" fill=\"#d64545\" opacity=\".8\"/>\n<line x1=\"361\" y1=\"297\" x2=\"294\" y2=\"250\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<line x1=\"99\" y1=\"297\" x2=\"166\" y2=\"250\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<line x1=\"175\" y1=\"55\" x2=\"203\" y2=\"132\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<text x=\"440\" y=\"34\" font-size=\"14\" font-weight=\"700\" fill=\"#8a5a12\">CORTEX = MESODERM → steroids from cholesterol</text>\n<text x=\"440\" y=\"52\" font-size=\"11.5\" fill=\"#3d3326\">Outside → in: G-F-R = salt, sugar, sex</text>\n<line x1=\"322\" y1=\"80\" x2=\"432\" y2=\"80\" stroke=\"#b0612a\" stroke-width=\"1.3\"/><circle cx=\"322\" cy=\"80\" r=\"3\" fill=\"#b0612a\"/>\n<text x=\"440\" y=\"84\" font-size=\"13\" font-weight=\"700\" fill=\"#b0612a\">Zona glomerulosa → aldosterone (salt)</text>\n<text x=\"440\" y=\"100\" font-size=\"11.5\" fill=\"#3d3326\">mineralocorticoid: Na⁺ and water kept, K⁺ lost</text>\n<line x1=\"326\" y1=\"136\" x2=\"432\" y2=\"136\" stroke=\"#8a6a12\" stroke-width=\"1.3\"/><circle cx=\"326\" cy=\"136\" r=\"3\" fill=\"#8a6a12\"/>\n<text x=\"440\" y=\"140\" font-size=\"13\" font-weight=\"700\" fill=\"#8a6a12\">Zona fasciculata → cortisol (sugar)</text>\n<text x=\"440\" y=\"156\" font-size=\"11.5\" fill=\"#3d3326\">glucocorticoid: raises blood glucose, stress</text>\n<line x1=\"312\" y1=\"192\" x2=\"432\" y2=\"192\" stroke=\"#a0523d\" stroke-width=\"1.3\"/><circle cx=\"312\" cy=\"192\" r=\"3\" fill=\"#a0523d\"/>\n<text x=\"440\" y=\"196\" font-size=\"13\" font-weight=\"700\" fill=\"#a0523d\">Zona reticularis → androgens (sex)</text>\n<text x=\"440\" y=\"212\" font-size=\"11.5\" fill=\"#3d3326\">weak sex steroids (DHEA)</text>\n<text x=\"440\" y=\"236\" font-size=\"14\" font-weight=\"700\" fill=\"#5d4a9c\">MEDULLA = ECTODERM (neural crest)</text>\n<line x1=\"264\" y1=\"252\" x2=\"432\" y2=\"252\" stroke=\"#5d4a9c\" stroke-width=\"1.3\"/><circle cx=\"264\" cy=\"252\" r=\"3\" fill=\"#5d4a9c\"/>\n<text x=\"440\" y=\"256\" font-size=\"13\" font-weight=\"700\" fill=\"#5d4a9c\">Chromaffin cells → epinephrine + norepinephrine</text>\n<text x=\"440\" y=\"272\" font-size=\"11.5\" fill=\"#3d3326\">= modified postganglionic sympathetic neurons</text>\n<text x=\"440\" y=\"287\" font-size=\"11.5\" fill=\"#3d3326\">(no axons; release straight into the blood)</text>\n<text x=\"440\" y=\"302\" font-size=\"11.5\" fill=\"#3d3326\">triggered by preganglionic ACh</text>\n<text x=\"440\" y=\"352\" font-size=\"11.5\" fill=\"#b42318\" font-weight=\"600\">- - → Blood flows from the cortex INTO the medulla, so cortisol</text>\n<text x=\"440\" y=\"367\" font-size=\"11.5\" fill=\"#b42318\" font-weight=\"600\">       reaches the medulla and boosts epinephrine production (PNMT).</text>\n<text x=\"230\" y=\"401\" font-size=\"11.5\" fill=\"#6b5a3e\" text-anchor=\"middle\">capsule (outer layer)</text>\n</svg>"
 },
 {
 "t": "Gastrulation & Germ Layers",
@@ -405,7 +406,8 @@ window.CHAPTER_DATA["biology-03"]={
 "Medulla = inner, catecholamines, neural crest (ectoderm).",
 "Function matches origin: nerve-like tissue comes from nerve tissue."
 ],
-"_fixed": 1
+"_fixed": 1,
+"wfig": "<svg viewBox=\"0 0 820 425\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Adrenal gland cross-section: capsule, cortex with zona glomerulosa, fasciculata and reticularis (mesoderm, steroid hormones), and medulla (neural crest ectoderm, epinephrine and norepinephrine)\" font-family=\"IBM Plex Sans, system-ui, sans-serif\">\n<defs><marker id=\"adA\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#b42318\"/></marker></defs>\n<rect width=\"820\" height=\"425\" fill=\"#fff\"/>\n<circle cx=\"230\" cy=\"205\" r=\"175\" fill=\"#6b5a3e\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"168\" fill=\"#f6c9a5\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"140\" fill=\"#f3dc9c\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"96\" fill=\"#eab9a8\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"70\" fill=\"#c9b7e8\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"200\" cy=\"185\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"200\" cy=\"185\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"235\" cy=\"170\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"235\" cy=\"170\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"260\" cy=\"200\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"260\" cy=\"200\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"215\" cy=\"225\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"215\" cy=\"225\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"250\" cy=\"235\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"250\" cy=\"235\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"190\" cy=\"215\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"190\" cy=\"215\" r=\"3\" fill=\"#5d4a9c\"/>\n<ellipse cx=\"232\" cy=\"207\" rx=\"12\" ry=\"7\" fill=\"#d64545\" opacity=\".8\"/>\n<line x1=\"361\" y1=\"297\" x2=\"294\" y2=\"250\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<line x1=\"99\" y1=\"297\" x2=\"166\" y2=\"250\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<line x1=\"175\" y1=\"55\" x2=\"203\" y2=\"132\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<text x=\"440\" y=\"34\" font-size=\"14\" font-weight=\"700\" fill=\"#8a5a12\">CORTEX = MESODERM → steroids from cholesterol</text>\n<text x=\"440\" y=\"52\" font-size=\"11.5\" fill=\"#3d3326\">Outside → in: G-F-R = salt, sugar, sex</text>\n<line x1=\"322\" y1=\"80\" x2=\"432\" y2=\"80\" stroke=\"#b0612a\" stroke-width=\"1.3\"/><circle cx=\"322\" cy=\"80\" r=\"3\" fill=\"#b0612a\"/>\n<text x=\"440\" y=\"84\" font-size=\"13\" font-weight=\"700\" fill=\"#b0612a\">Zona glomerulosa → aldosterone (salt)</text>\n<text x=\"440\" y=\"100\" font-size=\"11.5\" fill=\"#3d3326\">mineralocorticoid: Na⁺ and water kept, K⁺ lost</text>\n<line x1=\"326\" y1=\"136\" x2=\"432\" y2=\"136\" stroke=\"#8a6a12\" stroke-width=\"1.3\"/><circle cx=\"326\" cy=\"136\" r=\"3\" fill=\"#8a6a12\"/>\n<text x=\"440\" y=\"140\" font-size=\"13\" font-weight=\"700\" fill=\"#8a6a12\">Zona fasciculata → cortisol (sugar)</text>\n<text x=\"440\" y=\"156\" font-size=\"11.5\" fill=\"#3d3326\">glucocorticoid: raises blood glucose, stress</text>\n<line x1=\"312\" y1=\"192\" x2=\"432\" y2=\"192\" stroke=\"#a0523d\" stroke-width=\"1.3\"/><circle cx=\"312\" cy=\"192\" r=\"3\" fill=\"#a0523d\"/>\n<text x=\"440\" y=\"196\" font-size=\"13\" font-weight=\"700\" fill=\"#a0523d\">Zona reticularis → androgens (sex)</text>\n<text x=\"440\" y=\"212\" font-size=\"11.5\" fill=\"#3d3326\">weak sex steroids (DHEA)</text>\n<text x=\"440\" y=\"236\" font-size=\"14\" font-weight=\"700\" fill=\"#5d4a9c\">MEDULLA = ECTODERM (neural crest)</text>\n<line x1=\"264\" y1=\"252\" x2=\"432\" y2=\"252\" stroke=\"#5d4a9c\" stroke-width=\"1.3\"/><circle cx=\"264\" cy=\"252\" r=\"3\" fill=\"#5d4a9c\"/>\n<text x=\"440\" y=\"256\" font-size=\"13\" font-weight=\"700\" fill=\"#5d4a9c\">Chromaffin cells → epinephrine + norepinephrine</text>\n<text x=\"440\" y=\"272\" font-size=\"11.5\" fill=\"#3d3326\">= modified postganglionic sympathetic neurons</text>\n<text x=\"440\" y=\"287\" font-size=\"11.5\" fill=\"#3d3326\">(no axons; release straight into the blood)</text>\n<text x=\"440\" y=\"302\" font-size=\"11.5\" fill=\"#3d3326\">triggered by preganglionic ACh</text>\n<text x=\"440\" y=\"352\" font-size=\"11.5\" fill=\"#b42318\" font-weight=\"600\">- - → Blood flows from the cortex INTO the medulla, so cortisol</text>\n<text x=\"440\" y=\"367\" font-size=\"11.5\" fill=\"#b42318\" font-weight=\"600\">       reaches the medulla and boosts epinephrine production (PNMT).</text>\n<text x=\"230\" y=\"401\" font-size=\"11.5\" fill=\"#6b5a3e\" text-anchor=\"middle\">capsule (outer layer)</text>\n</svg>"
 },
 {
 "t": "Gastrulation & Germ Layers",
@@ -1169,6 +1171,199 @@ window.CHAPTER_DATA["biology-03"]={
 "No longer needed → hCG falls."
 ],
 "_fixed": 1
+},
+{
+"type": "sort",
+"t": "Gastrulation & Germ Layers",
+"s": "Lecture + Kaplan",
+"q": "Sort each structure into the germ layer it comes from.",
+"buckets": [
+"Ectoderm",
+"Mesoderm",
+"Endoderm"
+],
+"items": [
+{
+"x": "Epidermis (outer skin)",
+"b": 0,
+"why": "Surface ectoderm. (The dermis underneath is mesoderm.)"
+},
+{
+"x": "Hair and nails",
+"b": 0,
+"why": "Grow from the epidermis, so ectoderm."
+},
+{
+"x": "Lens of the eye",
+"b": 0,
+"why": "Surface ectoderm. (The retina is also ectoderm, from the neural tube.)"
+},
+{
+"x": "Brain and spinal cord",
+"b": 0,
+"why": "Neural tube → ectoderm (neurulation)."
+},
+{
+"x": "Peripheral nerves and ganglia",
+"b": 0,
+"why": "Neural crest cells, which come from ectoderm."
+},
+{
+"x": "Adrenal MEDULLA",
+"b": 0,
+"why": "Neural crest (ectoderm). Its chromaffin cells are modified sympathetic neurons that release epinephrine."
+},
+{
+"x": "Tooth enamel",
+"b": 0,
+"why": "Ectoderm (the dentin and pulp underneath come from neural crest/mesoderm)."
+},
+{
+"x": "Lining of the mouth, nose and anus",
+"b": 0,
+"why": "The openings at each end of the body are lined by ectoderm; the gut tube between them is endoderm."
+},
+{
+"x": "Heart and blood vessels",
+"b": 1,
+"why": "Mesoderm makes the whole circulatory system."
+},
+{
+"x": "Blood cells",
+"b": 1,
+"why": "Mesoderm (hematopoietic tissue)."
+},
+{
+"x": "Skeletal muscle",
+"b": 1,
+"why": "Mesoderm ('move-oderm': muscles move you)."
+},
+{
+"x": "Bone and cartilage",
+"b": 1,
+"why": "Mesoderm."
+},
+{
+"x": "Kidneys and ureters",
+"b": 1,
+"why": "Mesoderm (excretory system). Only the bladder's inner lining is endoderm."
+},
+{
+"x": "Gonads (ovaries, testes)",
+"b": 1,
+"why": "Mesoderm; they make steroid hormones, like the adrenal cortex."
+},
+{
+"x": "Adrenal CORTEX",
+"b": 1,
+"why": "Mesoderm; makes steroid hormones (aldosterone, cortisol, androgens), like the gonads. The classic trap: the medulla next to it is ectoderm."
+},
+{
+"x": "Dermis (deep skin)",
+"b": 1,
+"why": "Connective tissue under the epidermis comes from mesoderm."
+},
+{
+"x": "Smooth muscle of the gut wall",
+"b": 1,
+"why": "The gut's muscle and connective tissue are mesoderm; only its inner lining is endoderm."
+},
+{
+"x": "Spleen",
+"b": 1,
+"why": "Mesoderm (it's part of the lymphatic/circulatory system)."
+},
+{
+"x": "Epithelial lining of the GI tract",
+"b": 2,
+"why": "Endoderm forms the inner lining of the gut tube."
+},
+{
+"x": "Liver",
+"b": 2,
+"why": "Grows out of the gut tube → endoderm."
+},
+{
+"x": "Pancreas",
+"b": 2,
+"why": "Grows out of the gut tube → endoderm."
+},
+{
+"x": "Lining of the lungs and airways",
+"b": 2,
+"why": "The respiratory tree buds off the gut tube → endoderm (but the lung's smooth muscle is mesoderm)."
+},
+{
+"x": "Thyroid and parathyroid glands",
+"b": 2,
+"why": "Form from the pharynx (front of the gut tube) → endoderm."
+},
+{
+"x": "Lining of the urinary bladder",
+"b": 2,
+"why": "Endoderm (the bladder's muscle is mesoderm)."
+}
+],
+"h": [
+"Ectoderm = 'attract-oderm': things that touch the outside world or sense it: skin, hair, nails, lens, nervous system (and neural crest: PNS, adrenal medulla).",
+"Mesoderm = 'means-oderm' / 'move-oderm': muscle, bone, blood, heart and vessels, kidneys, gonads, adrenal cortex, connective tissue.",
+"Endoderm = 'endernal organs': linings of the gut and airways and the glands that bud off them (liver, pancreas, thyroid), plus the bladder lining.",
+"Watch the split organs: adrenal cortex (meso) vs medulla (ecto); epidermis (ecto) vs dermis (meso); gut lining (endo) vs gut muscle (meso)."
+]
+},
+{
+"t": "Gastrulation & Germ Layers",
+"s": "Kaplan + lecture",
+"q": "The adrenal cortex comes from mesoderm, just like the gonads. Which shared feature best explains why it belongs with them?",
+"c": [
+"Both release epinephrine into the blood",
+"Both make steroids from cholesterol",
+"Both are modified sympathetic neurons",
+"Both bud off the gut tube, like the liver"
+],
+"a": 1,
+"w": [
+"That's the adrenal MEDULLA (neural crest, ectoderm), not the cortex or the gonads.",
+"Correct. The adrenal cortex and the gonads develop side by side from the same patch of mesoderm (the adrenogonadal primordium, next to the developing kidneys). That shared origin is why they work alike: both build steroid hormones from cholesterol, using lots of smooth ER and mitochondria. It's also why they overlap in output: the cortex's zona reticularis makes androgens (sex steroids). The MCAT rule: steroid-making tissue = mesoderm; nerve-like tissue (adrenal medulla) = ectoderm. A clinical echo: in congenital adrenal hyperplasia (usually 21-hydroxylase deficiency), the cortex can't finish cortisol, so the building blocks pile up and get turned into extra androgens.",
+"That describes the medulla's chromaffin cells (neural crest), not the cortex.",
+"Gut-tube outgrowths (liver, pancreas, thyroid) are endoderm. The cortex and gonads are mesoderm."
+],
+"h": [
+"Cortex = outside = steroids = mesoderm, like the gonads.",
+"Think about what the cortex and gonads both make."
+],
+"wfig": "<svg viewBox=\"0 0 820 425\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Adrenal gland cross-section: capsule, cortex with zona glomerulosa, fasciculata and reticularis (mesoderm, steroid hormones), and medulla (neural crest ectoderm, epinephrine and norepinephrine)\" font-family=\"IBM Plex Sans, system-ui, sans-serif\">\n<defs><marker id=\"adA\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#b42318\"/></marker></defs>\n<rect width=\"820\" height=\"425\" fill=\"#fff\"/>\n<circle cx=\"230\" cy=\"205\" r=\"175\" fill=\"#6b5a3e\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"168\" fill=\"#f6c9a5\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"140\" fill=\"#f3dc9c\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"96\" fill=\"#eab9a8\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"70\" fill=\"#c9b7e8\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"200\" cy=\"185\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"200\" cy=\"185\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"235\" cy=\"170\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"235\" cy=\"170\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"260\" cy=\"200\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"260\" cy=\"200\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"215\" cy=\"225\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"215\" cy=\"225\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"250\" cy=\"235\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"250\" cy=\"235\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"190\" cy=\"215\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"190\" cy=\"215\" r=\"3\" fill=\"#5d4a9c\"/>\n<ellipse cx=\"232\" cy=\"207\" rx=\"12\" ry=\"7\" fill=\"#d64545\" opacity=\".8\"/>\n<line x1=\"361\" y1=\"297\" x2=\"294\" y2=\"250\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<line x1=\"99\" y1=\"297\" x2=\"166\" y2=\"250\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<line x1=\"175\" y1=\"55\" x2=\"203\" y2=\"132\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<text x=\"440\" y=\"34\" font-size=\"14\" font-weight=\"700\" fill=\"#8a5a12\">CORTEX = MESODERM → steroids from cholesterol</text>\n<text x=\"440\" y=\"52\" font-size=\"11.5\" fill=\"#3d3326\">Outside → in: G-F-R = salt, sugar, sex</text>\n<line x1=\"322\" y1=\"80\" x2=\"432\" y2=\"80\" stroke=\"#b0612a\" stroke-width=\"1.3\"/><circle cx=\"322\" cy=\"80\" r=\"3\" fill=\"#b0612a\"/>\n<text x=\"440\" y=\"84\" font-size=\"13\" font-weight=\"700\" fill=\"#b0612a\">Zona glomerulosa → aldosterone (salt)</text>\n<text x=\"440\" y=\"100\" font-size=\"11.5\" fill=\"#3d3326\">mineralocorticoid: Na⁺ and water kept, K⁺ lost</text>\n<line x1=\"326\" y1=\"136\" x2=\"432\" y2=\"136\" stroke=\"#8a6a12\" stroke-width=\"1.3\"/><circle cx=\"326\" cy=\"136\" r=\"3\" fill=\"#8a6a12\"/>\n<text x=\"440\" y=\"140\" font-size=\"13\" font-weight=\"700\" fill=\"#8a6a12\">Zona fasciculata → cortisol (sugar)</text>\n<text x=\"440\" y=\"156\" font-size=\"11.5\" fill=\"#3d3326\">glucocorticoid: raises blood glucose, stress</text>\n<line x1=\"312\" y1=\"192\" x2=\"432\" y2=\"192\" stroke=\"#a0523d\" stroke-width=\"1.3\"/><circle cx=\"312\" cy=\"192\" r=\"3\" fill=\"#a0523d\"/>\n<text x=\"440\" y=\"196\" font-size=\"13\" font-weight=\"700\" fill=\"#a0523d\">Zona reticularis → androgens (sex)</text>\n<text x=\"440\" y=\"212\" font-size=\"11.5\" fill=\"#3d3326\">weak sex steroids (DHEA)</text>\n<text x=\"440\" y=\"236\" font-size=\"14\" font-weight=\"700\" fill=\"#5d4a9c\">MEDULLA = ECTODERM (neural crest)</text>\n<line x1=\"264\" y1=\"252\" x2=\"432\" y2=\"252\" stroke=\"#5d4a9c\" stroke-width=\"1.3\"/><circle cx=\"264\" cy=\"252\" r=\"3\" fill=\"#5d4a9c\"/>\n<text x=\"440\" y=\"256\" font-size=\"13\" font-weight=\"700\" fill=\"#5d4a9c\">Chromaffin cells → epinephrine + norepinephrine</text>\n<text x=\"440\" y=\"272\" font-size=\"11.5\" fill=\"#3d3326\">= modified postganglionic sympathetic neurons</text>\n<text x=\"440\" y=\"287\" font-size=\"11.5\" fill=\"#3d3326\">(no axons; release straight into the blood)</text>\n<text x=\"440\" y=\"302\" font-size=\"11.5\" fill=\"#3d3326\">triggered by preganglionic ACh</text>\n<text x=\"440\" y=\"352\" font-size=\"11.5\" fill=\"#b42318\" font-weight=\"600\">- - → Blood flows from the cortex INTO the medulla, so cortisol</text>\n<text x=\"440\" y=\"367\" font-size=\"11.5\" fill=\"#b42318\" font-weight=\"600\">       reaches the medulla and boosts epinephrine production (PNMT).</text>\n<text x=\"230\" y=\"401\" font-size=\"11.5\" fill=\"#6b5a3e\" text-anchor=\"middle\">capsule (outer layer)</text>\n</svg>"
+},
+{
+"t": "Gastrulation & Germ Layers",
+"s": "Kaplan + lecture",
+"q": "Blood in the adrenal gland flows from the cortex inward through the medulla. What does this arrangement let the cortex do?",
+"c": [
+"Send aldosterone to make the medulla's steroids",
+"Use cortisol to boost epinephrine production",
+"Turn medulla cells into more cortex cells",
+"Have the medulla release ACTH to the cortex"
+],
+"a": 1,
+"w": [
+"The medulla doesn't make steroids; it makes catecholamines (epinephrine, norepinephrine).",
+"Correct. Cortisol made in the cortex reaches the medulla in high concentration and switches on the enzyme PNMT, which converts norepinephrine into epinephrine. So the two germ layers cooperate: during stress the mesodermal cortex (cortisol, slow and long-lasting) boosts the ectodermal medulla's fast 'fight-or-flight' hormone. Mnemonic for the cortex zones from outside in: G-F-R = glomerulosa (aldosterone, salt), fasciculata (cortisol, sugar), reticularis (androgens, sex).",
+"Cortisol changes enzyme levels in the medulla; it doesn't convert one tissue into the other.",
+"ACTH comes from the anterior pituitary, not the adrenal medulla."
+],
+"h": [
+"Cortisol → PNMT.",
+"Norepinephrine → epinephrine."
+],
+"wfig": "<svg viewBox=\"0 0 820 425\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Adrenal gland cross-section: capsule, cortex with zona glomerulosa, fasciculata and reticularis (mesoderm, steroid hormones), and medulla (neural crest ectoderm, epinephrine and norepinephrine)\" font-family=\"IBM Plex Sans, system-ui, sans-serif\">\n<defs><marker id=\"adA\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#b42318\"/></marker></defs>\n<rect width=\"820\" height=\"425\" fill=\"#fff\"/>\n<circle cx=\"230\" cy=\"205\" r=\"175\" fill=\"#6b5a3e\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"168\" fill=\"#f6c9a5\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"140\" fill=\"#f3dc9c\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"96\" fill=\"#eab9a8\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"70\" fill=\"#c9b7e8\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"200\" cy=\"185\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"200\" cy=\"185\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"235\" cy=\"170\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"235\" cy=\"170\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"260\" cy=\"200\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"260\" cy=\"200\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"215\" cy=\"225\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"215\" cy=\"225\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"250\" cy=\"235\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"250\" cy=\"235\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"190\" cy=\"215\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"190\" cy=\"215\" r=\"3\" fill=\"#5d4a9c\"/>\n<ellipse cx=\"232\" cy=\"207\" rx=\"12\" ry=\"7\" fill=\"#d64545\" opacity=\".8\"/>\n<line x1=\"361\" y1=\"297\" x2=\"294\" y2=\"250\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<line x1=\"99\" y1=\"297\" x2=\"166\" y2=\"250\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<line x1=\"175\" y1=\"55\" x2=\"203\" y2=\"132\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<text x=\"440\" y=\"34\" font-size=\"14\" font-weight=\"700\" fill=\"#8a5a12\">CORTEX = MESODERM → steroids from cholesterol</text>\n<text x=\"440\" y=\"52\" font-size=\"11.5\" fill=\"#3d3326\">Outside → in: G-F-R = salt, sugar, sex</text>\n<line x1=\"322\" y1=\"80\" x2=\"432\" y2=\"80\" stroke=\"#b0612a\" stroke-width=\"1.3\"/><circle cx=\"322\" cy=\"80\" r=\"3\" fill=\"#b0612a\"/>\n<text x=\"440\" y=\"84\" font-size=\"13\" font-weight=\"700\" fill=\"#b0612a\">Zona glomerulosa → aldosterone (salt)</text>\n<text x=\"440\" y=\"100\" font-size=\"11.5\" fill=\"#3d3326\">mineralocorticoid: Na⁺ and water kept, K⁺ lost</text>\n<line x1=\"326\" y1=\"136\" x2=\"432\" y2=\"136\" stroke=\"#8a6a12\" stroke-width=\"1.3\"/><circle cx=\"326\" cy=\"136\" r=\"3\" fill=\"#8a6a12\"/>\n<text x=\"440\" y=\"140\" font-size=\"13\" font-weight=\"700\" fill=\"#8a6a12\">Zona fasciculata → cortisol (sugar)</text>\n<text x=\"440\" y=\"156\" font-size=\"11.5\" fill=\"#3d3326\">glucocorticoid: raises blood glucose, stress</text>\n<line x1=\"312\" y1=\"192\" x2=\"432\" y2=\"192\" stroke=\"#a0523d\" stroke-width=\"1.3\"/><circle cx=\"312\" cy=\"192\" r=\"3\" fill=\"#a0523d\"/>\n<text x=\"440\" y=\"196\" font-size=\"13\" font-weight=\"700\" fill=\"#a0523d\">Zona reticularis → androgens (sex)</text>\n<text x=\"440\" y=\"212\" font-size=\"11.5\" fill=\"#3d3326\">weak sex steroids (DHEA)</text>\n<text x=\"440\" y=\"236\" font-size=\"14\" font-weight=\"700\" fill=\"#5d4a9c\">MEDULLA = ECTODERM (neural crest)</text>\n<line x1=\"264\" y1=\"252\" x2=\"432\" y2=\"252\" stroke=\"#5d4a9c\" stroke-width=\"1.3\"/><circle cx=\"264\" cy=\"252\" r=\"3\" fill=\"#5d4a9c\"/>\n<text x=\"440\" y=\"256\" font-size=\"13\" font-weight=\"700\" fill=\"#5d4a9c\">Chromaffin cells → epinephrine + norepinephrine</text>\n<text x=\"440\" y=\"272\" font-size=\"11.5\" fill=\"#3d3326\">= modified postganglionic sympathetic neurons</text>\n<text x=\"440\" y=\"287\" font-size=\"11.5\" fill=\"#3d3326\">(no axons; release straight into the blood)</text>\n<text x=\"440\" y=\"302\" font-size=\"11.5\" fill=\"#3d3326\">triggered by preganglionic ACh</text>\n<text x=\"440\" y=\"352\" font-size=\"11.5\" fill=\"#b42318\" font-weight=\"600\">- - → Blood flows from the cortex INTO the medulla, so cortisol</text>\n<text x=\"440\" y=\"367\" font-size=\"11.5\" fill=\"#b42318\" font-weight=\"600\">       reaches the medulla and boosts epinephrine production (PNMT).</text>\n<text x=\"230\" y=\"401\" font-size=\"11.5\" fill=\"#6b5a3e\" text-anchor=\"middle\">capsule (outer layer)</text>\n</svg>"
+}
+],
+"F": [
+{
+"title": "Study diagram: the adrenal gland has two germ-layer origins",
+"open": false,
+"svg": "<svg viewBox=\"0 0 820 425\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Adrenal gland cross-section: capsule, cortex with zona glomerulosa, fasciculata and reticularis (mesoderm, steroid hormones), and medulla (neural crest ectoderm, epinephrine and norepinephrine)\" font-family=\"IBM Plex Sans, system-ui, sans-serif\">\n<defs><marker id=\"adA\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 0L10 5L0 10z\" fill=\"#b42318\"/></marker></defs>\n<rect width=\"820\" height=\"425\" fill=\"#fff\"/>\n<circle cx=\"230\" cy=\"205\" r=\"175\" fill=\"#6b5a3e\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"168\" fill=\"#f6c9a5\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"140\" fill=\"#f3dc9c\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"96\" fill=\"#eab9a8\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"230\" cy=\"205\" r=\"70\" fill=\"#c9b7e8\" stroke=\"#7a6a52\" stroke-width=\"1\"/>\n<circle cx=\"200\" cy=\"185\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"200\" cy=\"185\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"235\" cy=\"170\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"235\" cy=\"170\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"260\" cy=\"200\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"260\" cy=\"200\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"215\" cy=\"225\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"215\" cy=\"225\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"250\" cy=\"235\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"250\" cy=\"235\" r=\"3\" fill=\"#5d4a9c\"/>\n<circle cx=\"190\" cy=\"215\" r=\"9\" fill=\"#a993d6\" stroke=\"#5d4a9c\"/><circle cx=\"190\" cy=\"215\" r=\"3\" fill=\"#5d4a9c\"/>\n<ellipse cx=\"232\" cy=\"207\" rx=\"12\" ry=\"7\" fill=\"#d64545\" opacity=\".8\"/>\n<line x1=\"361\" y1=\"297\" x2=\"294\" y2=\"250\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<line x1=\"99\" y1=\"297\" x2=\"166\" y2=\"250\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<line x1=\"175\" y1=\"55\" x2=\"203\" y2=\"132\" stroke=\"#b42318\" stroke-width=\"2\" stroke-dasharray=\"5 4\" marker-end=\"url(#adA)\"/>\n<text x=\"440\" y=\"34\" font-size=\"14\" font-weight=\"700\" fill=\"#8a5a12\">CORTEX = MESODERM → steroids from cholesterol</text>\n<text x=\"440\" y=\"52\" font-size=\"11.5\" fill=\"#3d3326\">Outside → in: G-F-R = salt, sugar, sex</text>\n<line x1=\"322\" y1=\"80\" x2=\"432\" y2=\"80\" stroke=\"#b0612a\" stroke-width=\"1.3\"/><circle cx=\"322\" cy=\"80\" r=\"3\" fill=\"#b0612a\"/>\n<text x=\"440\" y=\"84\" font-size=\"13\" font-weight=\"700\" fill=\"#b0612a\">Zona glomerulosa → aldosterone (salt)</text>\n<text x=\"440\" y=\"100\" font-size=\"11.5\" fill=\"#3d3326\">mineralocorticoid: Na⁺ and water kept, K⁺ lost</text>\n<line x1=\"326\" y1=\"136\" x2=\"432\" y2=\"136\" stroke=\"#8a6a12\" stroke-width=\"1.3\"/><circle cx=\"326\" cy=\"136\" r=\"3\" fill=\"#8a6a12\"/>\n<text x=\"440\" y=\"140\" font-size=\"13\" font-weight=\"700\" fill=\"#8a6a12\">Zona fasciculata → cortisol (sugar)</text>\n<text x=\"440\" y=\"156\" font-size=\"11.5\" fill=\"#3d3326\">glucocorticoid: raises blood glucose, stress</text>\n<line x1=\"312\" y1=\"192\" x2=\"432\" y2=\"192\" stroke=\"#a0523d\" stroke-width=\"1.3\"/><circle cx=\"312\" cy=\"192\" r=\"3\" fill=\"#a0523d\"/>\n<text x=\"440\" y=\"196\" font-size=\"13\" font-weight=\"700\" fill=\"#a0523d\">Zona reticularis → androgens (sex)</text>\n<text x=\"440\" y=\"212\" font-size=\"11.5\" fill=\"#3d3326\">weak sex steroids (DHEA)</text>\n<text x=\"440\" y=\"236\" font-size=\"14\" font-weight=\"700\" fill=\"#5d4a9c\">MEDULLA = ECTODERM (neural crest)</text>\n<line x1=\"264\" y1=\"252\" x2=\"432\" y2=\"252\" stroke=\"#5d4a9c\" stroke-width=\"1.3\"/><circle cx=\"264\" cy=\"252\" r=\"3\" fill=\"#5d4a9c\"/>\n<text x=\"440\" y=\"256\" font-size=\"13\" font-weight=\"700\" fill=\"#5d4a9c\">Chromaffin cells → epinephrine + norepinephrine</text>\n<text x=\"440\" y=\"272\" font-size=\"11.5\" fill=\"#3d3326\">= modified postganglionic sympathetic neurons</text>\n<text x=\"440\" y=\"287\" font-size=\"11.5\" fill=\"#3d3326\">(no axons; release straight into the blood)</text>\n<text x=\"440\" y=\"302\" font-size=\"11.5\" fill=\"#3d3326\">triggered by preganglionic ACh</text>\n<text x=\"440\" y=\"352\" font-size=\"11.5\" fill=\"#b42318\" font-weight=\"600\">- - → Blood flows from the cortex INTO the medulla, so cortisol</text>\n<text x=\"440\" y=\"367\" font-size=\"11.5\" fill=\"#b42318\" font-weight=\"600\">       reaches the medulla and boosts epinephrine production (PNMT).</text>\n<text x=\"230\" y=\"401\" font-size=\"11.5\" fill=\"#6b5a3e\" text-anchor=\"middle\">capsule (outer layer)</text>\n</svg>",
+"caption": "Cortex (mesoderm) makes steroid hormones from cholesterol: aldosterone, cortisol and androgens (G-F-R = salt, sugar, sex). Medulla (neural crest → ectoderm) is made of chromaffin cells, modified sympathetic neurons that release epinephrine and norepinephrine into the blood. Blood flows from the cortex into the medulla, so cortisol helps the medulla make epinephrine."
 }
 ]
 };
